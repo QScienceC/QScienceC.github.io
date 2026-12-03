@@ -187,6 +187,7 @@
           <li><a href="#models" class="text-emerald-700 hover:underline">The AI models</a></li>
           <li><a href="#exporting" class="text-emerald-700 hover:underline">Exporting your data</a></li>
           <li><a href="#background" class="text-emerald-700 hover:underline">Watched folders, rules, and alerts</a></li>
+          <li><a href="#sharing" class="text-emerald-700 hover:underline">Shared projects</a></li>
           <li><a href="#people" class="text-emerald-700 hover:underline">People, licenses, and settings</a></li>
           <li><a href="#shortcuts" class="text-emerald-700 hover:underline">Keyboard shortcuts</a></li>
           <li><a href="#troubleshooting" class="text-emerald-700 hover:underline">Troubleshooting</a></li>
@@ -563,13 +564,44 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4">An alert goes for images a watched folder brings after alerts are turned on, once per capture event. Adding an archive, or changing the rules, never sets off alerts about old images. <b>Lately</b> lists the alerts sent, held back, or not sent, with why. What alerts contain is in the <a href="privacy.html#email-alerts" class="text-emerald-700 underline">Privacy Policy</a>.</p>
 
       <!-- 14 -->
-      <h2 id="people" class="mt-12 text-2xl font-semibold text-slate-900">14. People, licenses, and settings</h2>
+      <h2 id="sharing" class="mt-12 text-2xl font-semibold text-slate-900">14. Shared projects <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab and Organization</span></h2>
+      <p class="mt-4">One computer, the <b>host</b>, keeps a project and its images, and WildObserve™ on your other computers opens it over your own network. Everyone works on the host's copy, so there's nothing to merge or copy back. The host needs a Lab or Organization license, and the computers it pairs count toward the license's number of computers, the host included.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">At the host</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>As an administrator, open <b>Sharing</b> in the menu under your name, and tick <b>Share projects from this computer</b>.</li>
+        <li>Under <b>Projects to share</b>, tick the projects, and under each, the people who may open it from other computers. Administrators always can. People sign in with their accounts on the host, so add them in <a href="#people" class="text-emerald-700 underline">People</a> there first.</li>
+        <li>Click <b>Add a computer…</b>. It shows the host's address and a code, which pairs one computer, within 20 minutes.</li>
+      </ol>
+      <p class="mt-4"><b>Computers</b> lists the paired computers; <b>Remove</b> cuts one off at once. <b>Working here now</b> says who's connected from which computer, and to which project. While sharing is on, the host stays awake, and on a Mac, closing the window keeps WildObserve™ running from the menu bar. Other computers reach the host on port 47380: change it under <b>Port</b> only if another program uses it.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">On another computer</h3>
+      <p class="mt-4">In <b>Projects…</b>, click <b>Join a shared project…</b>, and type the address and code the host shows. Then sign in with your account on the host, and choose a project. A bar at the top says whose project it is, with <b>Leave</b> to go back to this computer's own projects. Next time WildObserve™ opens, it goes back to the shared project you had open. The hosts you've joined are listed under <b>Shared by other computers</b> in Projects…, with <b>Open</b>, and <b>Forget</b> to remove one.</p>
+      <p class="mt-4">You can do whatever your account allows, as at the host: review, change the Species list, train, process, export, and change the project's settings. The heavy work runs on the host. Adding images and choosing image folders need the host's own disk, so they're done at the host. Exports are saved on your own computer. Licenses and updates belong to each computer, so they aren't offered while you're connected.</p>
+      <p class="mt-4">On another computer, sign in with a password, not with Google. If your account on the host was set up with Google, set a password there first: <b>Set a password</b>, in the menu under your name.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Two people at once</h3>
+      <p class="mt-4">The lists skip capture events that someone else has open, and opening one that someone has skips to the next, with a note. If someone else saved an image after you opened it, your save is refused, with a note saying who saved it and when.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">When the host is off</h3>
+      <p class="mt-4">The other computers can't work on its projects, as nothing is copied to them. WildObserve™ says it can't reach the host and keeps what you haven't saved on screen, to save once the host answers again. <b>Try again</b> tries again, and <b>Use this computer's own projects</b> leaves.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Networks and firewalls</h3>
+      <p class="mt-4">Sharing works on your own network: the host refuses connections from the internet. Project data goes straight between your computers, encrypted, and never through us.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> if the firewall is on, macOS asks whether WildObserve may accept incoming connections: allow it on the host. Joining asks for permission to find devices on your local network: allow that too.</li>
+        <li><b>Windows:</b> allow WildObserve through Windows' firewall when it asks, and set the network as Private, in Settings &gt; Network &amp; internet.</li>
+        <li><b>Linux:</b> if ufw is on, open the port on the host: <code class="rounded bg-slate-100 px-1">sudo ufw allow 47380/tcp</code>.</li>
+      </ul>
+
+      <!-- 15 -->
+      <h2 id="people" class="mt-12 text-2xl font-semibold text-slate-900">15. People, licenses, and settings</h2>
       <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1242" controls preload="metadata" playsinline poster="../images/videos/license_key_add_people.jpg" aria-label="Video: adding a license key and people">
         <source src="../images/videos/license_key_add_people.mp4" type="video/mp4" />
       </video>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">People</h3>
-      <p class="mt-4">Click your name at the top right for your account: <b>Change password</b> and <b>Sign out</b>. Administrators also find <b>People</b> there: everyone who uses WildObserve™ on this computer. <b>Add a person</b> with their email address, name, and a password, as a reviewer or an administrator. Reviewers review images; administrators can also manage people, the rules, alerts, and the models a project uses. A turned-off account can't sign in, and its reviews keep its name.</p>
+      <p class="mt-4">Click your name at the top right for your account: <b>Change password</b> and <b>Sign out</b>. Administrators also find <b>People</b> there, and <a href="#sharing" class="text-emerald-700 underline">Sharing</a>. <b>People</b> is everyone who uses WildObserve™ on this computer. <b>Add a person</b> with their email address, name, and a password, as a reviewer or an administrator. Reviewers review images; administrators can also manage people, the rules, alerts, and the models a project uses. A turned-off account can't sign in, and its reviews keep its name.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Licenses</h3>
       <p class="mt-4">The free Community plan needs no license. For a paid plan, choose <b>WildObserve &gt; License…</b> in the menu bar (on Windows and Linux, <b>License</b> in the menu under your name) and enter your license key under <b>Activate with a license key</b>. On a computer that can't go online, choose the license file you received instead (<b>Choose license file…</b>; its name ends in <code class="rounded bg-slate-100 px-1">.wolicense</code>).</p>
@@ -583,8 +615,8 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li>The AI models and open-source software WildObserve™ is built with, and their licenses.</li>
       </ul>
 
-      <!-- 15 -->
-      <h2 id="shortcuts" class="mt-12 text-2xl font-semibold text-slate-900">15. Keyboard shortcuts</h2>
+      <!-- 16 -->
+      <h2 id="shortcuts" class="mt-12 text-2xl font-semibold text-slate-900">16. Keyboard shortcuts</h2>
       <p class="mt-4">In the review, when you're not typing in a field:</p>
       <div class="mt-4 overflow-x-auto">
         <table class="w-full text-left text-sm">
@@ -611,8 +643,8 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4"><b>Painting marks:</b> <kbd>1</kbd> to <kbd>9</kbd> choose the mark, <kbd>E</kbd> the eraser, <kbd>,</kbd> and <kbd>.</kbd> the brush's size, <kbd>H</kbd> shows or hides the paint, <kbd>N</kbd> is None seen and <kbd>C</kbd> Can't tell, <kbd>Backspace</kbd> undoes the last stroke, <kbd>Tab</kbd> goes to the next animal to paint, and <kbd>Esc</kbd> stops. Species keys are off meanwhile.</p>
       <p class="mt-4"><b>Comparing individuals:</b> <kbd>↑</kbd> and <kbd>↓</kbd> go through the individuals, <kbd>←</kbd> and <kbd>→</kbd> through one's photos, <kbd>Enter</kbd> chooses the one shown, <kbd>N</kbd> adds a new individual, and <kbd>Esc</kbd> closes.</p>
 
-      <!-- 16 -->
-      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">16. Troubleshooting</h2>
+      <!-- 17 -->
+      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">17. Troubleshooting</h2>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">macOS says WildObserve is in use when I try to replace or delete it</h3>
       <p class="mt-4">It's still running, probably in the background for a watched folder. Click the WildObserve icon in the menu bar and choose <b>Quit</b>, or press ⌘Q with its window in front. Then replace it. If you have several WildObserve disk images open, eject the old ones first, so you drag the new version.</p>
@@ -643,7 +675,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4">In <b>WildObserve &gt; About WildObserve</b> (on Windows and Linux, <b>About</b>), click <b>Save diagnostic report</b>, and email it to <a href="mailto:info@qsc.earth" class="font-semibold text-emerald-700 underline">info@qsc.earth</a> with a description of the problem.</p>
 
       <h2 class="mt-12 text-2xl font-semibold text-slate-900">Your privacy</h2>
-      <p class="mt-4">WildObserve™ runs on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. It goes online only to check for updates, activate a license, sign you in with Google if you choose to, and send email alerts if you opt in. The <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a> has the details.</p>
+      <p class="mt-4">WildObserve™ runs on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. It goes online only to check for updates, activate a license, sign you in with Google if you choose to, and send email alerts if you opt in. Shared projects pass project data only between your own computers, on your own network. The <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a> has the details.</p>
 
       <p class="mt-10 text-sm text-slate-500">See also <a href="plans.html" class="text-emerald-700 underline">Plans</a>, the <a href="terms.html" class="text-emerald-700 underline">Terms of Service</a>, and the <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a>.</p>
     </article>
