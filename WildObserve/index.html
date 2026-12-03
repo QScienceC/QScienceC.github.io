@@ -249,6 +249,14 @@
       },
       {
         "@type": "Question",
+        "name": "Can it identify individual animals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, for capture–recapture, on every plan. For a species whose animals you can tell apart, by their markings (spots, stripes, or scars) or by tags or collars, you say which individual each animal is as you review, with each one's photos beside it to compare. WildObserve™ then exports capture histories for R's secr, with a script that estimates density, and crops of the animals for matching individuals in Wildbook. The AI doesn't recognize individuals itself: a person says which one each animal is. See the user guide."
+        }
+      },
+      {
+        "@type": "Question",
         "name": "What formats can I export?",
         "acceptedAnswer": {
           "@type": "Answer",
@@ -268,7 +276,7 @@
         "name": "Can several people review the same project?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. On every plan, each person who reviews on a computer gets their own account, and every record says who confirmed it. With a Lab or Organization plan, projects can also be shared across computers."
+          "text": "Yes. On every plan, each person who reviews on a computer gets their own account, and every record says who confirmed it. With a Lab or Organization plan, projects can also be shared with your other computers, over your own network. See the user guide."
         }
       }
     ]
@@ -486,6 +494,10 @@
             <p class="mt-3 leading-7 text-slate-600">Yes, on every plan. From your reviewed images, it estimates each species' occupancy, allowing for missed detections, and its abundance with the Royle–Nichols model, with site covariates, plots, and tables and a script for R. Its For occupancy list picks which images to review: reviewing about 20% of them this way gives occupancy estimates nearly the same as reviewing all of them (<a href="https://doi.org/10.32942/X20M63" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">Tabak 2026, EcoEvoRxiv</a>). See the <a href="user_guide.html#occupancy" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">user guide</a>.</p>
           </details>
           <details class="group px-5 py-4 sm:px-6">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">Can it identify individual animals?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-3 leading-7 text-slate-600">Yes, for capture–recapture, on every plan. For a species whose animals you can tell apart, by their markings (spots, stripes, or scars) or by tags or collars, you say which individual each animal is as you review, with each one's photos beside it to compare. WildObserve™ then exports capture histories for R's secr, with a script that estimates density, and crops of the animals for matching individuals in Wildbook. The AI doesn't recognize individuals itself: a person says which one each animal is. See the <a href="user_guide.html#individuals" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">user guide</a>.</p>
+          </details>
+          <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">What formats can I export?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
             <p class="mt-3 leading-7 text-slate-600">CSV (for Excel, R, or Python), Camtrap DP (for GBIF), Wildlife Insights bulk upload, COCO and COCO Camera Traps, YOLO, MegaDetector results (for Timelapse and AddaxAI), and JSON with full provenance: what the models suggested beside what reviewers saved. For R, a script and report for the ct package, occupancy tables for unmarked, and capture histories for secr. Also individual animals cropped for Wildbook, and antler points and painted marks cropped for training models.</p>
           </details>
@@ -495,7 +507,7 @@
           </details>
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">Can several people review the same project?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
-            <p class="mt-3 leading-7 text-slate-600">Yes. On every plan, each person who reviews on a computer gets their own account, and every record says who confirmed it. With a Lab or Organization plan, projects can also be shared across computers.</p>
+            <p class="mt-3 leading-7 text-slate-600">Yes. On every plan, each person who reviews on a computer gets their own account, and every record says who confirmed it. With a Lab or Organization plan, projects can also be shared with your other computers, over your own network. See the <a href="user_guide.html#sharing" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">user guide</a>.</p>
           </details>
         </div>
       </div>
