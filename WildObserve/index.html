@@ -168,7 +168,7 @@
         ],
         "uploadDate": "2026-10-23T04:43:36-07:00",
         "duration": "PT2M18S",
-        "embedUrl": "https://www.youtube.com/embed/ltTtMig2bkM",
+        "contentUrl": "https://www.qsc.earth/images/videos/reviewing.mp4",
         "sameAs": "https://www.youtube.com/watch?v=ltTtMig2bkM",
         "inLanguage": "en",
         "about": { "@id": "https://www.qsc.earth/WildObserve/#software" },
@@ -434,20 +434,15 @@
       </div>
     </section>
 
-    <!-- "Watch it in action" at the top jumps here. The video is also in the "VideoObject" structured data in <head>. If it's replaced, update the link, data-youtube-id, the poster image, the caption, and that structured data. See CLAUDE.md. -->
+    <!-- "Watch it in action" at the top jumps here. The video is the user guide's reviewing video (images/videos/reviewing.mp4), and it's also in the "VideoObject" structured data in <head>. See CLAUDE.md. -->
     <section id="video" class="px-6 pt-16 sm:pt-20">
       <div class="mx-auto max-w-4xl text-center">
         <p class="text-sm font-bold uppercase tracking-[.16em] text-emerald-700">Watch it in action</p>
         <h2 class="mt-3 text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl">Review images while your Project Model learns.</h2>
         <div class="relative mx-auto mt-10 aspect-video max-w-3xl overflow-hidden rounded-2xl bg-slate-900 shadow-xl ring-1 ring-slate-900/10">
-          <a href="https://www.youtube.com/watch?v=ltTtMig2bkM" data-youtube-id="ltTtMig2bkM" class="group block h-full w-full" aria-label="Play the video: Reviewing camera-trap images while your Project Model learns">
-            <img src="../images/videos/reviewing.jpg" width="1280" height="720" loading="lazy" alt="WildObserve's review screen: a bobcat in a camera-trap image, boxed, with the suggestion Bobcat 99% from the Project Model" class="h-full w-full object-cover" />
-            <span class="absolute inset-0 flex items-center justify-center bg-slate-900/10 transition group-hover:bg-slate-900/0">
-              <span class="flex h-16 w-16 items-center justify-center rounded-full bg-white/95 text-emerald-700 shadow-lg transition group-hover:scale-105">
-                <svg class="ml-1 h-7 w-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" /></svg>
-              </span>
-            </span>
-          </a>
+          <video class="h-full w-full" width="1920" height="1080" controls preload="none" playsinline poster="../images/videos/reviewing.jpg" aria-label="Video: reviewing camera-trap images while your Project Model learns">
+            <source src="../images/videos/reviewing.mp4" type="video/mp4" />
+          </video>
         </div>
         <p class="mt-3 text-sm text-slate-600">2:18. More short videos are in the <a href="user_guide.html" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">user guide</a>.</p>
       </div>
@@ -535,25 +530,6 @@
     </div>
   </footer>
 
-  <script>
-    // The video: nothing loads from YouTube until someone clicks it; then YouTube's player (its
-    // privacy-enhanced mode) takes the poster's place. Without JavaScript, the link opens YouTube.
-    document.querySelectorAll('a[data-youtube-id]').forEach((link) =>
-      link.addEventListener('click', (event) => {
-        if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        event.preventDefault();
-        const frame = document.createElement('iframe');
-        frame.src = `https://www.youtube-nocookie.com/embed/${link.dataset.youtubeId}?autoplay=1&rel=0`;
-        frame.title = link.getAttribute('aria-label').replace('Play the video: ', '');
-        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-        frame.allowFullscreen = true;
-        frame.referrerPolicy = 'strict-origin-when-cross-origin';
-        frame.className = 'absolute inset-0 h-full w-full';
-        link.replaceWith(frame);
-        frame.focus();
-      })
-    );
-  </script>
   <script>
     const toggle = document.getElementById('menu-toggle');
     const mobileMenu = document.getElementById('mobile-menu');

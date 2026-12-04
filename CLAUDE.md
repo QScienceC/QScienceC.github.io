@@ -32,13 +32,15 @@ Each `<video>` in `WildObserve/user_guide.html` has a matching `VideoObject` in 
 - `duration`: in ISO 8601, such as `PT1M14S` (`ffprobe -v error -show_entries format=duration -of csv=p=0 <file>`).
 - `sameAs`: the video's YouTube URL. The videos are in the "WildObserve Instructions" playlist on the WildObserve YouTube channel.
 
+The site's videos are smaller copies of what went to YouTube (2560 × 1440, in `~/data/wildobserve/tutorials/<slug>/<slug>.mp4`), made in the WildObserve app's repo with `swift tools/demo/web_video.swift <slug>.mp4 <this repo>/images/videos/<name>.mp4`: 1920 wide, about 14 MB for 2½ minutes. GitHub refuses files over 100 MB.
+
 ### WildObserve landing page facts
 
 The `SoftwareApplication` JSON-LD in `WildObserve/index.html` repeats the landing page's features (`featureList`), operating systems, and download links. If those change on the page, update the JSON-LD.
 
 ### The WildObserve landing page video
 
-The video above the FAQ in `WildObserve/index.html` (`<section id="video">`, where "Watch it in action" at the top of the page jumps) is a YouTube video shown behind a poster (`images/videos/reviewing.jpg`, its YouTube thumbnail saved to the site). Nothing loads from YouTube until someone clicks it. It's also in the `VideoObject` JSON-LD in that page's `<head>`. To change the video, update the link, `data-youtube-id`, the poster, the caption under it, and the `VideoObject` (name, description, thumbnails, `uploadDate`, `duration`, `embedUrl`, `sameAs`).
+The video above the FAQ in `WildObserve/index.html` (`<section id="video">`, where "Watch it in action" at the top of the page jumps) is the same file as the video in section 5 of the user guide: `images/videos/reviewing.mp4`, with `images/videos/reviewing.jpg` (its YouTube thumbnail) as the poster. It has `preload="none"`, so nothing downloads until someone plays it. It's also in the `VideoObject` JSON-LD in that page's `<head>`. To change the video, update the file, the poster, the caption under it (which gives its length), and the `VideoObject` on both pages (name, description, thumbnails, `uploadDate`, `duration`, `contentUrl`, `sameAs`).
 
 ### The WildObserve FAQ
 
