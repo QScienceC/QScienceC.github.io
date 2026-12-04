@@ -86,6 +86,17 @@
           },
           {
             "@type": "VideoObject",
+            "name": "WildObserve: Reviewing camera-trap images while your Project Model learns",
+            "description": "Review camera-trap images in WildObserve while your Project Model trains in the background, on your own computer. It learns your species, your cameras, and the names you use, and its suggestions get better as you go.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/reviewing.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/reviewing.mp4",
+            "uploadDate": "2026-12-04T07:48:57-05:00",
+            "duration": "PT2M18S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=ltTtMig2bkM"
+          },
+          {
+            "@type": "VideoObject",
             "name": "WildObserve: Add a license key and the people who review",
             "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
             "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
@@ -173,18 +184,18 @@
 
       <nav class="mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-5" aria-label="Contents">
         <h2 class="text-lg font-semibold text-slate-900">Contents</h2>
-        <ol class="mt-3 grid list-decimal gap-x-8 gap-y-1 pl-6 text-sm sm:grid-cols-2">
+        <ol class="mt-3 list-decimal gap-x-8 space-y-1 pl-6 text-sm sm:columns-2">
           <li><a href="#install" class="text-emerald-700 hover:underline">Installing and signing in</a></li>
           <li><a href="#projects" class="text-emerald-700 hover:underline">Projects and image folders</a></li>
           <li><a href="#processing" class="text-emerald-700 hover:underline">Processing images</a></li>
           <li><a href="#deployments" class="text-emerald-700 hover:underline">Deployments and capture events</a></li>
           <li><a href="#reviewing" class="text-emerald-700 hover:underline">Reviewing images</a></li>
           <li><a href="#faster" class="text-emerald-700 hover:underline">Reviewing faster</a></li>
-          <li><a href="#animals" class="text-emerald-700 hover:underline">Antler points, painted marks, and individuals</a></li>
           <li><a href="#fixed-objects" class="text-emerald-700 hover:underline">Fixed objects</a></li>
+          <li><a href="#models" class="text-emerald-700 hover:underline">The AI models</a></li>
+          <li><a href="#animals" class="text-emerald-700 hover:underline">Individuals, painted marks, and antler points</a></li>
           <li><a href="#dashboard" class="text-emerald-700 hover:underline">Dashboard and timed sessions</a></li>
           <li><a href="#occupancy" class="text-emerald-700 hover:underline">Occupancy and abundance</a></li>
-          <li><a href="#models" class="text-emerald-700 hover:underline">The AI models</a></li>
           <li><a href="#exporting" class="text-emerald-700 hover:underline">Exporting your data</a></li>
           <li><a href="#background" class="text-emerald-700 hover:underline">Watched folders, rules, and alerts</a></li>
           <li><a href="#sharing" class="text-emerald-700 hover:underline">Shared projects</a></li>
@@ -192,9 +203,10 @@
           <li><a href="#shortcuts" class="text-emerald-700 hover:underline">Keyboard shortcuts</a></li>
           <li><a href="#troubleshooting" class="text-emerald-700 hover:underline">Troubleshooting</a></li>
         </ol>
+        <p class="mt-3 text-sm"><a href="#privacy" class="text-emerald-700 hover:underline">Your privacy</a></p>
       </nav>
 
-      <p class="mt-8">Some features come with a paid plan, and are marked here with the plans that include them. Everything else is in the free Community plan. See <a href="plans.html" class="font-semibold text-emerald-700 underline">Plans</a> for what each includes.</p>
+      <p class="mt-8">Some features come with a paid plan, and are marked here with the plans that include them. Everything else is in the free Community plan. See <a href="plans.html" class="font-semibold text-emerald-700 underline">Plans</a> for what each includes. To use a paid plan, enter its license key (<a href="#licenses" class="text-emerald-700 underline">Licenses</a>).</p>
       <p class="mt-4">Short videos of the main steps are also on YouTube, in the <a href="https://www.youtube.com/playlist?list=PLSHbm1lb9jpg" class="font-semibold text-emerald-700 underline">WildObserve Instructions</a> playlist.</p>
       <p class="mt-4">This guide names the Mac's menus. On Windows and Linux, the same items are in the window: <b>Projects…</b> at the top left, <b>Models…</b> with the buttons in the header, <b>About</b> at the top right, and <b>License</b> in the menu under your name.</p>
 
@@ -275,7 +287,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li><b>Add a folder…</b> adds another folder of images. A folder inside one of the project's image folders isn't added again: WildObserve™ looks for new images in the image folder it's in instead.</li>
         <li><b>Look for new images</b> adds images put in a folder since it was added. (On the Lab and Organization plans, a folder can be <a href="#background" class="text-emerald-700 underline">watched</a> instead, so new images are added by themselves.)</li>
         <li><b>Copying from a drive</b> (Lab and Organization): name a camera's card or a drive, and whenever it's attached, its new images are copied into an image folder and processed. See <a href="#drives" class="text-emerald-700 underline">Copying from a drive</a>.</li>
-        <li><b>Deployments…</b> (beside a folder with subfolders) says how its subfolders are arranged: which level holds one camera's time at one place, and which levels name the places and cameras. Memory cards in folders below a deployment join it. Click <b>Apply</b>.</li>
+        <li><b>Deployments…</b> beside a folder with subfolders (a different button from <b>Deployments…</b> in the header, which edits each deployment's details) says how its subfolders are arranged: which level holds one camera's time at one place, and which levels name the places and cameras. Memory cards in folders below a deployment join it. Click <b>Apply</b>.</li>
         <li><b>Moved?</b> appears when a folder can't be found, because it was moved or its drive isn't connected. Connect the drive, or click <b>Find it…</b> and point it at where the folder is now. If its images were rearranged as they moved (into other subfolders, say), WildObserve says they aren't there as they were and offers <b>Look for them in …</b>: it adds that folder and finds each moved image anywhere in it by its contents, with its reviews. Adding the folder they're in now with <b>Add a folder…</b> does the same.</li>
         <li><b>Remove…</b> takes a folder out of the project, with its images and their boxes and suggestions, when none of its images has a review: a folder added by mistake, say, or one emptied as its images were found elsewhere. The files stay where they are. A folder with reviewed images stays, so their reviews aren't lost.</li>
       </ul>
@@ -293,7 +305,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li>finds animals, people, and vehicles with <b>MegaDetector</b>, and draws a box around each, with a score for how sure it is;</li>
         <li>suggests a species for each animal with <b>SpeciesNet</b>, and with your <a href="#models" class="text-emerald-700 underline">Project Model</a> once it has learned from your labels.</li>
       </ul>
-      <p class="mt-4">The header shows progress and the time left. <b>Pause</b> stops after the current image. Click the button again, now or after reopening WildObserve™, to carry on where it stopped. You can review while processing continues.</p>
+      <p class="mt-4">The header shows progress and the time left. <b>Pause</b> stops after the current image. To carry on where it stopped, click <b>Resume</b>, or after reopening WildObserve™, <b>Process … images</b>. You can review while processing continues.</p>
       <p class="mt-4">While images are processed, a Mac doesn't go to sleep. On Windows and Linux, closing the window quits WildObserve and stops processing until you open it again, and the computer can still go to sleep. For a long run, turn sleep off: in Windows' power settings, or on Linux, <b>Automatic Suspend</b> in Settings &gt; Power.</p>
       <p class="mt-4">Processing uses your computer's own hardware: a Mac's AI hardware, the processor on Windows, or on Linux an <a href="#nvidia" class="text-emerald-700 underline">NVIDIA graphics card</a> or the processor. Nothing is sent anywhere.</p>
 
@@ -311,9 +323,8 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li><b>Camera</b>: the camera's model and serial number, from the images.</li>
       </ul>
 
-      <h3 class="mt-8 text-lg font-semibold text-slate-900">Capture events</h3>
-      <p class="mt-4">A camera usually takes several pictures each time it's triggered. WildObserve™ groups a deployment's images taken close together into a <b>capture event</b>: by default, those no more than 60 seconds apart. Change the gap at the top of <b>Deployments…</b>.</p>
-      <p class="mt-4">Under the image you're reviewing, the capture event's bar says which event it is and what's been seen in it, and the <b>filmstrip</b> shows its pictures, with their boxes. Click a frame, or press <kbd>[</kbd> and <kbd>]</kbd>, to open the frame beside it. A frame that isn't in the list you're working through opens too; <kbd>←</kbd> goes back to the list. If WildObserve grouped pictures wrongly, <b>Split here</b> starts a new event at this image, and <b>Join with previous</b> joins this event to the one before.</p>
+      <h3 id="capture-events" class="mt-8 text-lg font-semibold text-slate-900">Capture events</h3>
+      <p class="mt-4">A camera usually takes several pictures each time it's triggered. WildObserve™ groups a deployment's images taken close together into a <b>capture event</b>: by default, those no more than 60 seconds apart. Change the gap at the top of <b>Deployments…</b>. In the review, the <a href="#filmstrip" class="text-emerald-700 underline">filmstrip</a> shows each event's pictures, and splits or joins events grouped wrongly.</p>
       <p class="mt-4">Capture times come from the images' EXIF data. Images without one use the file's date instead, which copying, downloading, or syncing the files can change. If capture events look far too big, see <a href="#troubleshooting" class="text-emerald-700 underline">Troubleshooting</a>.</p>
 
       <h3 id="independent-records" class="mt-8 text-lg font-semibold text-slate-900">Independent records</h3>
@@ -325,6 +336,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
 
       <!-- 5 -->
       <h2 id="reviewing" class="mt-12 text-2xl font-semibold text-slate-900">5. Reviewing images</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/reviewing.jpg" aria-label="Video: reviewing images while your Project Model learns">
+        <source src="../images/videos/reviewing.mp4" type="video/mp4" />
+      </video>
       <p class="mt-4">The review screen has the <b>filter panel</b> on the left (the <b>Show</b> menu of lists, the filters, and the images in the list), the image in the middle with its boxes and species, and the capture event's bar and filmstrip below it. To give the image more room, hide the filter panel with <b>‹</b> at its top right (<b>›</b> brings it back), and the capture event's panel with <b>^</b> at its right end.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Lists</h3>
@@ -342,9 +356,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
             <tr><td class="py-2 pr-4 font-medium">Close calls</td><td class="py-2">Images whose species suggestions are least sure, closest call first.</td></tr>
             <tr><td class="py-2 pr-4 font-medium">New species?</td><td class="py-2">Images where SpeciesNet names an animal not labeled in this project yet.</td></tr>
             <tr><td class="py-2 pr-4 font-medium">For occupancy</td><td class="py-2">Images to review for an occupancy survey, a capture event at a time, in the order that confirms the most detections for the least review (<a href="#for-occupancy" class="text-emerald-700 underline">Which images to review</a>).</td></tr>
-            <tr><td class="py-2 pr-4 font-medium">Flagged</td><td class="py-2">Images the production rules flagged, each with why (<a href="#rules" class="text-emerald-700 underline">Rules</a>).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Flagged</td><td class="py-2">Images the production rules flagged, each with why (<a href="#rules" class="text-emerald-700 underline">Rules</a>, in Lab and Organization).</td></tr>
             <tr><td class="py-2 pr-4 font-medium">Reviewed</td><td class="py-2">Images reviewed already.</td></tr>
-            <tr><td class="py-2 pr-4 font-medium">Saved by rules</td><td class="py-2">Images the production rules saved by themselves.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Saved by rules</td><td class="py-2">Images the production rules saved by themselves (Lab and Organization).</td></tr>
             <tr><td class="py-2 pr-4 font-medium">Uncertain</td><td class="py-2">Images a reviewer marked uncertain.</td></tr>
             <tr><td class="py-2 pr-4 font-medium">Labeled in their files</td><td class="py-2">Images whose files carry species labels from other software (<a href="#file-labels" class="text-emerald-700 underline">Labels already in the files</a>), shown only when there are some.</td></tr>
             <tr><td class="py-2 pr-4 font-medium">Duplicates</td><td class="py-2">Copies of images added earlier (shown only when there are some).</td></tr>
@@ -368,10 +382,13 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <ul class="mt-4 list-disc space-y-2 pl-6">
         <li>no tag: <b>SpeciesNet</b>, a general model that knows about 2,500 species and groups of species;</li>
         <li><b>project</b>: your <a href="#models" class="text-emerald-700 underline">Project Model</a>, which learns this project's species from your labels;</li>
-        <li><b>production</b>: this project's <a href="#models" class="text-emerald-700 underline">production model</a>, if it has one.</li>
+        <li><b>production</b>: this project's <a href="#models" class="text-emerald-700 underline">production model</a>, if it has one (Lab and Organization).</li>
       </ul>
-      <p class="mt-4">When the models are sure, WildObserve™ fills in the species for you, to confirm or change. When your Project Model and SpeciesNet disagree, it fills in nothing and asks you to pick. You can also type a species in the species field, from the project's <a href="#species-list" class="text-emerald-700 underline">species list</a>. <b>Apply to all animals</b> gives every animal in the image the selected box's species, for a herd, say.</p>
+      <p class="mt-4">When the models are sure, WildObserve™ fills in the species for you, to confirm or change. When your Project Model and SpeciesNet disagree, it fills in nothing and asks you to pick. You can also type a species in the species field: it offers the names on the project's <a href="#species-list" class="text-emerald-700 underline">Species list</a> as you type, and a new name joins the list once it's saved. <b>Apply to all animals</b> gives every animal in the image the selected box's species, for a herd, say.</p>
       <p class="mt-4">With a box selected, you can also record its <b>count</b> (one box can stand for a group), <b>sex</b>, <b>life stage</b>, and <b>behavior</b>. <b>Notes</b> are about the whole image. All of them are exported.</p>
+
+      <h3 id="filmstrip" class="mt-8 text-lg font-semibold text-slate-900">The filmstrip</h3>
+      <p class="mt-4">Under the image you're reviewing, the <a href="#capture-events" class="text-emerald-700 underline">capture event</a>'s bar says which event it is and what's been seen in it, and the <b>filmstrip</b> shows its pictures, with their boxes. Click a frame, or press <kbd>[</kbd> and <kbd>]</kbd>, to open the frame beside it. A frame that isn't in the list you're working through opens too; <kbd>←</kbd> goes back to the list. If WildObserve grouped pictures wrongly, <b>Split here</b> starts a new event at this image, and <b>Join with previous</b> joins this event to the one before.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Saving</h3>
       <p class="mt-4"><b>Save &amp; next</b> (<kbd>Enter</kbd>) saves the image as reviewed and opens the next one. On an image reviewed already, it's <b>Confirm &amp; next</b>. <kbd>←</kbd> and <kbd>→</kbd> move between images. If you edited the image, moving on saves it, as Save &amp; next does; if you didn't, it stays as it was. Tick <b>Uncertain</b> (<kbd>U</kbd>) when you're not sure: the image is saved, listed under Uncertain, and left out of your Project Model's training.</p>
@@ -379,27 +396,51 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <!-- 6 -->
       <h2 id="faster" class="mt-12 text-2xl font-semibold text-slate-900">6. Reviewing faster</h2>
 
-      <h3 id="species-list" class="mt-8 text-lg font-semibold text-slate-900">Species keys</h3>
-      <p class="mt-4">Click <b>Species list</b> in the header for the species offered when you label boxes. Give the common ones a key: in the review, pressing it names the selected box, or with none selected, every animal box in the image. The keys show under the image as a reminder. <b>Import a list</b> adds species from a CSV file, one per line: its name, then optionally its scientific name and key, for example <code class="rounded bg-slate-100 px-1">Raccoon,Procyon lotor,R</code>.</p>
+      <h3 id="species-list" class="mt-8 text-lg font-semibold text-slate-900">The Species list and species keys</h3>
+      <p class="mt-4">Click <b>Species list</b> in the header for the species offered when you label boxes. Every species saved on a box joins it. To add species ahead of time, type one in <b>Add a species</b> at the top and click <b>Add</b>, or under <b>Import a list</b>, choose a CSV file with one species per line: its name, then optionally its scientific name and key, for example <code class="rounded bg-slate-100 px-1">Raccoon,Procyon lotor,R</code>.</p>
+      <p class="mt-4">Give the common species a key: in the review, pressing it names the selected box, or with none selected, every animal box in the image. The keys show under the image as a reminder.</p>
 
       <h3 id="mark-empty" class="mt-8 text-lg font-semibold text-slate-900">Marking empty images together</h3>
       <p class="mt-4">In the <b>Show</b> menu, tick <b>Likely empty</b>, then click <b>Mark … as empty…</b>. WildObserve™ says what it will save, and how sure it is: how many images the detector found nothing in, and the highest score among the rest. Click <b>Mark them empty</b>. With <b>Skip bursts with boxes</b> ticked, images in a capture event where another picture has a box are left for you to check, since the animal may be in them too, missed. <b>Undo</b> puts the images back to review.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Naming whole capture events</h3>
-      <p class="mt-4">When you can see that a run of pictures shows one species, tick their images in the list (Shift-click ticks a run), type the species, and click <b>Name their events…</b>. WildObserve™ says what it will do: how many animal boxes it will name, in how many images and capture events. It leaves alone images with no animal box (to review one by one, since the animal may be there, missed) and images reviewed already, and it lists any species the suggestions prefer instead. Confirm, and the images are saved as reviewed. <b>Undo</b> puts them back.</p>
+      <p class="mt-4">When you can see that a run of pictures shows one species, tick their images in the list (Shift-click ticks a run). A <b>Species</b> field appears under the list: type the species there, and click <b>Name their events…</b>. Each ticked image's whole capture event is named, so one image from each event is enough. WildObserve™ says what it will do: how many animal boxes it will name, in how many images and capture events. It leaves alone images with no animal box (to review one by one, since the animal may be there, missed) and images reviewed already, and it lists any species the suggestions prefer instead. Confirm, and the images are saved as reviewed. <b>Undo</b> puts them back.</p>
 
       <!-- 7 -->
-      <h2 id="animals" class="mt-12 text-2xl font-semibold text-slate-900">7. Antler points, painted marks, and individuals</h2>
-      <p class="mt-4">Beyond its species, an animal can have more recorded about it: the points of its antlers, marks such as lesions painted on it, and which individual it is. Each is off until you turn it on for a species in the <b>Species list</b>, and each is in every plan.</p>
+      <h2 id="fixed-objects" class="mt-12 text-2xl font-semibold text-slate-900">7. Fixed objects</h2>
+      <p class="mt-4">A rock, a stump, or a branch can look like an animal to the detector, picture after picture. WildObserve™ finds the places where it keeps finding a box at one camera, in 5 capture events or more on 2 days or more, and asks you about them in <b>Deployments… &gt; Fixed objects…</b>. Say which are fixed objects: their boxes are then hidden, in the images to review and in those still to come from that camera, so those images can be marked empty. Nothing is hidden until someone says so, since an animal resting in one place can look the same.</p>
+      <p class="mt-4">To mark one yourself, select its box in an image and click <b>Fixed object</b>. The note under the image says how many boxes at that place are hidden, with <b>Undo</b>. An image with hidden boxes says so above it; click that to see them. Change your mind any time in <b>Fixed objects…</b>.</p>
+      <p class="mt-4">Light and shadows move the detector's box at a rock or a stump, so some later boxes there can miss a fixed object and keep showing. In <b>Fixed objects…</b>, <b>Hide boxes that overlap a fixed object by … or more</b> sets how much a box must overlap a fixed object to be hidden: 80% usually, anywhere from 50% to 95%. A lower setting hides more of them, but can also hide an animal standing at the object.</p>
 
-      <h3 id="antler-points" class="mt-8 text-lg font-semibold text-slate-900">Antler points</h3>
-      <p class="mt-4">Tick <b>Antler points</b> beside a species, such as caribou, in the Species list. In the review, its animals get an <b>Antlers</b> row. Select one, click <b>Count points</b>, and click the tip of each point on the image, one antler at a time: <b>Left</b> (<kbd>L</kbd>) and <b>Right</b> (<kbd>R</kbd>) are the animal's own left and right. Click a point again to remove it, or press <kbd>Backspace</kbd> to remove the last one. Mark a side <b>Hidden</b> when it can't be fully counted (turned away, out of the picture, or too blurred): the points you click on it count as a minimum. <b>None</b> means no antler on that side, and <b>Velvet</b> that the antlers are still growing. The row adds up the points. <kbd>Tab</kbd> goes to the next animal to count, and <kbd>Esc</kbd> stops counting.</p>
-      <p class="mt-4">The CSV export gives each animal's points, left, right, and in all. The <b>Antler points</b> export holds each animal cropped from its image at full size, with its points, for training a model to count them or comparing two people's counts.</p>
+      <!-- 8 -->
+      <h2 id="models" class="mt-12 text-2xl font-semibold text-slate-900">8. The AI models</h2>
+      <p class="mt-4">WildObserve™ uses three kinds of model to suggest species, plus MegaDetector to find animals, people, and vehicles in the first place.</p>
 
-      <h3 id="painted-marks" class="mt-8 text-lg font-semibold text-slate-900">Painted marks</h3>
-      <p class="mt-4">For marks you look for on animals, such as a lesion or a wound. In the Species list, add each mark under <b>Marks to paint</b>, with a name and a colour, and tick <b>Paint marks</b> beside the species. In the review, its animals get a <b>Marks</b> row. Select one, click <b>Paint</b>, choose a mark (keys <kbd>1</kbd> to <kbd>9</kbd>, in the list's order), and drag on the animal to paint it. Paint stays inside the animal's box, and painting one mark over another replaces it. <b>Eraser</b> (<kbd>E</kbd>) takes paint off, and <kbd>,</kbd> and <kbd>.</kbd> make the brush smaller and bigger (zoom in to paint finer). Untick <b>Show paint</b> (<kbd>H</kbd>) to see what's under it. <b>Undo stroke</b> (<kbd>Backspace</kbd>) takes back the last stroke.</p>
-      <p class="mt-4">Painting says the animal was looked over. For an animal with none of the marks, click <b>None seen</b> (<kbd>N</kbd>). For one that can't be looked over (turned away, blurred, or cut off), click <b>Can't tell</b> (<kbd>C</kbd>): marks you can see still count when painted. <kbd>Tab</kbd> goes to the next animal to paint, and <kbd>Esc</kbd> stops painting.</p>
-      <p class="mt-4">The CSV export says whether each animal has each mark and how many pixels it covers, and the COCO exports carry the paint as masks. The <b>Painted marks</b> export holds each animal looked over, cropped from its image at full size, with a mask of its paint, for training a model to find the marks.</p>
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">SpeciesNet</h3>
+      <p class="mt-4">A general species model from Google, the same for everyone, on every plan. Its suggestions have no tag.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Your Project Model</h3>
+      <p class="mt-4">Each project's own model, trained on your computer from the boxes you label in that project. It starts once you've labeled a few examples each of two species, and retrains by itself as you review, so it keeps learning your species, cameras, and places. Its suggestions are tagged <b>project</b>. Images marked uncertain, and saves made by the production rules, aren't used to train it. Read <a href="../blog_posts/202611_project_model.html" class="text-emerald-700 underline">how the Project Model learns, and how well it works</a>.</p>
+      <p class="mt-4">In <b>Project &gt; Models…</b>, <b>Your Project Model</b> shows what it knows. <b>Improve now</b> retrains it at once. <b>Versions…</b> lists every version it trained, with how well each did on labels held out from its training, which species it finds, and which it mixes up. <b>Use this version</b> goes back to an earlier one, and <b>Use the newest</b> returns to letting it update. <b>Export your Project Model</b> saves it as a model package.</p>
+      <p class="mt-4">The free Community plan includes a Project Model in the first 3 projects that train one, and the paid plans include any number. Any other project still gets SpeciesNet's suggestions, but doesn't use or train a model of its own. To make room, open <b>Projects…</b> and click <b>Remove from list</b> beside one of those 3 projects. Its folder, and everything in it, stays. When a paid license ends, projects beyond the first 3 keep their models and versions, and use them again with a license.</p>
+
+      <h3 id="look-alikes" class="mt-8 text-lg font-semibold text-slate-900">Labels each species needs</h3>
+      <p class="mt-4">Some species look like others to the models: in SpeciesNet's view, their pictures sit among other species'. Such a look-alike needs more labels before your Project Model comes near its best, and the models' confident mistakes are mostly between look-alikes. In our tests on 28 camera-trap projects, a look-alike needed about 20 labeled capture events, while most other species came near their best within 5.</p>
+      <p class="mt-4">In <b>Project &gt; Models…</b>, <b>Labels each species needs</b> lists the species you've labeled: each one's labeled capture events and places, how many of its closest matches at other places are other species (<b>Overlap</b>), which species it <b>Looks like</b>, and what its labels still want, such as <b>About 12 more, at other places</b>, or <b>Enough</b>. A species is judged once it has 5 labeled capture events at 3 places or more. It's a look-alike when 40% or more of its closest matches are other species, as in our tests; to be more careful, an administrator can lower that, down to 10%. It's in every plan.</p>
+      <p class="mt-4">Look-alikes come up in two more places: the species filter's <b>And its look-alikes</b> lists their images with the chosen species', and the <a href="#rules" class="text-emerald-700 underline">production rules</a> leave a look-alike's confident species for a person to review.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Production models <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab and Organization</span></h3>
+      <p class="mt-4">A production model is the model a project relies on when no one is reviewing: the <a href="#rules" class="text-emerald-700 underline">production rules</a>, notifications, and email alerts go by it. Unlike your Project Model, it changes only when an administrator chooses another. Its suggestions are tagged <b>production</b>.</p>
+      <p class="mt-4">It can be the project's own Project Model, or a model imported as a model package. We can train one for you from your complete set of labeled images, tested on cameras it never saw and calibrated so its scores mean what they say (see <a href="plans.html" class="text-emerald-700 underline">Plans</a>). To use one:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>In <b>Project &gt; Models…</b>, under <b>Model store</b>, click <b>Import a model package…</b> and choose the package (a zip file). WildObserve™ checks it before adding it. Imported models are available to every project on the computer.</li>
+        <li>Under <b>This project's production model</b>, choose it, say why, and click <b>Use it</b>. Each change is logged with who made it and why.</li>
+      </ol>
+      <p class="mt-4">When the production model changes, WildObserve™ scores the processed images with the new one, and the rules look again at the images still to review. Images the rules saved with an earlier production model keep its species: <b>Send them back to be checked again…</b> puts them back to review, for the rules to look at with the current one.</p>
+
+      <!-- 9 -->
+      <h2 id="animals" class="mt-12 text-2xl font-semibold text-slate-900">9. Individuals, painted marks, and antler points</h2>
+      <p class="mt-4">Beyond its species, an animal can have more recorded about it: which individual it is, marks such as lesions painted on it, and the points of its antlers. Each is off until you turn it on for a species in the <b>Species list</b>, and each is in every plan.</p>
 
       <h3 id="individuals" class="mt-8 text-lg font-semibold text-slate-900">Individuals, for capture–recapture</h3>
       <p class="mt-4">Saying which individual animal each box shows lets a survey estimate how many animals there are, and their density. It works for animals a person can tell apart by their markings (spots, stripes, or scars), and for animals with tags or collars, when some are unmarked (mark–resight). In the Species list, choose how a species' individuals are told apart, under <b>Individuals</b>: <b>By markings</b> or <b>By tags</b>.</p>
@@ -408,19 +449,22 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4"><b>Individuals</b>, in the header beside Species list, lists each species' individuals, with their best photo, sightings, and places, and when each was first and last seen. Click one to change its code, sex, or notes, to remove it if no box shows it, or to merge it with another found to be the same animal (<b>Same animal as…</b>).</p>
       <p class="mt-4">Two exports use them: <b>Capture histories</b>, for R's secr, and <b>For Wildbook</b>, for matching individuals in Wildbook (see <a href="#exporting" class="text-emerald-700 underline">Exporting your data</a>). The CSV export gives each box's individual, and Camtrap DP its <code class="rounded bg-slate-100 px-1">individualID</code>.</p>
 
-      <!-- 8 -->
-      <h2 id="fixed-objects" class="mt-12 text-2xl font-semibold text-slate-900">8. Fixed objects</h2>
-      <p class="mt-4">A rock, a stump, or a branch can look like an animal to the detector, picture after picture. WildObserve™ finds the places where it keeps finding a box at one camera, in 5 capture events or more on 2 days or more, and asks you about them in <b>Deployments… &gt; Fixed objects…</b>. Say which are fixed objects: their boxes are then hidden, in the images to review and in those still to come from that camera, so those images can be marked empty. Nothing is hidden until someone says so, since an animal resting in one place can look the same.</p>
-      <p class="mt-4">To mark one yourself, select its box in an image and click <b>Fixed object</b>. The note under the image says how many boxes at that place are hidden, with <b>Undo</b>. An image with hidden boxes says so above it; click that to see them. Change your mind any time in <b>Fixed objects…</b>.</p>
-      <p class="mt-4">Light and shadows move the detector's box at a rock or a stump, so some later boxes there can miss a fixed object and keep showing. In <b>Fixed objects…</b>, <b>Hide boxes that overlap a fixed object by … or more</b> sets how much a box must overlap a fixed object to be hidden: 80% usually, anywhere from 50% to 95%. A lower setting hides more of them, but can also hide an animal standing at the object.</p>
+      <h3 id="painted-marks" class="mt-8 text-lg font-semibold text-slate-900">Painted marks</h3>
+      <p class="mt-4">For marks you look for on animals, such as a lesion or a wound. In the Species list, add each mark under <b>Marks to paint</b>, with a name and a color, and tick <b>Paint marks</b> beside the species. In the review, its animals get a <b>Marks</b> row. Select one, click <b>Paint</b>, choose a mark (keys <kbd>1</kbd> to <kbd>9</kbd>, in the list's order), and drag on the animal to paint it. Paint stays inside the animal's box, and painting one mark over another replaces it. <b>Eraser</b> (<kbd>E</kbd>) takes paint off, and <kbd>,</kbd> and <kbd>.</kbd> make the brush smaller and bigger (zoom in to paint finer). Untick <b>Show paint</b> (<kbd>H</kbd>) to see what's under it. <b>Undo stroke</b> (<kbd>Backspace</kbd>) takes back the last stroke.</p>
+      <p class="mt-4">Painting says the animal was looked over. For an animal with none of the marks, click <b>None seen</b> (<kbd>N</kbd>). For one that can't be looked over (turned away, blurred, or cut off), click <b>Can't tell</b> (<kbd>C</kbd>): marks you can see still count when painted. <kbd>Tab</kbd> goes to the next animal to paint, and <kbd>Esc</kbd> stops painting.</p>
+      <p class="mt-4">The CSV export says whether each animal has each mark and how many pixels it covers, and the COCO exports carry the paint as masks. The <b>Painted marks</b> export holds each animal looked over, cropped from its image at full size, with a mask of its paint, for training a model to find the marks.</p>
 
-      <!-- 9 -->
-      <h2 id="dashboard" class="mt-12 text-2xl font-semibold text-slate-900">9. Dashboard and timed sessions</h2>
+      <h3 id="antler-points" class="mt-8 text-lg font-semibold text-slate-900">Antler points</h3>
+      <p class="mt-4">Tick <b>Antler points</b> beside a species, such as caribou, in the Species list. In the review, its animals get an <b>Antlers</b> row. Select one, click <b>Count points</b>, and click the tip of each point on the image, one antler at a time: <b>Left</b> (<kbd>L</kbd>) and <b>Right</b> (<kbd>R</kbd>) are the animal's own left and right. Click a point again to remove it, or press <kbd>Backspace</kbd> to remove the last one. Mark a side <b>Hidden</b> when it can't be fully counted (turned away, out of the picture, or too blurred): the points you click on it count as a minimum. <b>None</b> means no antler on that side, and <b>Velvet</b> that the antlers are still growing. The row adds up the points. <kbd>Tab</kbd> goes to the next animal to count, and <kbd>Esc</kbd> stops counting.</p>
+      <p class="mt-4">The CSV export gives each animal's points, left, right, and in all. The <b>Antler points</b> export holds each animal cropped from its image at full size, with its points, for training a model to count them or comparing two people's counts.</p>
+
+      <!-- 10 -->
+      <h2 id="dashboard" class="mt-12 text-2xl font-semibold text-slate-900">10. Dashboard and timed sessions</h2>
       <p class="mt-4">Click <b>Dashboard</b> in the header for the project's progress: what the images hold, the species found on reviewed images (with their images, boxes, capture events, <a href="#independent-records" class="text-emerald-700 underline">independent records</a>, and deployments), and each deployment's progress. Click a species to list its images. <b>Occupancy…</b> opens <a href="#occupancy" class="text-emerald-700 underline">occupancy and abundance</a>.</p>
       <p class="mt-4">To time yourself reviewing, click <b>Start a timed session</b>, review as you usually do, and stop it when you're done. The session's clock is in the header, with <b>Pause</b>, <b>Resume</b>, and <b>Stop</b>. The Dashboard lists each session with how many capture events you reviewed, and how many an hour.</p>
 
-      <!-- 10 -->
-      <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">10. Occupancy and abundance</h2>
+      <!-- 11 -->
+      <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">11. Occupancy and abundance</h2>
       <p class="mt-4">From your reviewed images, WildObserve™ estimates each species' <b>occupancy</b>: the share of sites it uses, allowing for the times it was there but no camera saw it (MacKenzie et al. 2002). It also estimates <b>abundance</b> with the Royle–Nichols model (Royle &amp; Nichols 2003): the average number of animals per site that could be seen, a relative index that rests on the model's assumptions. The models are fitted on your computer, the way R's unmarked package fits them (Fiske &amp; Chandler 2011). Click <b>Dashboard</b>, then <b>Occupancy…</b>. It's in every plan.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">What it needs</h3>
@@ -450,6 +494,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4">The list is made again each time it loads, and when you reach its end, so it follows your latest reviews and your Project Model as it last retrained. <b>Make again</b> remakes it now. <b>Settings…</b> opens the Occupancy panel, whose sites, occasions, and suggestion settings the list uses.</p>
       <p class="mt-4"><b>When to stop.</b> The panel shows how many of the capture events you've reviewed from the list (the last 50, once there are that many) confirmed a new species-site-week. Once you've reviewed 50 and fewer than 1 in 5 of the last 50 did, it says you can stop. It also says <b>Done</b> when your reviews confirm every species-site-week the suggestions show. Then estimate occupancy from your reviewed images, with <b>Also images not reviewed yet</b> off, as the tests did.</p>
 
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Site covariates</h3>
+      <p class="mt-4">Occupancy and detection can depend on what you know about each place: its habitat, elevation, or distance to water, or whether the camera faces a trail. Click <b>Site covariates…</b>, then <b>Save as CSV…</b> for a file listing every place. Add a column for each covariate in Excel or Numbers, save it as CSV, and click <b>Import a CSV file…</b>. A column of numbers is numeric; any other column is a category. Then tick the covariates that occupancy and detection depend on. Each species gets an effect for each, with its interval, on the logit scale: per standard deviation for a number, and beside the first level for a category. With few sites, use few covariates: with many at once, chance effects can look real.</p>
+
       <h3 class="mt-8 text-lg font-semibold text-slate-900">The results</h3>
       <p class="mt-4">Under <b>Table</b>, a row per species: the sites it was seen at, its <b>Occupancy</b>, the chance of seeing it in an occasion at a site it uses (<b>Seen in 7 days</b>, for week-long occasions), and <b>Animals per site</b>. Each comes with its 95% interval (lower and upper). The <b>Notes</b> column says when to be careful: a species seen at very few sites, a model that didn't settle, or an estimate at its limit. Warnings above the table are about the whole survey. Under <b>Plots</b>, choose one of six:</p>
       <ul class="mt-4 list-disc space-y-2 pl-6">
@@ -461,9 +508,6 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li><b>Chance each site is occupied</b>, for every species and site, given what was seen there.</li>
       </ul>
       <p class="mt-4">Hover over a plot for its numbers. <b>Save as SVG…</b> and <b>Save as PNG…</b> save it, for a report or a paper.</p>
-
-      <h3 class="mt-8 text-lg font-semibold text-slate-900">Site covariates</h3>
-      <p class="mt-4">Occupancy and detection can depend on what you know about each place: its habitat, elevation, or distance to water, or whether the camera faces a trail. Click <b>Site covariates…</b>, then <b>Save as CSV…</b> for a file listing every place. Add a column for each covariate in Excel or Numbers, save it as CSV, and click <b>Import a CSV file…</b>. A column of numbers is numeric; any other column is a category. Then tick the covariates that occupancy and detection depend on. Each species gets an effect for each, with its interval, on the logit scale: per standard deviation for a number, and beside the first level for a category. With few sites, use few covariates: with many at once, chance effects can look real.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Saving the results</h3>
       <ul class="mt-4 list-disc space-y-2 pl-6">
@@ -480,40 +524,15 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li>Fiske, I., &amp; Chandler, R. (2011). unmarked: An R package for fitting hierarchical models of wildlife occurrence and abundance. <i>Journal of Statistical Software</i>, 43(10). <a href="https://doi.org/10.18637/jss.v043.i10" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.18637/jss.v043.i10</a></li>
       </ul>
 
-      <!-- 11 -->
-      <h2 id="models" class="mt-12 text-2xl font-semibold text-slate-900">11. The AI models</h2>
-      <p class="mt-4">WildObserve™ uses three kinds of model to suggest species, plus MegaDetector to find animals, people, and vehicles in the first place.</p>
-
-      <h3 class="mt-8 text-lg font-semibold text-slate-900">SpeciesNet</h3>
-      <p class="mt-4">A general species model from Google, the same for everyone, on every plan. Its suggestions have no tag.</p>
-
-      <h3 class="mt-8 text-lg font-semibold text-slate-900">Your Project Model</h3>
-      <p class="mt-4">Each project's own model, trained on your computer from the boxes you label in that project. It starts once you've labeled a few examples each of two species, and retrains by itself as you review, so it keeps learning your species, cameras, and places. Its suggestions are tagged <b>project</b>. Images marked uncertain, and saves made by the production rules, aren't used to train it. Read <a href="../blog_posts/202611_project_model.html" class="text-emerald-700 underline">how the Project Model learns, and how well it works</a>.</p>
-      <p class="mt-4">In <b>Project &gt; Models…</b>, <b>Your Project Model</b> shows what it knows. <b>Improve now</b> retrains it at once. <b>Versions…</b> lists every version it trained, with how well each did on labels held out from its training, which species it finds, and which it mixes up. <b>Use this version</b> goes back to an earlier one, and <b>Use the newest</b> returns to letting it update. <b>Export your Project Model</b> saves it as a model package.</p>
-      <p class="mt-4">The free Community plan includes a Project Model in the first 3 projects that train one, and the paid plans include any number. Any other project still gets SpeciesNet's suggestions, but doesn't use or train a model of its own. To make room, open <b>Projects…</b> and click <b>Remove from list</b> beside one of those 3 projects. Its folder, and everything in it, stays. When a paid license ends, projects beyond the first 3 keep their models and versions, and use them again with a license.</p>
-
-      <h3 id="look-alikes" class="mt-8 text-lg font-semibold text-slate-900">Labels each species needs</h3>
-      <p class="mt-4">Some species look like others to the models: in SpeciesNet's view, their pictures sit among other species'. Such a look-alike needs more labels before your Project Model comes near its best, and the models' confident mistakes are mostly between look-alikes. In our tests on 28 camera-trap projects, a look-alike needed about 20 labeled capture events, while most other species came near their best within 5.</p>
-      <p class="mt-4">In <b>Project &gt; Models…</b>, <b>Labels each species needs</b> lists the species you've labeled: each one's labeled capture events and places, how many of its closest matches at other places are other species (<b>Overlap</b>), which species it <b>Looks like</b>, and what its labels still want, such as <b>About 12 more, at other places</b>, or <b>Enough</b>. A species is judged once it has 5 labeled capture events at 3 places or more. It's a look-alike when 40% or more of its closest matches are other species, as in our tests; to be more careful, an administrator can lower that, down to 10%. It's in every plan.</p>
-      <p class="mt-4">Look-alikes come up in two more places: the species filter's <b>And its look-alikes</b> lists their images with the chosen species', and the <a href="#rules" class="text-emerald-700 underline">production rules</a> leave a look-alike's confident species for a person to review.</p>
-
-      <h3 class="mt-8 text-lg font-semibold text-slate-900">Production models <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab and Organization</span></h3>
-      <p class="mt-4">A production model is the model a project relies on when no one is reviewing: the <a href="#rules" class="text-emerald-700 underline">production rules</a>, notifications, and email alerts go by it. Unlike your Project Model, it changes only when an administrator chooses another. Its suggestions are tagged <b>production</b>.</p>
-      <p class="mt-4">It can be the project's own Project Model, or a model imported as a model package. We can train one for you from your complete set of labeled images, tested on cameras it never saw and calibrated so its scores mean what they say (see <a href="plans.html" class="text-emerald-700 underline">Plans</a>). To use one:</p>
-      <ol class="mt-4 list-decimal space-y-2 pl-6">
-        <li>In <b>Project &gt; Models…</b>, under <b>Model store</b>, click <b>Import a model package…</b> and choose the package (a zip file). WildObserve™ checks it before adding it. Imported models are available to every project on the computer.</li>
-        <li>Under <b>This project's production model</b>, choose it, say why, and click <b>Use it</b>. Each change is logged with who made it and why.</li>
-      </ol>
-      <p class="mt-4">When the production model changes, WildObserve™ scores the processed images with the new one, and the rules look again at the images still to review. Images the rules saved with an earlier production model keep its species: <b>Send them back to be checked again…</b> puts them back to review, for the rules to look at with the current one.</p>
-
       <!-- 12 -->
       <h2 id="exporting" class="mt-12 text-2xl font-semibold text-slate-900">12. Exporting your data</h2>
       <p class="mt-4">Click <b>Export…</b> in the header. An export holds every reviewed image: its boxes and species, who reviewed it, and whether each box came from the detector or a person. You can also include images not reviewed yet, with the models' predictions only, and images marked uncertain. The formats:</p>
       <ul class="mt-4 list-disc space-y-2 pl-6">
-        <li><b>CSV spreadsheet</b>: one row per box, for Excel, R, or Python. Its last columns give each image's deployment and when it was taken, each box's <a href="#independent-records" class="text-emerald-700 underline">independent record</a> (a number shared by every box of one record), and the independence interval that made them. The Export dialog shows the interval, with <b>Change the interval…</b>. Once the project records them, more columns give each animal's <a href="#animals" class="text-emerald-700 underline">antler points, painted marks, and individual</a>.</li>
+        <li><b>CSV spreadsheet</b>: one row per box, for Excel, R, or Python. Its last columns give each image's deployment and when it was taken, each box's <a href="#independent-records" class="text-emerald-700 underline">independent record</a> (a number shared by every box of one record), and the independence interval that made them. The Export dialog shows the interval, with <b>Change the interval…</b>. Once the project records them, more columns give each animal's <a href="#animals" class="text-emerald-700 underline">individual, painted marks, and antler points</a>.</li>
         <li><b>COCO Camera Traps (JSON)</b>: the format LILA BC and MegaDetector's tools use.</li>
         <li><b>COCO (JSON)</b>: standard COCO, for training and evaluating detectors.</li>
-        <li><b>MegaDetector results (JSON)</b>: the format Timelapse and AddaxAI open. And <b>YOLO labels (zip)</b>, for training YOLO detectors.</li>
+        <li><b>MegaDetector results (JSON)</b>: the format Timelapse and AddaxAI open.</li>
+        <li><b>YOLO labels (zip)</b>: for training YOLO detectors.</li>
         <li><b>Camtrap DP (zip)</b>: the camera-trap data standard GBIF and other platforms read, with each capture event's observations as well as each box's. It needs each camera's location.</li>
         <li><b>R with the ct package (zip)</b>: the Camtrap DP package, with an R script and an R Markdown report for R's ct package (Gandaho &amp; Palencia 2026): independent records and trap rates, activity and overlap, diversity, and abundance once the cameras have <a href="#deployments" class="text-emerald-700 underline">viewsheds</a>. RStudio knits the report to a web page, and its settings can be changed as it knits. It needs each camera's location.</li>
         <li><b>Wildlife Insights bulk upload (zip)</b>: the CSV files Wildlife Insights' bulk upload takes. It needs each camera's location.</li>
@@ -557,7 +576,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Email alerts</h3>
       <p class="mt-4">Email alerts tell people away from the computer when a species of concern turns up in a watched folder. They go through your own mail server, never ours. Set them up in <b>Rules… &gt; Alerts by email…</b>:</p>
       <ol class="mt-4 list-decimal space-y-2 pl-6">
-        <li><b>Mail server</b>, once for every project on the computer. <b>Fill in for</b> sets the server, port, and security for Gmail, iCloud Mail, Yahoo Mail, or Fastmail. Enter your <b>mail account's</b> user name (usually its email address) and password. Most mail accounts need an <b>app password</b> for this, made in the account's security settings: in Gmail, turn on 2-Step Verification, then make one under App passwords (<a href="https://support.google.com/mail/answer/185833" class="text-emerald-700 underline">Google's help</a>). Outlook.com doesn't allow it, and Microsoft 365 only where your IT turns on SMTP sign-in; a mail-sending service such as Amazon SES works too. Click <b>Save mail server</b>. The password is kept in your Mac's Keychain, or on Windows and Linux in a file only your user account can read.</li>
+        <li><b>Mail server</b>, set once for every project on the computer. <b>Fill in for</b> sets the server, port, and security for Gmail, iCloud Mail, Yahoo Mail, or Fastmail. Enter your <b>mail account's</b> user name (usually its email address) and password. Most mail accounts need an <b>app password</b> for this, made in the account's security settings: in Gmail, turn on 2-Step Verification, then make one under App passwords (<a href="https://support.google.com/mail/answer/185833" class="text-emerald-700 underline">Google's help</a>). Outlook.com doesn't allow it, and Microsoft 365 only where your IT turns on SMTP sign-in; a mail-sending service such as Amazon SES works too. Click <b>Save mail server</b>. The password is kept in your Mac's Keychain, or on Windows and Linux in a file only your user account can read.</li>
         <li><b>This project</b>: list the addresses alerts go to, and turn on <b>Send alerts for this project</b>. Optionally, <b>Attach the image</b>: a smaller copy with a box around what was found, and none of the original's metadata. You can also set how long to wait before another alert about the same species at the same deployment.</li>
         <li><b>Send a test</b> to check it all works.</li>
       </ol>
@@ -603,7 +622,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">People</h3>
       <p class="mt-4">Click your name at the top right for your account: <b>Change password</b> and <b>Sign out</b>. Administrators also find <b>People</b> there, and <a href="#sharing" class="text-emerald-700 underline">Sharing</a>. <b>People</b> is everyone who uses WildObserve™ on this computer. <b>Add a person</b> with their email address, name, and a password, as a reviewer or an administrator. Reviewers review images; administrators can also manage people, the rules, alerts, and the models a project uses. A turned-off account can't sign in, and its reviews keep its name.</p>
 
-      <h3 class="mt-8 text-lg font-semibold text-slate-900">Licenses</h3>
+      <h3 id="licenses" class="mt-8 text-lg font-semibold text-slate-900">Licenses</h3>
       <p class="mt-4">The free Community plan needs no license. For a paid plan, choose <b>WildObserve &gt; License…</b> in the menu bar (on Windows and Linux, <b>License</b> in the menu under your name) and enter your license key under <b>Activate with a license key</b>. On a computer that can't go online, choose the license file you received instead (<b>Choose license file…</b>; its name ends in <code class="rounded bg-slate-100 px-1">.wolicense</code>).</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">About</h3>
@@ -674,7 +693,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Getting help</h3>
       <p class="mt-4">In <b>WildObserve &gt; About WildObserve</b> (on Windows and Linux, <b>About</b>), click <b>Save diagnostic report</b>, and email it to <a href="mailto:info@qsc.earth" class="font-semibold text-emerald-700 underline">info@qsc.earth</a> with a description of the problem.</p>
 
-      <h2 class="mt-12 text-2xl font-semibold text-slate-900">Your privacy</h2>
+      <h2 id="privacy" class="mt-12 text-2xl font-semibold text-slate-900">Your privacy</h2>
       <p class="mt-4">WildObserve™ runs on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. It goes online only to check for updates, activate a license, sign you in with Google if you choose to, and send email alerts if you opt in. Shared projects pass project data only between your own computers: on your own network, or through a VPN, if you set one up to share with computers elsewhere. The <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a> has the details.</p>
 
       <p class="mt-10 text-sm text-slate-500">See also <a href="plans.html" class="text-emerald-700 underline">Plans</a>, the <a href="terms.html" class="text-emerald-700 underline">Terms of Service</a>, and the <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a>.</p>
