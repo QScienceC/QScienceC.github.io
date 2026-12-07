@@ -285,7 +285,7 @@
           <i>Which species have enough records for occupancy models?</i></li>
         <li><b>Individuals:</b> <i>Which bobcats have been identified, and where was each one seen?</i></li>
         <li><b>The review:</b> <i>How many images are left to review?</i> <i>Which species need more labels?</i>
-          <i>How accurate are the AI's suggestions?</i></li>
+          <i>How accurate are the model's suggestions?</i></li>
         <li><b>Using WildObserve:</b> <i>How do I add site covariates?</i> <i>What's a camera-day?</i> These are answered from the
           user guide, which comes with the app.</li>
       </ul>
@@ -373,7 +373,7 @@ WildObserve worked out the answer from the project's data. A language model on t
         in data centers, which you reach over the internet.
       </p>
       <p>
-        Ask uses <a href="https://huggingface.co/Qwen/Qwen3.5-4B">Qwen3.5 4B</a>, an open model that Alibaba's Qwen team released in 2026.
+        WildObserve's Ask uses <a href="https://huggingface.co/Qwen/Qwen3.5-4B">Qwen3.5 4B</a>, an open model that Alibaba's Qwen team released in 2026.
         Like the others, it's built on the transformer. It has 4 billion parameters, and compressed it's a 2.7 GB file, small enough to run
         on a laptop. WildObserve runs it with <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>, open-source software for running
         language models on your own computer, and starts it so that it accepts connections only from that computer and never goes online.
@@ -405,7 +405,7 @@ WildObserve worked out the answer from the project's data. A language model on t
       <h2 class="text-2xl font-semibold text-gray-800">What it needs</h2>
       <ul class="list-disc pl-8 space-y-2">
         <li>Questions about using WildObserve need no download: the user guide answers them.</li>
-        <li>For questions about your data, download the model once, from Ask (2.7 GB). After that, Ask works without the internet.</li>
+        <li>For questions about your data, download the model once, from the Ask tab (2.7 GB). After that, Ask works without the internet.</li>
         <li>A project's first question takes longer, while the model reads the project's lists of species and places; later ones take seconds.</li>
         <li>On Windows and Linux, the model runs on the processor, so on a slower computer a project's first question can take a few minutes.
           There, it needs a processor with AVX2, which most made since about 2015 have.</li>
