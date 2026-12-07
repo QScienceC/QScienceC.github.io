@@ -179,7 +179,7 @@
           <li><a href="#reviewing" class="underline">Review each image</a>: confirm or correct the boxes and species, then <b>Save &amp; next</b>.</li>
           <li><a href="#exporting" class="underline">Export</a> your reviewed data for analysis or sharing.</li>
         </ol>
-        <p class="mt-3 text-sky-950/80">Everything happens on your computer. Your images, their metadata, and your annotations stay there.</p>
+        <p class="mt-3 text-sky-950/80">Everything happens on your computer. Your images, their metadata, and your annotations stay there. Stuck? Click <a href="#ask" class="underline">Ask</a> in the header, and ask in your own words.</p>
       </aside>
 
       <nav class="mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-5" aria-label="Contents">
@@ -201,6 +201,7 @@
           <li><a href="#sharing" class="text-emerald-700 hover:underline">Shared projects</a></li>
           <li><a href="#people" class="text-emerald-700 hover:underline">People, licenses, and settings</a></li>
           <li><a href="#shortcuts" class="text-emerald-700 hover:underline">Keyboard shortcuts</a></li>
+          <li><a href="#ask" class="text-emerald-700 hover:underline">Ask</a></li>
           <li><a href="#troubleshooting" class="text-emerald-700 hover:underline">Troubleshooting</a></li>
         </ol>
         <p class="mt-3 text-sm"><a href="#privacy" class="text-emerald-700 hover:underline">Your privacy</a></p>
@@ -291,6 +292,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li><b>Moved?</b> appears when a folder can't be found, because it was moved or its drive isn't connected. Connect the drive, or click <b>Find it…</b> and point it at where the folder is now. If its images were rearranged as they moved (into other subfolders, say), WildObserve says they aren't there as they were and offers <b>Look for them in …</b>: it adds that folder and finds each moved image anywhere in it by its contents, with its reviews. Adding the folder they're in now with <b>Add a folder…</b> does the same.</li>
         <li><b>Remove…</b> takes a folder out of the project, with its images and their boxes and suggestions, when none of its images has a review: a folder added by mistake, say, or one emptied as its images were found elsewhere. The files stay where they are. A folder with reviewed images stays, so their reviews aren't lost.</li>
       </ul>
+      <p class="mt-4">WildObserve™ reads <code class="rounded bg-slate-100 px-1">.jpg</code>, <code class="rounded bg-slate-100 px-1">.jpeg</code>, and <code class="rounded bg-slate-100 px-1">.png</code> images, and <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code>, <code class="rounded bg-slate-100 px-1">.m4v</code>, and <code class="rounded bg-slate-100 px-1">.avi</code> <a href="#videos" class="text-emerald-700 underline">videos</a>. <b>Images…</b> says how many of each a folder has.</p>
       <p class="mt-4">If a folder is in iCloud Drive or another cloud service, make it available offline first: images that are only online download as WildObserve reads them, which is slow.</p>
       <p class="mt-4"><b>Copies of an image</b> (the same file in two folders) are noticed and processed, reviewed, and exported once. They're in the <b>Duplicates</b> list, in the <b>Show</b> menu. For images processed before WildObserve checked for copies, click <b>Find duplicates among … images processed earlier</b> in <b>Images…</b>.</p>
       <p id="file-labels" class="mt-4"><b>Labels already in the files.</b> If your images were labeled in software that writes species tags into the image files, such as ct, camtrapR, digiKam, or Lightroom (<code class="rounded bg-slate-100 px-1">Species|Deer</code>, say), WildObserve™ reads the tags as it adds the images. Where a label is clear (one species, and the detector found animals, or empty, and it found nothing), the image is saved as reviewed with it, and your Project Model learns from it as from your own labels. The rest wait for you, with what the file says (<b>In the file: …</b>) above the image. They're all in the <b>Labeled in their files</b> list. Images added before version 0.13.4 aren't read again.</p>
@@ -308,6 +310,23 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4">The header shows progress and the time left. <b>Pause</b> stops after the current image. To carry on where it stopped, click <b>Resume</b>, or after reopening WildObserve™, <b>Process … images</b>. You can review while processing continues.</p>
       <p class="mt-4">While images are processed, a Mac doesn't go to sleep. On Windows and Linux, closing the window quits WildObserve and stops processing until you open it again, and the computer can still go to sleep. For a long run, turn sleep off: in Windows' power settings, or on Linux, <b>Automatic Suspend</b> in Settings &gt; Power.</p>
       <p class="mt-4">Processing uses your computer's own hardware: a Mac's AI hardware, the processor on Windows, or on Linux an <a href="#nvidia" class="text-emerald-700 underline">NVIDIA graphics card</a> or the processor. Nothing is sent anywhere.</p>
+
+      <h3 id="videos" class="mt-8 text-lg font-semibold text-slate-900">Videos</h3>
+      <p class="mt-4">Many trail cameras record videos, instead of photos or after one. WildObserve™ finds the videos in your image folders as it finds images, on every plan. Processing takes a frame from each second of a video, from the middle of the second, so not the dark first frame some cameras record. A video longer than 5 minutes gives 300 frames, spread over it. Each frame is then an image of the project: it's processed, reviewed, and exported like any other, and counted in the Dashboard, occupancy, rules, and alerts. Watched folders and copying from a drive bring in videos too. The button in the header says how many images will come from videos, such as <b>Process 1,240 images, 600 from 20 videos</b>.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Reviewing.</b> A frame is named for its video and its time in it, such as <b>IMG_0001.MP4 · 0:03.5</b>. Click <b>▶ Video</b> beside the name to play the video from that moment. WildObserve's window doesn't play <code class="rounded bg-slate-100 px-1">.avi</code> videos: click <b>Show in Finder</b> (on Windows, <b>Show in File Explorer</b>; on Linux, <b>Show in Files</b>) and open it in a video player, such as VLC.</li>
+        <li><b>Capture times.</b> A frame's capture time is when its video began, by the camera's clock, plus the frame's time in the video, so a video's frames fall in one <a href="#capture-events" class="text-emerald-700 underline">capture event</a>. A video the camera didn't date goes by its file's date, as images do.</li>
+        <li><b>Copies.</b> A video in two folders is noticed by its contents, and its frames are taken once.</li>
+        <li><b>Exports.</b> The CSV export adds <b>video</b> and <b>video_time</b> columns, and COCO and the provenance JSON name each frame's video and time. In Camtrap DP, each video is one media file, and its frames' animals are its observations, at their times.</li>
+        <li><b>Where the frames are kept.</b> Frames are saved as JPEG images in the project's folder (in <code class="rounded bg-slate-100 px-1">video_frames</code>), never beside your videos, so a project with many videos takes more space. Removing an image folder from the project removes its videos' frames too.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ reads videos with your computer's own software, so which videos it can read depends on the computer:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code>, and <code class="rounded bg-slate-100 px-1">.m4v</code> videos (H.264, HEVC, or Motion JPEG). In <code class="rounded bg-slate-100 px-1">.avi</code>, only Motion JPEG, which many older and cheaper cameras record; convert any other <code class="rounded bg-slate-100 px-1">.avi</code> to <code class="rounded bg-slate-100 px-1">.mp4</code> first.</li>
+        <li><b>Linux:</b> whatever ffmpeg reads, which is nearly every video. apt installs ffmpeg along with WildObserve; if it's missing, run <code class="rounded bg-slate-100 px-1">sudo apt install ffmpeg</code>.</li>
+        <li><b>Windows:</b> Motion JPEG <code class="rounded bg-slate-100 px-1">.avi</code> videos. For other videos, install ffmpeg for now: in PowerShell, run <code class="rounded bg-slate-100 px-1">winget install Gyan.FFmpeg</code>, then open WildObserve again.</li>
+      </ul>
+      <p class="mt-4">Videos that couldn't be read are listed in <b>Images…</b>, each with the reason. After installing ffmpeg, say, click <b>Try again</b> there, and processing takes their frames.</p>
 
       <!-- 4 -->
       <h2 id="deployments" class="mt-12 text-2xl font-semibold text-slate-900">4. Deployments and capture events</h2>
@@ -542,6 +561,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
         <li><b>Antler points (zip)</b> and <b>Painted marks (zip)</b>: each animal cropped at full size with its <a href="#antler-points" class="text-emerald-700 underline">points</a> or a mask of its <a href="#painted-marks" class="text-emerald-700 underline">paint</a>, for training a model.</li>
         <li><b>JSON with full provenance</b>: how each record came to be, for a methods section, an audit, or a later re-analysis: what the models said beside what reviewers saved, and every save.</li>
       </ul>
+      <p class="mt-4">For frames taken from <a href="#videos" class="text-emerald-700 underline">videos</a>, exports name each frame's video and its time in it.</p>
       <p class="mt-4">Formats that need locations offer <b>Edit deployments…</b> to fill them in. Exports with an R script list the papers to cite with it. Exports are files on your computer; where they go next is up to you.</p>
 
       <!-- 13 -->
@@ -628,7 +648,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">About</h3>
       <p class="mt-4"><b>WildObserve &gt; About WildObserve</b> (on Windows and Linux, <b>About</b> at the top right) has:</p>
       <ul class="mt-4 list-disc space-y-2 pl-6">
-        <li><b>Updates</b>: whether a newer version is out. Untick <b>Go online to check for updates and activate licenses</b> to keep WildObserve™ offline; email alerts stop too. Everything else works offline.</li>
+        <li><b>Updates</b>: whether a newer version is out. Untick <b>Go online to check for updates and activate licenses</b> to keep WildObserve™ offline; email alerts stop too, and <a href="#ask" class="text-emerald-700 underline">Ask</a>'s model can't be downloaded. Everything else works offline.</li>
         <li><b>Working in the background</b> (Mac): <b>Open WildObserve when you log in</b>.</li>
         <li><b>Diagnostic report</b>: <b>Save diagnostic report</b> saves a zip of WildObserve's log and a description of your computer and settings, with no images, species, or reviews. WildObserve doesn't send it anywhere; email it to us with your question.</li>
         <li>The AI models and open-source software WildObserve™ is built with, and their licenses.</li>
@@ -663,7 +683,31 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4"><b>Comparing individuals:</b> <kbd>↑</kbd> and <kbd>↓</kbd> go through the individuals, <kbd>←</kbd> and <kbd>→</kbd> through one's photos, <kbd>Enter</kbd> chooses the one shown, <kbd>N</kbd> adds a new individual, and <kbd>Esc</kbd> closes.</p>
 
       <!-- 17 -->
-      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">17. Troubleshooting</h2>
+      <h2 id="ask" class="mt-12 text-2xl font-semibold text-slate-900">17. Ask</h2>
+      <p class="mt-4">Click <b>Ask</b> in the header, and a column opens beside the review where you can ask about your project, or about using WildObserve™, in your own words. Ask is in every plan. Type a question and press <kbd>Enter</kbd> (<kbd>Shift+Enter</kbd> starts a new line), or click one of the example questions.</p>
+
+      <h3 id="ask-how" class="mt-8 text-lg font-semibold text-slate-900">How to do something</h3>
+      <p class="mt-4">Questions about using WildObserve™ are answered from this user guide, which comes with the app, so they need no download. Ask shows the passage that answers best, with links to others that may help. Ask what a word means, such as <i>What's a camera-day?</i>, and it explains it. Ask about the papers behind WildObserve™, or how to cite it, and it gives their links.</p>
+
+      <h3 id="ask-data" class="mt-8 text-lg font-semibold text-slate-900">Questions about your data</h3>
+      <p class="mt-4">To ask about your project's data, download Ask's model once: in Ask, click <b>Download the model (2.7 GB)</b>. It's a small language model that runs on your computer, not a chatbot online. It reads your question, and WildObserve™ works out the answer from your project, as its own panels do. Nothing from your project leaves the computer. The download needs the internet; <b>Stop</b> keeps what's downloaded, for next time. Read <a href="../blog_posts/202612_ask.html" class="text-emerald-700 underline">how Ask answers from your data, and why its model can be small</a>.</p>
+      <p class="mt-4">With the model, Ask answers questions like these, about your project's species, places, and dates:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Where and when:</b> the species seen at a place; where a species was seen, and when it was last seen; the places two species share; how often two species were seen at the same place close together in time; and a species' largest group.</li>
+        <li><b>How often:</b> a species' <a href="#independent-records" class="text-emerald-700 underline">independent records</a>, by place, month, year, or hour, and per 100 camera-days; camera-days in all and at each place, and when each camera wasn't running; animals by sex and life stage; and people and vehicles.</li>
+        <li><b>Occupancy and abundance:</b> a species' occupancy, the chance it occupies each place, its Royle–Nichols abundance, how site covariates affect them, its detection probability and detection history, and which species have enough records for the models. These use the settings saved in <a href="#occupancy" class="text-emerald-700 underline">Occupancy</a>.</li>
+        <li><b>Individuals:</b> the <a href="#individuals" class="text-emerald-700 underline">individuals</a> identified of a species, and where each was seen. For density, it points you to the export for R.</li>
+        <li><b>The review:</b> how many images are reviewed and left to review, and how many each person reviewed (everyone's for administrators; your own for reviewers); images with missing dates, or dates outside their deployment's; the images the AI is least sure of; which species need more labels; how accurate the AI's suggestions are; and what the AI found in the image open in Review.</li>
+      </ul>
+      <p class="mt-4">Each answer ends with a line in grey saying how WildObserve™ read the question: the species, place, and dates, and what it counted. If it misread the question, that line shows it; ask again in other words. Answers count reviewed images only, and say how many images nobody has reviewed yet. Dates such as 6/1 are read the way your computer's region writes them.</p>
+      <p class="mt-4"><b>Show the images in Review</b> under an answer opens the images it counted. <b>Save as CSV…</b> saves an answer's table, with a README file beside it giving the question, the answer, and what it counted. Ask remembers your last few questions, so a follow-up such as <i>And in 2025?</i> carries on from them.</p>
+
+      <h3 id="ask-model" class="mt-8 text-lg font-semibold text-slate-900">The model on your computer</h3>
+      <p class="mt-4">A project's first question takes longer, while the model reads the project's lists of species and places; later ones take seconds. On Windows and Linux, the model runs on the processor, so on a slower computer a project's first question can take a few minutes. There, it needs a processor with AVX2, which most made since about 2015 have, though some low-cost Celeron and Pentium processors don't. Without one, the user guide answers questions.</p>
+      <p class="mt-4">The model takes 2.7 GB on the computer, shared by everyone who uses WildObserve™ there. An administrator can remove it with <b>Remove the Ask model</b>, at the bottom of Ask, and anyone can download it again. If WildObserve™ is kept offline (in <a href="#people" class="text-emerald-700 underline">About</a>), the model can't be downloaded, and the user guide answers questions.</p>
+
+      <!-- 18 -->
+      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">18. Troubleshooting</h2>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">macOS says WildObserve is in use when I try to replace or delete it</h3>
       <p class="mt-4">It's still running, probably in the background for a watched folder. Click the WildObserve icon in the menu bar and choose <b>Quit</b>, or press ⌘Q with its window in front. Then replace it. If you have several WildObserve disk images open, eject the old ones first, so you drag the new version.</p>
@@ -694,7 +738,7 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4">In <b>WildObserve &gt; About WildObserve</b> (on Windows and Linux, <b>About</b>), click <b>Save diagnostic report</b>, and email it to <a href="mailto:info@qsc.earth" class="font-semibold text-emerald-700 underline">info@qsc.earth</a> with a description of the problem.</p>
 
       <h2 id="privacy" class="mt-12 text-2xl font-semibold text-slate-900">Your privacy</h2>
-      <p class="mt-4">WildObserve™ runs on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. It goes online only to check for updates, activate a license, sign you in with Google if you choose to, and send email alerts if you opt in. Shared projects pass project data only between your own computers: on your own network, or through a VPN, if you set one up to share with computers elsewhere. The <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a> has the details.</p>
+      <p class="mt-4">WildObserve™ runs on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. It goes online only to check for updates, activate a license, sign you in with Google if you choose to, send email alerts if you opt in, and download Ask's model if you ask for it. Shared projects pass project data only between your own computers: on your own network, or through a VPN, if you set one up to share with computers elsewhere. The <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a> has the details.</p>
 
       <p class="mt-10 text-sm text-slate-500">See also <a href="plans.html" class="text-emerald-700 underline">Plans</a>, the <a href="terms.html" class="text-emerald-700 underline">Terms of Service</a>, and the <a href="privacy.html" class="text-emerald-700 underline">Privacy Policy</a>.</p>
     </article>

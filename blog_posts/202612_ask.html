@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SLH2Y342RP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SLH2Y342RP');
+  </script>
+  <!-- End Google tag -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ask Questions About Your Camera-Trap Data in Your Own Words | QSC</title>
+  <meta name="description" content="Ask WildObserve about your camera-trap data in your own words. A small language model on your computer reads the question, and your project's data give the answer." />
+  <meta name="author" content="Mikey Tabak, PhD" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ask questions about your camera-trap data in your own words" />
+  <meta property="og:description" content="WildObserve's Ask: a small language model on your computer reads the question, and your project's data give the answer." />
+  <meta property="og:url" content="https://www.qsc.earth/blog_posts/202612_ask.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ask questions about your camera-trap data in your own words" />
+  <meta name="twitter:description" content="WildObserve's Ask: a small language model on your computer reads the question, and your project's data give the answer." />
+  <meta name="twitter:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+
+  <link rel="icon" href="../images/logo.webp" />
+  <link rel="canonical" href="https://www.qsc.earth/blog_posts/202612_ask.html" />
+
+  <!-- What Ask does is in the user guide's section 17 (WildObserve 0.14.6). The example answer and
+       its README are Ask's own output, word for word, on a three-camera test project.
+       The model: huggingface.co/Qwen/Qwen3.5-4B (4B parameters, Qwen Team, 2026, Apache-2.0). -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Ask questions about your camera-trap data in your own words",
+      "description": "Ask WildObserve about your camera-trap data in your own words. A small language model on your computer reads the question, and your project's data give the answer.",
+      "image": "https://www.qsc.earth/images/wildobserve_social.jpg",
+      "datePublished": "2026-12-07",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.qsc.earth/about.html#mikey-tabak",
+        "name": "Mikey Tabak"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.qsc.earth/#organization",
+        "name": "Quantitative Science Consulting",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.qsc.earth/images/logo.webp"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.qsc.earth/blog_posts/202612_ask.html"
+      },
+      "about": { "@id": "https://www.qsc.earth/WildObserve/#software" }
+    }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .article_body {
+      background: linear-gradient(to bottom, #f8fafc 0%, #ffffff 18rem);
+    }
+
+    .blog_article p {
+      color: #1f2937;
+      line-height: 1.9;
+    }
+
+    .blog_article h2 {
+      letter-spacing: -0.01em;
+      padding-bottom: 0.45rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 2px solid #d1fae5;
+    }
+
+    .blog_article a:not(.button_link) {
+      color: #15803d;
+      text-decoration: underline;
+    }
+
+    .intro_note {
+      background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+      border: 1px solid #a7f3d0;
+      border-radius: 1rem;
+      padding: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .intro_note {
+        padding: 1.5rem;
+      }
+    }
+
+    .conclusion_panel {
+      background: #1f2937;
+      color: #f9fafb;
+    }
+
+    .blog_article .conclusion_panel p {
+      color: #f9fafb;
+    }
+
+    .blog_article .conclusion_panel a {
+      color: #bbf7d0;
+    }
+
+    /* An answer as the Ask column shows it, in the app's colours. */
+    .ask_window {
+      background: #f1f5f4;
+      border: 1px solid #d7e1df;
+      border-radius: 0.9rem;
+      padding: 1.25rem;
+      color: #15292e;
+      font-size: 0.95rem;
+      box-shadow: 0 1px 2px rgba(15, 76, 92, 0.06), 0 6px 18px rgba(15, 76, 92, 0.08);
+    }
+
+    .blog_article .ask_window p {
+      color: #15292e;
+      line-height: 1.6;
+      margin: 0.25rem 0;
+    }
+
+    .blog_article .ask_window p.ask_question {
+      margin: 0 0 0.6rem auto;
+      width: fit-content;
+      max-width: 90%;
+      padding: 0.4rem 0.7rem;
+      background: #e4f0e9;
+      border-radius: 10px 10px 2px 10px;
+    }
+
+    .ask_answer {
+      padding-left: 0.7rem;
+      border-left: 3px solid #d7e1df;
+    }
+
+    .ask_answer table {
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      margin: 0.5rem 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ask_answer th,
+    .ask_answer td {
+      padding: 0.2rem 1rem 0.2rem 0;
+      text-align: left;
+      border-bottom: 1px solid #d7e1df;
+      white-space: nowrap;
+    }
+
+    .ask_answer td.number {
+      text-align: right;
+    }
+
+    .ask_button {
+      display: inline-block;
+      margin: 0.25rem 0;
+      padding: 0.2rem 0.7rem;
+      font-size: 0.85rem;
+      background: #ffffff;
+      border: 1px solid #d7e1df;
+      border-radius: 0.4rem;
+    }
+
+    .blog_article .ask_window p.ask_reading {
+      font-size: 0.8rem;
+      color: #5b6f74;
+    }
+
+    .readme_file {
+      background: #f8fafc;
+      border: 1px solid #e5e7eb;
+      border-radius: 0.75rem;
+      padding: 1rem 1.25rem;
+      font-size: 0.85rem;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      color: #1f2937;
+    }
+  </style>
+</head>
+<body class="article_body text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="../index.html" class="flex items-center space-x-3">
+        <img src="../images/logo.webp" alt="QSC logo" class="h-10 w-10" />
+        <span class="text-xl font-bold text-gray-800">Quantitative Science Consulting</span>
+      </a>
+
+      <button id="menu-toggle" class="md:hidden text-gray-800 focus:outline-none" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <nav id="menu" class="hidden md:flex md:space-x-4 lg:space-x-6 text-sm font-semibold">
+        <a href="../index.html" class="hover:text-green-600">Home</a>
+        <a href="../about.html" class="hover:text-green-600">About</a>
+        <a href="../services.html" class="hover:text-green-600">Services</a>
+        <a href="../WildObserve/" class="hover:text-green-600">WildObserve</a>
+        <a href="../mission.html" class="hover:text-green-600">Mission</a>
+        <a href="../blog.html" class="hover:text-green-600">Blog</a>
+        <a href="../contact.html" class="hover:text-green-600">Contact</a>
+      </nav>
+    </div>
+
+    <nav id="mobile-menu" class="hidden flex-col space-y-2 px-4 pt-2 pb-4 text-sm font-semibold bg-white shadow-md md:hidden">
+      <a href="../index.html" class="block hover:text-green-600">Home</a>
+      <a href="../about.html" class="block hover:text-green-600">About</a>
+      <a href="../services.html" class="block hover:text-green-600">Services</a>
+      <a href="../WildObserve/" class="block hover:text-green-600">WildObserve</a>
+      <a href="../mission.html" class="block hover:text-green-600">Mission</a>
+      <a href="../blog.html" class="block hover:text-green-600">Blog</a>
+      <a href="../contact.html" class="block hover:text-green-600">Contact</a>
+    </nav>
+  </header>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const mobile_menu = document.getElementById('mobile-menu');
+
+    toggle.addEventListener('click', () => {
+      mobile_menu.classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-green-100 to-blue-100 py-20 px-6 text-center">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+        Ask Questions About Your Camera-Trap Data in Your Own Words
+      </h1>
+      <p class="text-lg md:text-xl mb-2">WildObserve™'s Ask: a small language model on your computer reads the question, and your project's data give the answer</p>
+      <p class="text-md text-gray-600">Mikey Tabak, PhD &bull; December 2026</p>
+    </div>
+  </section>
+
+  <!-- Blog Content -->
+  <main class="blog_article max-w-4xl mx-auto px-6 py-14 md:py-16 space-y-10 text-lg leading-relaxed">
+    <section class="intro_note space-y-5">
+      <p class="text-xl md:text-2xl font-medium text-gray-800 leading-relaxed">
+        Where were coyotes seen last spring? How many images are left to review? Answering questions like these usually means filtering
+        a spreadsheet or writing code. In <a href="../WildObserve/">WildObserve™</a>, you can type them into <b>Ask</b> and get the answer,
+        often with a table you can save.
+      </p>
+      <div class="bg-white/70 border border-green-100 rounded-xl p-4 md:p-5">
+        <p class="text-base font-semibold text-green-900 mb-2">In short</p>
+        <ul class="grid md:grid-cols-2 gap-x-6 gap-y-2 text-base text-gray-700">
+          <li>✓ Questions about your species, places, and dates</li>
+          <li>✓ Every number counted from your own data</li>
+          <li>✓ Tables saved as CSV, with a README</li>
+          <li>✓ Runs on your computer, in every plan</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">What you can ask</h2>
+      <p>
+        Click <b>Ask</b> in WildObserve's header, and a column opens beside the review. Type a question, or click one of the examples.
+        Ask answers questions about your project's species, places, and dates, such as these:
+      </p>
+      <ul class="list-disc pl-8 space-y-3">
+        <li><b>Where and when:</b> <i>Which species were seen at each place?</i> <i>When was a gray fox last seen?</i>
+          <i>How often were coyotes and gray foxes at the same place within an hour of each other?</i></li>
+        <li><b>How often:</b> <i>How many coyote records per 100 camera-days at each place?</i> <i>What time of day are bobcats most active?</i>
+          <i>When wasn't each camera running?</i></li>
+        <li><b>Occupancy and abundance:</b> <i>What's the occupancy of gray fox?</i> <i>How does elevation affect bobcat occupancy?</i>
+          <i>Which species have enough records for occupancy models?</i></li>
+        <li><b>Individuals:</b> <i>Which bobcats have been identified, and where was each one seen?</i></li>
+        <li><b>The review:</b> <i>How many images are left to review?</i> <i>Which species need more labels?</i>
+          <i>How accurate are the model's suggestions?</i></li>
+        <li><b>Using WildObserve:</b> <i>How do I add site covariates?</i> <i>What's a camera-day?</i> These are answered from the
+          user guide, which comes with the app.</li>
+      </ul>
+      <p>
+        Answers count reviewed images only, and say how many images nobody has reviewed yet. Occupancy and abundance answers use the settings
+        saved in WildObserve's Occupancy panel. Ask remembers your last few questions, so a follow-up such as <i>And in 2025?</i>
+        carries on from the question before it.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">What an answer looks like</h2>
+      <p>
+        Each answer is a sentence or two, often with a table. Here's one from a small test project with three cameras:
+      </p>
+      <figure class="space-y-3">
+        <div class="ask_window" role="group" aria-label="An answer in Ask">
+          <p class="ask_question">How many coyote records per 100 camera-days at each place?</p>
+          <div class="ask_answer">
+            <p>Coyote: 6.38 independent records per 100 camera-days at 3 places over the whole survey, 15 December 2025 to 20 May 2026. Not counted: 1 image nobody has reviewed yet.</p>
+            <div class="overflow-x-auto">
+              <table>
+                <thead>
+                  <tr><th>Place</th><th>Independent records</th><th>Camera-days</th><th>Per 100 camera-days</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td>Ridge</td><td class="number">2</td><td class="number">6</td><td class="number">33.33</td></tr>
+                  <tr><td>Creek</td><td class="number">1</td><td class="number">19</td><td class="number">5.26</td></tr>
+                  <tr><td>Meadow</td><td class="number">0</td><td class="number">22</td><td class="number">0</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <span class="ask_button">Save as CSV…</span>
+            <p class="ask_reading">Coyote · every place · over the whole survey, 15 December 2025 to 20 May 2026 · independent records of reviewed images (30-minute independence interval)</p>
+          </div>
+        </div>
+        <figcaption class="text-base text-gray-600">
+          An answer in Ask: the answer, its table, the button that saves the table, and a grey line saying what WildObserve counted.
+        </figcaption>
+      </figure>
+      <p>
+        <b>The grey line</b> at the end of every answer says how WildObserve read your question: the species, the place, the dates, and what it counted.
+        Here it counted independent records, using the project's 30-minute independence interval. If Ask misread the question, the line shows it,
+        and you can ask again in other words.
+      </p>
+      <p>
+        <b>Show the images in Review</b> appears under answers about particular images, such as when a species was last seen. It opens those images
+        in Review, so you can look at them yourself.
+      </p>
+      <p>
+        <b>Save as CSV…</b> saves the table, ready for Excel or R. A table on its own doesn't say what it counted, so Ask saves a README file beside it.
+        For the answer above, the README says:
+      </p>
+      <pre class="readme_file">How many coyote records per 100 camera-days at each place?
+
+Asked in WildObserve 0.14.6 (Ask) on 7 December 2026, about the project Test cameras.
+
+The answer: Coyote: 6.38 independent records per 100 camera-days at 3 places over the whole survey, 15 December 2025 to 20 May 2026. Not counted: 1 image nobody has reviewed yet.
+
+What it counted: Coyote · every place · over the whole survey, 15 December 2025 to 20 May 2026 · independent records of reviewed images (30-minute independence interval)
+
+The table: wildobserve-Test-cameras-2026-12-07.ask-how-many-coyote-records-per-100-camera-days-at-each-place.csv, 3 rows, with the columns Place, Independent records, Camera-days, and Per 100 camera-days.
+
+WildObserve worked out the answer from the project's data. A language model on this computer only read the question; "What it counted" says how WildObserve interpreted it.</pre>
+      <p>
+        When you send the table to a colleague, or open it again next year, the README tells you where it came from.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">A small language model, not a chatbot</h2>
+      <p>
+        Ask uses a large language model (LLM), the same kind of AI that's behind ChatGPT and Claude.
+        But it's much smaller than those models, and it has a much smaller job.
+      </p>
+      <p>
+        Language models aren't new. A language model predicts the next word from the words before it, and the word suggestions on a phone's keyboard
+        come from a simple one. Today's LLMs are built on the <a href="https://arxiv.org/abs/1706.03762">transformer</a>, a design Google researchers
+        published in 2017, nearly a decade ago, and ChatGPT made them famous in 2022. (An <a href="ai_definition.html">earlier post</a> explains
+        where LLMs fit within AI.)
+      </p>
+      <p>
+        Much of what has changed since then is size. A model's size is counted in parameters, the numbers it learns in training.
+        OpenAI's GPT-3 had 175 billion in 2020. The companies behind ChatGPT and Claude don't publish how big their models are now, and the models run
+        in data centers, which you reach over the internet.
+      </p>
+      <p>
+        WildObserve's Ask uses <a href="https://huggingface.co/Qwen/Qwen3.5-4B">Qwen3.5 4B</a>, an open model that Alibaba's Qwen team released in 2026.
+        Like the others, it's built on the transformer. It has 4 billion parameters, and compressed it's a 2.7 GB file, small enough to run
+        on a laptop. WildObserve runs it with <a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a>, open-source software for running
+        language models on your own computer, and starts it so that it accepts connections only from that computer and never goes online.
+      </p>
+
+      <h3 class="text-xl font-semibold text-gray-800 pt-2">What the model does, and what it doesn't</h3>
+      <p>
+        A chatbot writes its answer word by word, from patterns it learned in training, so it can sound sure and still be wrong.
+        In Ask, the model writes nothing you read.
+      </p>
+      <p>
+        It sees your question, your project's lists of species, places, and site covariates, and descriptions of the few dozen questions
+        WildObserve knows how to answer. Its job is to pick which of those yours is, and fill in the details: the species, the place, and the dates.
+        WildObserve then works out the answer from your project, with the same code its own panels use, and writes the sentence and the table.
+        If the model can't match your question to one of them, WildObserve searches the user guide instead. It never shows the model's own words.
+      </p>
+      <p>
+        So every number in an answer is counted from your data. The model never sees your images or your records, and nothing leaves your computer.
+        That narrow job is also why a small model is enough. Matching a question to one of a few dozen is far easier than writing an essay
+        or answering anything at all, and a model that fits on a laptop can do it in seconds.
+      </p>
+      <p>
+        The model can still misread a question. It might take <i>this spring</i> to mean the wrong year, or choose a question close to yours.
+        That's what the grey line is for. It says what WildObserve counted, so a misreading shows up there and doesn't hide inside a number.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">What it needs</h2>
+      <ul class="list-disc pl-8 space-y-2">
+        <li>Questions about using WildObserve need no download: the user guide answers them.</li>
+        <li>For questions about your data, download the model once, from the Ask tab (2.7 GB). After that, Ask works without the internet.</li>
+        <li>A project's first question takes longer, while the model reads the project's lists of species and places; later ones take seconds.</li>
+        <li>On Windows and Linux, the model runs on the processor, so on a slower computer a project's first question can take a few minutes.
+          There, it needs a processor with AVX2, which most made since about 2015 have.</li>
+      </ul>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">Questions</h2>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Is Ask ChatGPT?</h3>
+        <p>No. It uses a much smaller language model that runs on your computer, and that model only reads your question. WildObserve works out the answer from your data.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Can Ask make up an answer?</h3>
+        <p>It can't make up a number: WildObserve counts every one from your project. The model can misread your question, and the grey line under each answer shows how it was read.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Does anything leave my computer?</h3>
+        <p>No. Downloading the model is the only time Ask goes online. Your questions, Ask's answers, and your project stay on your computer (see the <a href="../WildObserve/privacy.html">Privacy Policy</a>).</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Is it free?</h3>
+        <p>Yes. Ask is in every plan, including the free Community plan for non-commercial use.</p>
+      </div>
+    </section>
+
+    <section class="conclusion_panel rounded-2xl p-7 md:p-8 space-y-4">
+      <p class="text-lg md:text-xl">
+        Ask answers the questions you'd ask someone who knows your data, with numbers you can check and tables you can keep.
+        <a href="../WildObserve/">Download WildObserve™</a> for free, or read about Ask in the
+        <a href="../WildObserve/user_guide.html#ask">user guide</a>.
+      </p>
+      <p><a href="../blog.html">← Back to Blog</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-300 py-10 text-sm mt-10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-6">
+      <div>
+        <p class="font-bold text-white mb-2">Quantitative Science Consulting</p>
+        <p>Science-grounded AI for sustainable impact.</p>
+      </div>
+      <div class="flex flex-col md:items-end space-y-2">
+        <a href="mailto:info@qsc.earth" class="hover:underline">info@qsc.earth</a>
+        <a href="https://www.linkedin.com/company/quantitative-science-consulting" target="_blank" class="hover:underline">LinkedIn</a>
+        <a href="../faq.html" class="hover:underline">FAQ</a>
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> QSC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
