@@ -51,6 +51,7 @@
           "Estimates site occupancy and abundance while accounting for detection probability, with site covariates",
           "Picks which images to review for occupancy estimates, and says when enough have been reviewed",
           "Watches folders for new images and sends email alerts when chosen species show up",
+          "Answers questions about your project's species, places, and dates, asked in your own words, with a small language model that runs on your computer",
           "Exports to CSV, Camtrap DP, Wildlife Insights, COCO, YOLO, MegaDetector, and Wildbook formats, with scripts for R's ct, unmarked, and secr packages",
           "Images and their metadata stay on your computer"
         ],
@@ -196,7 +197,7 @@
         "name": "Do my images leave my computer?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "No. WildObserve™ processes everything on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. The app goes online only to check for updates, activate a license, sign you in with Google if you choose to, and send email alerts if you turn them on. See the Privacy Policy."
+          "text": "No. WildObserve™ processes everything on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. The app goes online only to check for updates, activate a license, sign you in with Google if you choose to, download Ask's model if you want it, and send email alerts if you turn them on. See the Privacy Policy."
         }
       },
       {
@@ -268,7 +269,7 @@
         "name": "Does it work offline?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Everything works offline except checking for updates, activating a license, Sign in with Google, and email alerts. A computer that can't go online can use a license file instead, and if you sign in with Google, you can set a password to sign in without the internet."
+          "text": "Yes. Everything works offline except checking for updates, activating a license, Sign in with Google, downloading Ask's model, and email alerts. A computer that can't go online can use a license file instead, and if you sign in with Google, you can set a password to sign in without the internet."
         }
       },
       {
@@ -425,6 +426,10 @@
           </li>
           <li class="flex gap-4">
             <span aria-hidden="true" class="mt-1 text-2xl leading-6 text-emerald-700">•</span>
+            <div><h3 class="text-lg font-semibold text-slate-900">Answers questions about your data</h3><p class="mt-1 leading-7 text-slate-600">Type a question in your own words, such as <i>Where were coyotes seen last spring?</i>, and Ask answers from your project, often with a table you can save. A small language model on your computer reads the question, and WildObserve™ counts the answer. <a href="../blog_posts/202612_ask.html" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">How Ask answers from your data</a></p></div>
+          </li>
+          <li class="flex gap-4">
+            <span aria-hidden="true" class="mt-1 text-2xl leading-6 text-emerald-700">•</span>
             <div><h3 class="text-lg font-semibold text-slate-900">Exports your data</h3><p class="mt-1 leading-7 text-slate-600">It exports to CSV, Camtrap DP, Wildlife Insights, COCO, YOLO, MegaDetector, and Wildbook formats, with scripts for R's ct, unmarked, and secr packages.</p></div>
           </li>
         </ul>
@@ -462,7 +467,7 @@
           </details>
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">Do my images leave my computer?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
-            <p class="mt-3 leading-7 text-slate-600">No. WildObserve™ processes everything on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. The app goes online only to check for updates, activate a license, sign you in with Google if you choose to, and send email alerts if you turn them on. See the <a href="privacy.html" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">Privacy Policy</a>.</p>
+            <p class="mt-3 leading-7 text-slate-600">No. WildObserve™ processes everything on your computer. Your images, their metadata, and your annotations stay there, and we never receive them. The app goes online only to check for updates, activate a license, sign you in with Google if you choose to, download Ask's model if you ask for it, and send email alerts if you turn them on. See the <a href="privacy.html" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">Privacy Policy</a>.</p>
           </details>
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">What computers does it run on?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
@@ -498,7 +503,7 @@
           </details>
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">Does it work offline?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
-            <p class="mt-3 leading-7 text-slate-600">Yes. Everything works offline except checking for updates, activating a license, Sign in with Google, and email alerts. A computer that can't go online can use a license file instead, and if you sign in with Google, you can set a password to sign in without the internet.</p>
+            <p class="mt-3 leading-7 text-slate-600">Yes. Everything works offline except checking for updates, activating a license, Sign in with Google, downloading Ask's model, and email alerts. A computer that can't go online can use a license file instead, and if you sign in with Google, you can set a password to sign in without the internet.</p>
           </details>
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">Can several people review the same project?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
