@@ -374,13 +374,13 @@
         <p class="mt-4 text-lg leading-7 text-emerald-950/80">Choose your operating system to get WildObserve™ running on your computer.</p>
 
         <div class="mx-auto mt-8 grid max-w-3xl items-start gap-4 sm:grid-cols-3">
-          <a href="https://github.com/mikeyEcology/wildobserve-releases/releases/latest/download/WildObserve.dmg" data-release-asset="WildObserve.dmg" class="rounded-xl bg-emerald-700 px-5 py-4 font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 focus:ring-offset-emerald-50">
+          <a href="https://github.com/mikeyEcology/wildobserve-releases/releases/latest/download/WildObserve.dmg" data-release-asset="WildObserve.dmg" data-download="mac" class="rounded-xl bg-emerald-700 px-5 py-4 font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 focus:ring-offset-emerald-50">
             Download for Mac
           </a>
-          <a href="https://apps.microsoft.com/detail/9nlwg3wvnzbk?hl=en-US&amp;gl=US" class="rounded-xl bg-emerald-700 px-5 py-4 font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 focus:ring-offset-emerald-50">
+          <a href="https://apps.microsoft.com/detail/9nlwg3wvnzbk?hl=en-US&amp;gl=US" data-download="windows" class="rounded-xl bg-emerald-700 px-5 py-4 font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 focus:ring-offset-emerald-50">
             Download for Windows
           </a>
-          <a href="https://github.com/mikeyEcology/wildobserve-releases/releases/latest/download/WildObserve-amd64.deb" data-release-asset="WildObserve-amd64.deb" class="rounded-xl bg-emerald-700 px-5 py-4 font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 focus:ring-offset-emerald-50">
+          <a href="https://github.com/mikeyEcology/wildobserve-releases/releases/latest/download/WildObserve-amd64.deb" data-release-asset="WildObserve-amd64.deb" data-download="linux" class="rounded-xl bg-emerald-700 px-5 py-4 font-semibold text-white shadow-sm transition hover:bg-emerald-800 focus:outline-none focus:ring-2 focus:ring-emerald-700 focus:ring-offset-2 focus:ring-offset-emerald-50">
             Download for Linux
           </a>
         </div>
@@ -602,6 +602,20 @@
         Promise.race([downloadsFound, waitAtMost(3000)]).then(() => window.location.assign(link.href));
       })
     );
+  </script>
+  <script>
+    // Count each download click in Google Analytics as a "wildobserve_download" event, with the
+    // system chosen as "download_os" (mac, windows or linux). Analytics ties the event to the
+    // visit's source (a link in a post, a search, ...), so its reports show where downloads come
+    // from. A middle click, which opens the link in a new tab, counts too.
+    document.querySelectorAll('a[data-download]').forEach((link) => {
+      const count = (event) => {
+        if (event.type === 'auxclick' && event.button !== 1) return;
+        gtag('event', 'wildobserve_download', { download_os: link.dataset.download });
+      };
+      link.addEventListener('click', count);
+      link.addEventListener('auxclick', count);
+    });
   </script>
 </body>
 </html>
