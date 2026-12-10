@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SLH2Y342RP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SLH2Y342RP');
+  </script>
+  <!-- End Google tag -->
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reuse Camera-Trap Labels from Timelapse or Wildlife Insights | QSC</title>
+  <meta name="description" content="Import camera-trap labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps into one WildObserve project, find where they disagree, and train a species model for your next images." />
+  <meta name="author" content="Mikey Tabak, PhD" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Reuse your camera-trap labels from Timelapse or Wildlife Insights, and train a species model on them" />
+  <meta property="og:description" content="WildObserve imports labels from other camera-trap tools into one project, checks them against each other, and trains a model for your next images." />
+  <meta property="og:url" content="https://www.qsc.earth/blog_posts/202612_import_labels.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Reuse your camera-trap labels from Timelapse or Wildlife Insights, and train a species model on them" />
+  <meta name="twitter:description" content="WildObserve imports labels from other camera-trap tools into one project, checks them against each other, and trains a model for your next images." />
+  <meta name="twitter:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+
+  <link rel="icon" href="../images/logo.webp" />
+  <link rel="canonical" href="https://www.qsc.earth/blog_posts/202612_import_labels.html" />
+
+  <!-- What the import does is in the user guide's section 2 (Importing labels from another tool, and The sample project),
+       its models in section 8, exports in section 12, and watched folders, rules, and alerts in section 13
+       (WildObserve 0.14.13). The table of examples illustrates the rules; it isn't output from a real import. -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Reuse your camera-trap labels from Timelapse or Wildlife Insights, and train a species model on them",
+      "description": "Import camera-trap labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps into one WildObserve project, find where they disagree, and train a species model for your next images.",
+      "image": "https://www.qsc.earth/images/wildobserve_social.jpg",
+      "datePublished": "2026-12-10",
+      "author": {
+        "@type": "Person",
+        "@id": "https://www.qsc.earth/about.html#mikey-tabak",
+        "name": "Mikey Tabak"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://www.qsc.earth/#organization",
+        "name": "Quantitative Science Consulting",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.qsc.earth/images/logo.webp"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.qsc.earth/blog_posts/202612_import_labels.html"
+      },
+      "about": { "@id": "https://www.qsc.earth/WildObserve/#software" }
+    }
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .article_body {
+      background: linear-gradient(to bottom, #f8fafc 0%, #ffffff 18rem);
+    }
+
+    .blog_article p {
+      color: #1f2937;
+      line-height: 1.9;
+    }
+
+    .blog_article h2 {
+      letter-spacing: -0.01em;
+      padding-bottom: 0.45rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 2px solid #d1fae5;
+    }
+
+    .blog_article a:not(.button_link) {
+      color: #15803d;
+      text-decoration: underline;
+    }
+
+    .tip_card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 0.9rem;
+      padding: 1.5rem;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    }
+
+    .intro_note {
+      background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+      border: 1px solid #a7f3d0;
+      border-radius: 1rem;
+      padding: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .intro_note {
+        padding: 1.5rem;
+      }
+    }
+
+    .conclusion_panel {
+      background: #1f2937;
+      color: #f9fafb;
+    }
+
+    .blog_article .conclusion_panel p {
+      color: #f9fafb;
+    }
+
+    .blog_article .conclusion_panel a {
+      color: #bbf7d0;
+    }
+
+    /* The path from other tools' labels to suggestions for new images: five steps, in a column on
+       phones and a row on wider screens, with an arrow between each. */
+    .flow {
+      list-style: none;
+      display: grid;
+      gap: 1.75rem;
+      margin: 0;
+      padding: 0;
+    }
+
+    .flow li {
+      position: relative;
+      background: #ffffff;
+      border: 1px solid #a7f3d0;
+      border-radius: 0.9rem;
+      padding: 1rem;
+    }
+
+    .flow li:not(:last-child)::after {
+      content: "↓";
+      position: absolute;
+      left: 50%;
+      bottom: -1.6rem;
+      transform: translateX(-50%);
+      color: #15803d;
+      font-weight: 700;
+    }
+
+    @media (min-width: 768px) {
+      .flow {
+        grid-template-columns: repeat(5, 1fr);
+        gap: 1.25rem;
+      }
+
+      .flow li:not(:last-child)::after {
+        content: "→";
+        left: auto;
+        right: -1.05rem;
+        bottom: auto;
+        top: 50%;
+        transform: translateY(-50%);
+      }
+    }
+
+    .blog_article .flow p {
+      line-height: 1.5;
+    }
+
+    .examples th,
+    .examples td {
+      padding: 0.5rem 0.75rem;
+      text-align: left;
+      vertical-align: top;
+    }
+  </style>
+</head>
+<body class="article_body text-gray-800 font-sans">
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="../index.html" class="flex items-center space-x-3">
+        <img src="../images/logo.webp" alt="QSC logo" class="h-10 w-10" />
+        <span class="text-xl font-bold text-gray-800">Quantitative Science Consulting</span>
+      </a>
+
+      <button id="menu-toggle" class="md:hidden text-gray-800 focus:outline-none" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+
+      <nav id="menu" class="hidden md:flex md:space-x-4 lg:space-x-6 text-sm font-semibold">
+        <a href="../index.html" class="hover:text-green-600">Home</a>
+        <a href="../about.html" class="hover:text-green-600">About</a>
+        <a href="../services.html" class="hover:text-green-600">Services</a>
+        <a href="../WildObserve/" class="hover:text-green-600">WildObserve</a>
+        <a href="../mission.html" class="hover:text-green-600">Mission</a>
+        <a href="../blog.html" class="hover:text-green-600">Blog</a>
+        <a href="../contact.html" class="hover:text-green-600">Contact</a>
+      </nav>
+    </div>
+
+    <nav id="mobile-menu" class="hidden flex-col space-y-2 px-4 pt-2 pb-4 text-sm font-semibold bg-white shadow-md md:hidden">
+      <a href="../index.html" class="block hover:text-green-600">Home</a>
+      <a href="../about.html" class="block hover:text-green-600">About</a>
+      <a href="../services.html" class="block hover:text-green-600">Services</a>
+      <a href="../WildObserve/" class="block hover:text-green-600">WildObserve</a>
+      <a href="../mission.html" class="block hover:text-green-600">Mission</a>
+      <a href="../blog.html" class="block hover:text-green-600">Blog</a>
+      <a href="../contact.html" class="block hover:text-green-600">Contact</a>
+    </nav>
+  </header>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const mobile_menu = document.getElementById('mobile-menu');
+
+    toggle.addEventListener('click', () => {
+      mobile_menu.classList.toggle('hidden');
+    });
+  </script>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-green-100 to-blue-100 py-20 px-6 text-center">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">
+        Reuse Your Camera-Trap Labels from Timelapse or Wildlife Insights, and Train a Species Model on Them
+      </h1>
+      <p class="text-lg md:text-xl mb-2">WildObserve™ brings labels from other tools into one project, checks them against each other, and learns your species from them</p>
+      <p class="text-md text-gray-600">Mikey Tabak, PhD &bull; December 2026</p>
+    </div>
+  </section>
+
+  <!-- Blog Content -->
+  <main class="blog_article max-w-4xl mx-auto px-6 py-14 md:py-16 space-y-10 text-lg leading-relaxed">
+    <section class="intro_note space-y-5">
+      <p class="text-xl md:text-2xl font-medium text-gray-800 leading-relaxed">
+        Many camera-trap projects have years of labels behind them, often in more than one place: a Timelapse database from one season,
+        a Wildlife Insights project from another, a Camtrap DP package from a partner. Each tool keeps its labels in its own format,
+        so they're hard to bring together.
+      </p>
+      <p>
+        Those labels also don't help with the images still to come. Without a model that recognizes your animals, every new season's
+        images have to be labeled by hand, just like the last. <a href="../WildObserve/">WildObserve™</a> can now import your labels
+        from other tools. It brings them into one project, draws a box around each animal, lists the images where your sources disagree,
+        and trains a model on your labels that suggests the species in every image you add after that.
+      </p>
+      <div class="bg-white/70 border border-green-100 rounded-xl p-4 md:p-5">
+        <p class="text-base font-semibold text-green-900 mb-2">In short</p>
+        <ul class="grid md:grid-cols-2 gap-x-6 gap-y-2 text-base text-gray-700">
+          <li>✓ Reads Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps</li>
+          <li>✓ Boxes each animal when a label is for the whole image</li>
+          <li>✓ Lists the images your sources label differently</li>
+          <li>✓ Trains a species model for all future images</li>
+        </ul>
+      </div>
+    </section>
+
+    <figure class="space-y-3">
+      <ol class="flow" aria-label="From other tools' labels to suggestions for new images">
+        <li>
+          <p class="text-sm font-semibold text-green-800">1. Import</p>
+          <p class="text-sm text-gray-700 mt-1">Labels from another tool, matched to your images</p>
+        </li>
+        <li>
+          <p class="text-sm font-semibold text-green-800">2. Box</p>
+          <p class="text-sm text-gray-700 mt-1">MegaDetector finds each animal, and its box gets the label</p>
+        </li>
+        <li>
+          <p class="text-sm font-semibold text-green-800">3. Check</p>
+          <p class="text-sm text-gray-700 mt-1">Images your sources label differently are listed for you</p>
+        </li>
+        <li>
+          <p class="text-sm font-semibold text-green-800">4. Learn</p>
+          <p class="text-sm text-gray-700 mt-1">Your Project Model trains on the labels</p>
+        </li>
+        <li>
+          <p class="text-sm font-semibold text-green-800">5. Suggest</p>
+          <p class="text-sm text-gray-700 mt-1">New images get species from a model that knows your animals</p>
+        </li>
+      </ol>
+      <figcaption class="text-base text-gray-600">From other tools' labels to a model for your next images, all on your own computer.</figcaption>
+    </figure>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">The labels you have are what a model needs</h2>
+      <p>
+        A species model learns from examples: images of each species, labeled by a biologist. General models such as Google's SpeciesNet
+        learned from millions of images, and WildObserve uses SpeciesNet to suggest a species for every animal. But general models struggle
+        with species, cameras, and places unlike the ones it learned from. (<a href="202611_project_model.html">An earlier post</a> shows how much.)
+      </p>
+      <p>
+        A model trained on your own labels learns your species, at your cameras. The labels it needs are the ones your team already made.
+        In WildObserve, you can import them and train your custom model. 
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">What WildObserve reads</h2>
+      <div class="tip_card overflow-x-auto">
+        <table class="examples min-w-full text-base">
+          <thead class="bg-gray-50">
+            <tr>
+              <th class="font-semibold">Tool</th>
+              <th class="font-semibold">What to choose</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr><td class="font-semibold whitespace-nowrap">Timelapse</td><td>Its database (TimelapseData.ddb, in the folder with your images), or its CSV export</td></tr>
+            <tr><td class="font-semibold whitespace-nowrap">Camtrap DP</td><td>The package's zip, or its datapackage.json, media.csv, and observations.csv together</td></tr>
+            <tr><td class="font-semibold whitespace-nowrap">Wildlife Insights</td><td>A project download's zip, or its images.csv</td></tr>
+            <tr><td class="font-semibold whitespace-nowrap">COCO Camera Traps</td><td>Its .json file</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Only labels that people gave are imported. Labels a model gave, such as Wildlife Insights' computer vision or a Camtrap DP package's
+        machine observations, are left out, and so are images no one labeled. A Wildlife Insights download holds the labels but not the images,
+        so the images need to be on your computer already.
+      </p>
+      <p>
+        Some software writes labels into the image files themselves, such as ct, camtrapR, digiKam, and Lightroom. Those need no import:
+        WildObserve <a href="../WildObserve/user_guide.html#file-labels">reads them</a> as it adds the images.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">Importing, with a preview first</h2>
+      <ol class="list-decimal pl-8 space-y-2">
+        <li>Add your images to a project (<b>Images…</b>, then <b>Add a folder…</b>).</li>
+        <li>In <b>Images…</b>, click <b>Import labels…</b>, then <b>Choose files…</b>, and choose the other tool's files.</li>
+        <li>Look over the preview, then click <b>Import labels for … images</b>.</li>
+      </ol>
+      <p>
+        WildObserve finds each labeled image among the project's by its folders and file name, or, where the folders differ, by its file name
+        and when it was taken. Before anything is saved, the preview says what the import would do: how many labeled images the file has,
+        how many of them are in this project, the species (marking those new to your species list), and what's left out, with examples of
+        images it couldn't find. For a Timelapse database, it also says which of your template's fields it took for the species, the counts,
+        empty images, and people. If it guessed wrong, change them and read the file again.
+      </p>
+      <p>
+        WildObserve only reads the other tool's files. It never changes them.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">A box for each animal</h2>
+      <p>
+        Boxes drawn in the other tool, which Camtrap DP and COCO Camera Traps files can carry, are saved as reviewed straight away,
+        and so are images someone marked empty. But most Timelapse and Wildlife Insights labels are for a whole image, such as
+        "species=impala, count=2", with no box around either animal.
+      </p>
+      <p>
+        Those labels wait for processing, which the import starts by itself. MegaDetector finds the animals, and when it's clear which box is which,
+        each box gets the file's species and count. When it isn't clear, the image waits for you:
+      </p>
+      <figure class="tip_card space-y-3">
+        <div class="overflow-x-auto">
+          <table class="examples min-w-full text-base">
+            <thead class="bg-gray-50">
+              <tr>
+                <th class="font-semibold">The file says</th>
+                <th class="font-semibold">MegaDetector finds</th>
+                <th class="font-semibold">WildObserve</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+              <tr><td>Impala, 2</td><td>Two animals</td><td>Saves each box as an impala</td></tr>
+              <tr><td>Impala, 12</td><td>One box around the herd</td><td>Saves the box as 12 impala</td></tr>
+              <tr><td>Domestic dog</td><td>An animal and a person</td><td>Saves the dog, and the person as a person</td></tr>
+              <tr><td>Impala, 3</td><td>Two animals</td><td>Waits: the file says 3, and the detector found 2</td></tr>
+              <tr><td>Impala and zebra</td><td>Three animals</td><td>Waits: which box is which species?</td></tr>
+              <tr><td>Kudu</td><td>Nothing at the threshold</td><td>Waits: draw the box, or lower the threshold to see a weaker one</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption class="text-sm text-gray-600" style="line-height: 1.6;">
+          Examples of the rules, not a real import. Images that wait are in <b>Show &gt; Imported: waiting for you</b>,
+          with the file's labels and why each one waits.
+        </figcaption>
+      </figure>
+      <p>
+        For an image that waits, you check the boxes, give each one its species, and save, as in any review. The boxes come from the detector,
+        not from a person, and the preview says so before you import. Every label saved from an import is credited to <b>imported</b>,
+        so you can always distinguish it from a label made in WildObserve.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">Where your sources disagree</h2>
+      <p>
+        Bringing labels together also brings their disagreements to light. Say one person labeled a season in Timelapse, and a partner labeled
+        some of the same images in Wildlife Insights. Import one, then the other. Where they don't match, such as bushbuck in one and nyala in
+        the other, or a hare in one and empty in the other, the image keeps the labels it had and goes to <b>Show &gt; Sources disagree</b>,
+        which shows what each imported file says. Decide which is right, change the boxes if needed, and save.
+      </p>
+      <p>
+        The same goes for images you've already reviewed in WildObserve: an import never overwrites a review. Only a different species, or
+        something where the other says nothing is there, counts as a disagreement. Counts, sex, life stage, and behavior don't.
+      </p>
+      <p>
+        Each import is listed under <b>Imported before</b>, in the <b>Import labels</b> window. <b>Take back…</b> undoes one: the images it saved go back to review,
+        unless someone has changed them since, and the reviews people saved stay as they are.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">One project, in any format you need</h2>
+      <p>
+        Once the labels are in, every source sits in one project, beside your own reviews, and leaves in whichever format you need next:
+      </p>
+      <ul class="list-disc pl-8 space-y-2">
+        <li><b>Camtrap DP</b>, the data standard GBIF reads, and a <b>Wildlife Insights</b> bulk upload. Both need each camera's location.</li>
+        <li><b>CSV</b>, for Excel, R, or Python, and an export for R's ct package, with a script and a report.</li>
+        <li><b>COCO Camera Traps</b>, <b>COCO</b>, and <b>YOLO</b>, for training models of your own.</li>
+        <li><b>JSON with full provenance</b>: how each record came to be, including which labels were imported, and from which file.</li>
+      </ul>
+      <p>
+        The full list is in the user guide's <a href="../WildObserve/user_guide.html#exporting">Exporting your data</a>.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">A model that learns from the labels you already have</h2>
+      <p>
+        Each WildObserve project has its own species model, the Project Model, trained on your computer from the labels in that project.
+        It learns from imported labels just as it does from your own. It starts once it has a few examples each of two species, so
+        an import can give you a working model before you've labeled anything new. To train it at once, click <b>Improve now</b> in
+        <b>Project &gt; Models…</b>.
+      </p>
+      <p>
+        Its suggestions are tagged <b>project</b>, and they use your project's own names for species. In the same window,
+        <a href="../WildObserve/user_guide.html#look-alikes">Labels each species needs</a> shows which of your species have enough labels
+        and which want more, such as <i>About 12 more, at other places</i>. How the Project Model learns, and how well it works,
+        is in <a href="202611_project_model.html">the earlier post</a>.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">Your next images</h2>
+      <p>
+        From then on, the project works like any other. Add new images and process them: MegaDetector finds the animals, and each one gets
+        suggestions from SpeciesNet and from your Project Model. When SpeciesNet agrees, the Project Model's species is filled in for you
+        to confirm. Every image you review teaches the Project Model a little more.
+      </p>
+      <p>
+        On the Lab and Organization plans, WildObserve can also take in new images without you:
+      </p>
+      <ul class="list-disc pl-8 space-y-2">
+        <li><b><a href="../WildObserve/user_guide.html#background">Watched folders</a>:</b> new images in a folder your cameras' images sync or copy into
+          are added and processed as they arrive.</li>
+        <li><b><a href="../WildObserve/user_guide.html#drives">Copying from a drive</a>:</b> name a camera's card, and whenever it's attached,
+          its new images are copied into the project and processed.</li>
+        <li><b>A production model:</b> the model a project relies on when no one is reviewing. It can be your Project Model, and unlike the Project Model,
+          it changes only when an administrator chooses another. Exported as a model package, it can serve your other projects on the same computer too.</li>
+        <li><b><a href="../WildObserve/user_guide.html#rules">Rules and alerts</a>:</b> if you turn it on, save confident blanks, and species the production model is
+          confident of, by themselves; flag people and species of concern; and send a Mac notification or an email when a species of concern turns up.</li>
+      </ul>
+      <p>
+        On a Mac, WildObserve keeps watching in the background, with an icon in the menu bar. On Windows and Linux, it watches while it's open,
+        and when you open it again, it adds whatever arrived in the meantime.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">Try it on the sample project</h2>
+      <p>
+        To see an import before trying your own files, click <b>Try the sample project</b>: <b>New project…</b> offers it the first time,
+        and after that it's the <b>Sample project</b> button in <b>Project &gt; Projects…</b>. It makes a project of 248 photos from 10 of
+        Snapshot Safari's cameras in South Africa, with people's labels for about half of them, brought in just as labels from another tool would be.
+      </p>
+      <p>
+        Processing starts by itself and needs no internet. As it goes, the empty photos and those whose label is clear are saved as reviewed,
+        credited to <b>imported</b>, and the rest are yours to review. The photos and labels are Snapshot Safari's (Pardo et al. 2021),
+        under the CDLA-Permissive-1.0 license.
+      </p>
+    </section>
+
+    <section class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">Questions</h2>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Does importing change my Timelapse database or other files?</h3>
+        <p>No. WildObserve reads the files you choose and never writes to them.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Can I import MegaDetector results?</h3>
+        <p>No. A MegaDetector results file holds a model's detections, not people's labels, and WildObserve runs MegaDetector itself when it processes your images.
+          If you checked MegaDetector's results in Timelapse, import the Timelapse database: your labels are in it.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">What if it finds none of my images?</h3>
+        <p>Add the images to the project first, then choose the file again. The preview gives examples of the images it couldn't find.
+          A Wildlife Insights download only matches images you have on your computer. More is in the user guide's
+          <a href="../WildObserve/user_guide.html#troubleshooting">Troubleshooting</a>.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Can I undo an import?</h3>
+        <p>Yes. <b>Take back…</b> returns the images it saved to review, unless someone has changed them since. Reviews people saved stay as they are.</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Does anything leave my computer?</h3>
+        <p>No. Importing, processing, and training all happen on your computer, and your images and labels stay there (see the <a href="../WildObserve/privacy.html">Privacy Policy</a>).</p>
+      </div>
+      <div>
+        <h3 class="text-xl font-semibold text-gray-800">Is there any cost to do this?</h3>
+        <p>No. Importing your labels and training a Project Model on them are free on the Community plan, for non-commercial use,
+          in up to 10 projects at a time. To start another, remove one of the ten from your list of projects: its folder, and everything in it, stays.
+          The <a href="../WildObserve/plans.html">paid plans</a> include a Project Model in any number of projects. Watched folders, production models,
+          and alerts are in the Lab and Organization plans.</p>
+      </div>
+    </section>
+
+    <section class="conclusion_panel rounded-2xl p-7 md:p-8 space-y-4">
+      <p class="text-lg md:text-xl">
+        The labels you've already made can do more than sit in an old database: they can teach a model your species.
+        <a href="../WildObserve/">Download WildObserve™</a> for free, or read about importing labels in the
+        <a href="../WildObserve/user_guide.html#import-labels">user guide</a>.
+      </p>
+      <p><a href="../blog.html">← Back to Blog</a></p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-300 py-10 text-sm mt-10">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-6">
+      <div>
+        <p class="font-bold text-white mb-2">Quantitative Science Consulting</p>
+        <p>Science-grounded AI for sustainable impact.</p>
+      </div>
+      <div class="flex flex-col md:items-end space-y-2">
+        <a href="mailto:info@qsc.earth" class="hover:underline">info@qsc.earth</a>
+        <a href="https://www.linkedin.com/company/quantitative-science-consulting" target="_blank" class="hover:underline">LinkedIn</a>
+        <a href="../faq.html" class="hover:underline">FAQ</a>
+        <p>&copy; <script>document.write(new Date().getFullYear())</script> QSC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
