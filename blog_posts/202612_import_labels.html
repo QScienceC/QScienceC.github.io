@@ -213,6 +213,21 @@
       text-align: left;
       vertical-align: top;
     }
+
+    @media (max-width: 639px) {
+      .tip_card {
+        padding: 1rem;
+      }
+
+      .examples {
+        font-size: 0.875rem;
+      }
+
+      .examples th,
+      .examples td {
+        padding: 0.4rem 0.5rem;
+      }
+    }
   </style>
 </head>
 <body class="article_body text-gray-800 font-sans">
@@ -350,10 +365,10 @@
             </tr>
           </thead>
           <tbody class="divide-y divide-gray-100">
-            <tr><td class="font-semibold whitespace-nowrap">Timelapse</td><td>Its database (TimelapseData.ddb, in the folder with your images), or its CSV export</td></tr>
-            <tr><td class="font-semibold whitespace-nowrap">Camtrap DP</td><td>The package's zip, or its datapackage.json, media.csv, and observations.csv together</td></tr>
-            <tr><td class="font-semibold whitespace-nowrap">Wildlife Insights</td><td>A project download's zip, or its images.csv</td></tr>
-            <tr><td class="font-semibold whitespace-nowrap">COCO Camera Traps</td><td>Its .json file</td></tr>
+            <tr><td class="font-semibold sm:whitespace-nowrap">Timelapse</td><td>Its database (TimelapseData.ddb, in the folder with your images), or its CSV export</td></tr>
+            <tr><td class="font-semibold sm:whitespace-nowrap">Camtrap DP</td><td>The package's zip, or its datapackage.json, media.csv, and observations.csv together</td></tr>
+            <tr><td class="font-semibold sm:whitespace-nowrap">Wildlife Insights</td><td>A project download's zip, or its images.csv</td></tr>
+            <tr><td class="font-semibold sm:whitespace-nowrap">COCO Camera Traps</td><td>Its .json file</td></tr>
           </tbody>
         </table>
       </div>
@@ -420,8 +435,8 @@
             <thead class="bg-gray-50">
               <tr>
                 <th class="font-semibold">The file says</th>
-                <th class="font-semibold">MegaDetector finds</th>
-                <th class="font-semibold">WildObserve</th>
+                <th class="font-semibold">Mega<wbr>Detector finds</th>
+                <th class="font-semibold">Wild<wbr>Observe</th>
               </tr>
             </thead>
             <tbody class="divide-y divide-gray-100">
