@@ -336,8 +336,8 @@
         </li>
       </ol>
       <figcaption class="text-base text-gray-600">
-        From other tools' labels to a model for your next images, all on your own computer. The dashed step is only for labels without boxes,
-        such as most from Timelapse and Wildlife Insights. Boxes drawn in the other tool are kept as they are.
+        From other tools' labels to a model for your images, all on your own computer. The dashed step is only for labels without boxes
+        (most from Timelapse and Wildlife Insights). Boxes drawn in the other tool are kept as they are.
       </figcaption>
     </figure>
 
@@ -382,7 +382,7 @@
         (<i>Species|Deer</i>, say: the tags camtrapR reads), there's nothing to import: the labels travel with the images.
         Add the folder to a project, and WildObserve reads the tags as it adds the images. (Tags kept in separate .xmp sidecar files aren't read.) Clear labels are saved as reviewed,
         and the rest wait for you in the <b>Labeled in their files</b> list
-        (<a href="../WildObserve/user_guide.html#file-labels">more in the user guide</a>).
+        (<a href="../WildObserve/user_guide.html#file-labels">details in the user guide</a>).
       </p>
     </section>
 
@@ -410,7 +410,7 @@
       <p>
         Boxes drawn in the other tool, which Camtrap DP and COCO Camera Traps files can carry, are saved as reviewed straight away,
         and so are images someone marked empty. But most Timelapse and Wildlife Insights labels are for a whole image.
-        They say what's in it and how many, but not where:
+        They say what's in it and how many, but not where, e.g.,:
       </p>
       <figure class="space-y-2">
         <table class="record" aria-label="A label for a whole image">
@@ -486,7 +486,7 @@
       </p>
       <ul class="list-disc pl-8 space-y-2">
         <li><b>Camtrap DP</b>, the data standard GBIF reads, and a <b>Wildlife Insights</b> bulk upload. Both need each camera's location.</li>
-        <li><b>CSV</b>, for Excel, R, or Python, and an export for R's ct package, with a script and a report.</li>
+        <li><b>CSV</b>, for Excel, R, or Python, and an export for R's ct package with a script and a report.</li>
         <li><b>COCO Camera Traps</b>, <b>COCO</b>, and <b>YOLO</b>, for training models of your own.</li>
         <li><b>JSON with full provenance</b>: how each record came to be, including which labels were imported, and from which file.</li>
       </ul>
@@ -500,8 +500,7 @@
       <p>
         Each WildObserve project has its own custom model, the "Project Model", trained on your computer from the labels in that project.
         It learns from imported labels just as it does from your own. It starts once it has a few examples each of two species, so
-        an import can give you a working model before you've labeled anything new. To train it at once, click <b>Improve now</b> in
-        <b>Project &gt; Models…</b>.
+        an import can give you a working model before you've labeled anything new. To train it at once, click <b>Improve model now</b>.
       </p>
       <p>
         Its suggestions are tagged <b>project</b>, and they use your project's own names for species. In the <b>Models</b> window,
@@ -549,7 +548,7 @@
         <h3 class="text-xl font-semibold text-gray-800">Is there any cost to do this?</h3>
         <p>No. Importing your labels and training a Project Model on them are free on the Community plan, for non-commercial use,
           in up to 10 projects at a time. To start another, remove one of the ten from your list of projects. Its folder, and everything in it, stays.
-          The <a href="../WildObserve/plans.html">paid plans</a> include a Project Model in any number of projects.</p>
+          The <a href="../WildObserve/plans.html">paid plans</a> include a Project Model in unlimited projects.</p>
       </div>
     </section>
 
