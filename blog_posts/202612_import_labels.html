@@ -14,7 +14,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bring Your Camera-Trap Labels from Timelapse or Wildlife Insights, and Train a Model on Them | QSC</title>
-  <meta name="description" content="Import camera-trap labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps into one WildObserve project, find where they disagree, and train a species model for your next images." />
+  <meta name="description" content="Import camera-trap labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps, and boxes from MegaDetector, into one WildObserve project, find where they disagree, and train a species model for your next images." />
   <meta name="author" content="Mikey Tabak, PhD" />
 
   <!-- Open Graph -->
@@ -34,16 +34,17 @@
   <link rel="canonical" href="https://www.qsc.earth/blog_posts/202612_import_labels.html" />
 
   <!-- What the import does is in the user guide's section 2 (Labels already in the files, and Importing labels from another tool),
-       its models in section 8, and exports in section 12 (WildObserve 0.14.13). The whole-image label and the table of examples
+       its models in section 8, and exports in section 12 (WildObserve 0.14.13). MegaDetector's results are in section 2's Importing MegaDetector's results (WildObserve 0.15.0). The whole-image label and the table of examples
        illustrate the rules; they aren't output from a real import. -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
       "headline": "Bring your camera-trap labels from Timelapse or Wildlife Insights, and train a model on them",
-      "description": "Import camera-trap labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps into one WildObserve project, find where they disagree, and train a species model for your next images.",
+      "description": "Import camera-trap labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps, and boxes from MegaDetector, into one WildObserve project, find where they disagree, and train a species model for your next images.",
       "image": "https://www.qsc.earth/images/wildobserve_social.jpg",
       "datePublished": "2026-12-10",
+      "dateModified": "2026-12-12",
       "author": {
         "@type": "Person",
         "@id": "https://www.qsc.earth/about.html#mikey-tabak",
@@ -308,6 +309,7 @@
           <li>✓ Boxes each animal when a label is for the whole image</li>
           <li>✓ Lists the images your sources label differently</li>
           <li>✓ Trains a species model for your future images</li>
+          <li>✓ Takes MegaDetector's boxes, so it doesn't run on those images again</li>
         </ul>
       </div>
     </section>
@@ -369,11 +371,12 @@
             <tr><td class="font-semibold sm:whitespace-nowrap">Camtrap DP</td><td>The package's zip, or its datapackage.json, media.csv, and observations.csv together</td></tr>
             <tr><td class="font-semibold sm:whitespace-nowrap">Wildlife Insights</td><td>A project download's zip, or its images.csv</td></tr>
             <tr><td class="font-semibold sm:whitespace-nowrap">COCO Camera Traps</td><td>Its .json file</td></tr>
+            <tr><td class="font-semibold sm:whitespace-nowrap">MegaDetector</td><td>Its results file (.json), from MegaDetector itself, AddaxAI, or EcoAssist (<a href="#megadetector">below</a>)</td></tr>
           </tbody>
         </table>
       </div>
       <p>
-        Only labels that people gave are imported. Labels a model gave, such as Wildlife Insights' computer vision or a Camtrap DP package's
+        Apart from MegaDetector's boxes, only labels that people gave are imported. Labels a model gave, such as Wildlife Insights' computer vision or a Camtrap DP package's
         machine observations, are left out, and so are images no one labeled. A Wildlife Insights download holds the labels but not the images,
         so the images need to be on your computer already.
       </p>
@@ -389,8 +392,8 @@
     <section class="space-y-5">
       <h2 class="text-2xl font-semibold text-gray-800">Importing, with a preview first</h2>
       <ol class="list-decimal pl-8 space-y-2">
-        <li>Add your images to a project (<b>Images…</b>, then <b>Add a folder…</b>).</li>
-        <li>In <b>Images…</b>, click <b>Import labels…</b>, then <b>Choose files…</b>, and choose the other tool's files.</li>
+        <li>Add your images to a project (<b>Images</b>, then <b>Add a folder…</b>).</li>
+        <li>In <b>Images</b>, click <b>Import labels…</b>, then <b>Choose files…</b>, and choose the other tool's files.</li>
         <li>Look over the preview, then click <b>Import labels for … images</b>.</li>
       </ol>
       <p>
@@ -402,6 +405,24 @@
       </p>
       <p>
         WildObserve only reads the other tool's files. It never changes them.
+      </p>
+    </section>
+
+    <section id="megadetector" class="space-y-5">
+      <h2 class="text-2xl font-semibold text-gray-800">If you've run MegaDetector already</h2>
+      <p>
+        A MegaDetector results file holds boxes, not species: where MegaDetector found an animal, a person, or a vehicle, and how sure it was.
+        If you've run it on your images, yourself or in AddaxAI or EcoAssist, import its .json file the same way, before processing the images.
+        WildObserve finds each image the file names, even when MegaDetector ran on another computer with other folders above the images.
+        Its boxes become the images' detections, as if WildObserve had found them, so WildObserve's detector doesn't look at those images again.
+        On a big survey, that saves days.
+      </p>
+      <p>
+        Nothing is saved as reviewed, and processing doesn't start by itself, so even a big project is ready to review straight away:
+        the review suggests species for each image as you open it. Click <b>Process</b> when you want suggestions for every image at once.
+        Species in the file (from SpeciesNet in AddaxAI, say) aren't read. WildObserve makes its own suggestions.
+        Unlike labels, MegaDetector's boxes can't be taken back once imported
+        (<a href="../WildObserve/user_guide.html#import-megadetector">details in the user guide</a>).
       </p>
     </section>
 
@@ -527,8 +548,8 @@
       </div>
       <div>
         <h3 class="text-xl font-semibold text-gray-800">Can I import MegaDetector results?</h3>
-        <p>No. A MegaDetector results file holds a model's detections, not people's labels, and WildObserve runs MegaDetector itself when it processes your images.
-          If you checked MegaDetector's results in Timelapse, import the Timelapse database: your labels are in it.</p>
+        <p>Yes. Choose its .json results file in <b>Import labels…</b> before processing the images, and its boxes come in as the detector's, for you to review
+          (<a href="#megadetector">above</a>). If you checked MegaDetector's results in Timelapse, import the Timelapse database instead: your labels are in it.</p>
       </div>
       <div>
         <h3 class="text-xl font-semibold text-gray-800">What if it finds none of my images?</h3>
@@ -538,7 +559,7 @@
       </div>
       <div>
         <h3 class="text-xl font-semibold text-gray-800">Can I undo an import?</h3>
-        <p>Yes. <b>Take back…</b> returns the images it saved to review, unless someone has changed them since. Reviews people saved stay as they are.</p>
+        <p>Yes. <b>Take back…</b> returns the images it saved to review, unless someone has changed them since. Reviews people saved stay as they are. MegaDetector's boxes are the exception: they can't be taken back.</p>
       </div>
       <div>
         <h3 class="text-xl font-semibold text-gray-800">Does anything leave my computer?</h3>
