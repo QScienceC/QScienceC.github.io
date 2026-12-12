@@ -47,6 +47,7 @@
           "Marks animals, people, and vehicles with MegaDetector, and flags images that look empty",
           "Suggests species with SpeciesNet, then with a Project Model that learns from your labels",
           "Imports people's labels from Timelapse, Camtrap DP, Wildlife Insights, and COCO Camera Traps into one project, lists the images where the sources disagree, and trains the Project Model on them",
+          "Imports MegaDetector's results as boxes to review, so the detector doesn't run on those images again",
           "Groups images into capture events so a whole sequence can be named at once",
           "Filters by site, camera, date, or species, and records counts, sex, life stage, and behavior",
           "Estimates site occupancy and abundance while accounting for detection probability, with site covariates",
@@ -207,6 +208,14 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Macs with Apple silicon (M1 or later) and macOS 14 or later; Windows 10 or later, from the Microsoft Store; and Linux (Ubuntu 22.04 or later, on a 64-bit Intel or AMD processor). Every plan processes any number of images; how fast depends on your computer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What languages does WildObserve™ support?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "English, Spanish, Brazilian Portuguese, German, and French. WildObserve™ opens in your computer's language when it's one of these, and in English when it isn't. To choose another, change Language in About (on a Mac, WildObserve > About WildObserve). An AI language model translated it from English, so if something reads wrong, tell us with Send feedback. Exports, Ask's answers, and the user guide are in English."
         }
       },
       {
@@ -417,7 +426,7 @@
           </li>
           <li class="flex gap-4">
             <span aria-hidden="true" class="mt-1 text-2xl leading-6 text-emerald-700">•</span>
-            <div><h3 class="text-lg font-semibold text-slate-900">Brings in labels from other tools</h3><p class="mt-1 leading-7 text-slate-600">Import the labels people made in Timelapse, Camtrap DP, Wildlife Insights, or COCO Camera Traps. WildObserve™ puts them in one project, adds a box for each animal when the labels have none, lists the images where your sources disagree, and trains your Project Model on them. <a href="../blog_posts/202612_import_labels.html" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">How imported labels train a model</a></p></div>
+            <div><h3 class="text-lg font-semibold text-slate-900">Brings in labels from other tools</h3><p class="mt-1 leading-7 text-slate-600">Import the labels people made in Timelapse, Camtrap DP, Wildlife Insights, COCO Camera Traps, or MegaDetector. WildObserve™ puts them in one project, adds a box for each animal when the labels have none, lists the images where your sources disagree, and trains your Project Model on them. <a href="../blog_posts/202612_import_labels.html" class="font-medium text-emerald-700 hover:text-emerald-800 hover:underline">How imported labels train a model</a></p></div>
           </li>
           <li class="flex gap-4">
             <span aria-hidden="true" class="mt-1 text-2xl leading-6 text-emerald-700">•</span>
@@ -485,6 +494,10 @@
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">What computers does it run on?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
             <p class="mt-3 leading-7 text-slate-600">Macs with Apple silicon (M1 or later) and macOS 14 or later; Windows 10 or later, from the Microsoft Store; and Linux (Ubuntu 22.04 or later, on a 64-bit Intel or AMD processor). Every plan processes any number of images; how fast depends on your computer.</p>
+          </details>
+          <details class="group px-5 py-4 sm:px-6">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">What languages does WildObserve™ support?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
+            <p class="mt-3 leading-7 text-slate-600">English, Spanish, Brazilian Portuguese, German, and French. WildObserve™ opens in your computer's language when it's one of these, and in English when it isn't. To choose another, change Language in About (on a Mac, WildObserve > About WildObserve). The translation is experimental, so if something reads wrong, tell us with Send feedback. Exports, Ask's answers, and the user guide are in English.</p>
           </details>
           <details class="group px-5 py-4 sm:px-6">
             <summary class="flex cursor-pointer list-none items-center justify-between gap-4"><h3 class="text-base font-semibold text-slate-900 sm:text-lg">Can our IT department install it on managed Windows PCs?</h3><span aria-hidden="true" class="text-2xl leading-none text-emerald-700 transition group-open:rotate-45">+</span></summary>
