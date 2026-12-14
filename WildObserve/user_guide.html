@@ -53,25 +53,14 @@
         "video": [
           {
             "@type": "VideoObject",
-            "name": "WildObserve: Setting up your first project",
-            "description": "Set up WildObserve for the first time: create the administrator account, then make a project by naming it and adding a folder of camera-trap images.",
-            "thumbnailUrl": "https://www.qsc.earth/images/videos/initial_project_setup.jpg",
-            "contentUrl": "https://www.qsc.earth/images/videos/initial_project_setup.mp4",
-            "uploadDate": "2026-10-16T14:11:54-04:00",
-            "duration": "PT44S",
+            "name": "WildObserve: Setting up your first project and processing its images",
+            "description": "Set up WildObserve for the first time: create the administrator account, make a project from a folder of camera-trap images, and process them. WildObserve finds the animals, people, and vehicles in every image and suggests each animal's species, on your own computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/your_first_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/your_first_project.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT1M54S",
             "inLanguage": "en",
-            "sameAs": "https://www.youtube.com/watch?v=YooHmBrGbdo"
-          },
-          {
-            "@type": "VideoObject",
-            "name": "WildObserve: Processing images",
-            "description": "Process camera-trap images in WildObserve: it finds animals, people, and vehicles with MegaDetector and suggests a species for each animal with SpeciesNet and your Project Model, on your own computer.",
-            "thumbnailUrl": "https://www.qsc.earth/images/videos/process_images.jpg",
-            "contentUrl": "https://www.qsc.earth/images/videos/process_images.mp4",
-            "uploadDate": "2026-10-16T14:11:54-04:00",
-            "duration": "PT33S",
-            "inLanguage": "en",
-            "sameAs": "https://www.youtube.com/watch?v=CQCUEPVK454"
+            "sameAs": "https://www.youtube.com/watch?v=xvz4CtQrvNU"
           },
           {
             "@type": "VideoObject",
@@ -90,10 +79,10 @@
             "description": "Review camera-trap images in WildObserve while your Project Model trains in the background, on your own computer. It learns your species, your cameras, and the names you use, and its suggestions get better as you go.",
             "thumbnailUrl": "https://www.qsc.earth/images/videos/reviewing.jpg",
             "contentUrl": "https://www.qsc.earth/images/videos/reviewing.mp4",
-            "uploadDate": "2026-12-04T07:48:57-05:00",
-            "duration": "PT2M18S",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT2M20S",
             "inLanguage": "en",
-            "sameAs": "https://www.youtube.com/watch?v=ltTtMig2bkM"
+            "sameAs": "https://www.youtube.com/watch?v=ChFSqNVrgq4"
           },
           {
             "@type": "VideoObject",
@@ -266,8 +255,8 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
 
       <!-- 2 -->
       <h2 id="projects" class="mt-12 text-2xl font-semibold text-slate-900">2. Projects and image folders</h2>
-      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1276" controls preload="metadata" playsinline poster="../images/videos/initial_project_setup.jpg" aria-label="Video: setting up a first project">
-        <source src="../images/videos/initial_project_setup.mp4" type="video/mp4" />
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/your_first_project.jpg" aria-label="Video: setting up your first project and processing its images">
+        <source src="../images/videos/your_first_project.mp4" type="video/mp4" />
       </video>
       <p class="mt-4">A project is a folder that keeps the reviews, results, and settings for a set of camera-trap images, a survey or a study, say. Your images stay where they are: WildObserve™ reads them in place, and never copies, moves, or changes them.</p>
 
@@ -335,8 +324,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
 
       <!-- 3 -->
       <h2 id="processing" class="mt-12 text-2xl font-semibold text-slate-900">3. Processing images</h2>
-      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1240" controls preload="metadata" playsinline poster="../images/videos/process_images.jpg" aria-label="Video: processing images">
-        <source src="../images/videos/process_images.mp4" type="video/mp4" />
+      <!-- Section 2's video, from where processing starts (#t=67), with a poster of its own: it shares section 2's VideoObject. See CLAUDE.md. -->
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/process_images.jpg" aria-label="Video: processing images, from the video on setting up your first project">
+        <source src="../images/videos/your_first_project.mp4#t=67" type="video/mp4" />
       </video>
       <p class="mt-4">Click <b>Process … images</b> in the header. For each image, WildObserve™:</p>
       <ul class="mt-4 list-disc space-y-2 pl-6">
