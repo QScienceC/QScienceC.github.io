@@ -24,7 +24,7 @@ Prices are in three places:
 
 ### WildObserve user guide videos
 
-Each `<video>` in `WildObserve/user_guide.html` has a matching `VideoObject` in the `video` list of that page's JSON-LD. Add, change, or remove them together. Each `VideoObject` has:
+Each `<video>` in `WildObserve/user_guide.html` has a matching `VideoObject` in the `video` list of that page's JSON-LD. Add, change, or remove them together. One exception: section 3 (Processing) plays section 2's video (`your_first_project.mp4`) from where processing starts (`#t=67` on its source), with its own poster (`process_images.jpg`, also the landing page's `screenshot`), and shares section 2's `VideoObject`. If that video is remade, check where processing starts. Each `VideoObject` has:
 
 - `name` and `description`, matching the video's YouTube title and description.
 - `thumbnailUrl`: the video's poster image. `contentUrl`: the `.mp4` file. Both are absolute `https://www.qsc.earth/...` URLs.
