@@ -64,6 +64,28 @@
           },
           {
             "@type": "VideoObject",
+            "name": "WildObserve: Try the sample project",
+            "description": "Try WildObserve before using your own images. The sample project comes with it: 247 camera-trap photos from 10 of Snapshot Safari's cameras in South Africa, with people's labels for about half of them. WildObserve processes the photos and your Project Model learns from the labels, all on your own computer. Then review a few with its suggestions.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/sample_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/sample_project.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M9S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=gd8Z3H0T4-c"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Bring in your labels from another tool",
+            "description": "Bring in the labels you gave your camera-trap images in another tool, so that work isn't done again. This example imports a Timelapse database and a Wildlife Insights download, reviews the images whose labels wait for a person, and settles the two images the files label differently. WildObserve also reads Camtrap DP and COCO Camera Traps files.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/import_labels.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/import_labels.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M34S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=MK803eRnK2E"
+          },
+          {
+            "@type": "VideoObject",
             "name": "Independent records in WildObserve: count visits, not pictures",
             "description": "How WildObserve counts each animal visit once as an independent record: where to find the counts, how to change the interval, and how to export the records for R or a spreadsheet.",
             "thumbnailUrl": "https://www.qsc.earth/images/videos/independent_records.jpg",
@@ -270,6 +292,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p class="mt-4">The window's header shows the project's name and how many images it has, how many are processed, and how many are reviewed.</p>
 
       <h3 id="sample" class="mt-8 text-lg font-semibold text-slate-900">The sample project</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/sample_project.jpg" aria-label="Video: trying the sample project">
+        <source src="../images/videos/sample_project.mp4" type="video/mp4" />
+      </video>
       <p class="mt-4">To try WildObserve™ before using your own images, click <b>Try the sample project</b>: <b>New project…</b> offers it the first time, and after that it's the <b>Sample project</b> button in <b>Project &gt; Projects…</b>. It makes a project of 247 photos from 10 of Snapshot Safari's cameras in South Africa, with people's labels for about half of them, brought in as labels from another tool would be (<a href="#import-labels" class="text-emerald-700 underline">Importing labels</a>). Processing starts by itself, and needs no internet. As it goes, the empty photos and those whose label is clear are saved as reviewed, credited to <b>imported</b>; the rest are yours to review, as your own photos would be.</p>
       <p class="mt-4">Clicking <b>Sample project</b> again opens the same project. It doesn't count toward Community's ten projects with a <a href="#models" class="text-emerald-700 underline">Project Model</a>, as long as it holds only its own photos. Deleting it (<b>Delete…</b> in <b>Projects</b>) deletes its photos too, since they came with WildObserve™; click <b>Sample project</b> for a fresh one. The photos and labels are Snapshot Safari's (Pardo et al. 2021), under the CDLA-Permissive-1.0 license; <b>About</b> credits them.</p>
 
@@ -292,6 +317,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <p id="file-labels" class="mt-4"><b>Labels already in the files.</b> If species tags were written into your image files (<code class="rounded bg-slate-100 px-1">Species|Deer</code>, say), as digiKam, Lightroom, and R's ct package write them and camtrapR reads them, WildObserve™ reads the tags as it adds the images. Where a label is clear (one species, and the detector found animals, or empty, and it found nothing), the image is saved as reviewed with it, and your Project Model learns from it as from your own labels. The rest wait for you, with what the file says (<b>In the file: …</b>) above the image. They're all in the <b>Labeled in their files</b> list. Images added before version 0.13.4 aren't read again.</p>
 
       <h3 id="import-labels" class="mt-8 text-lg font-semibold text-slate-900">Importing labels from another tool</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/import_labels.jpg" aria-label="Video: bringing in labels from Timelapse and Wildlife Insights">
+        <source src="../images/videos/import_labels.mp4" type="video/mp4" />
+      </video>
       <p class="mt-4">If people labeled these images in another tool, import their labels, so that work isn't done again. WildObserve™ reads:</p>
       <ul class="mt-4 list-disc space-y-2 pl-6">
         <li><b>Timelapse</b>: its database, <code class="rounded bg-slate-100 px-1">TimelapseData.ddb</code> in the folder with your images, or its CSV export.</li>
