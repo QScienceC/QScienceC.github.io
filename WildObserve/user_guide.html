@@ -500,6 +500,10 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <h2 id="models" class="mt-12 text-2xl font-semibold text-slate-900">8. The AI models</h2>
       <p class="mt-4">WildObserve™ uses three kinds of model to suggest species, plus MegaDetector to find animals, people, and vehicles in the first place.</p>
 
+      <h3 id="trust" class="mt-8 text-lg font-semibold text-slate-900">How far to trust the models</h3>
+      <p class="mt-4">The models make mistakes. They can name a species incorrectly, and MegaDetector can miss an animal, a person, or a vehicle altogether, so that an image looks empty when it isn't. A model's score says how sure it is, not that it's right. Reviewing every image yourself is the only way to be sure of your data.</p>
+      <p class="mt-4">Whatever saves or counts images that no one has looked at trades some of that certainty for time: marking <a href="#mark-empty" class="text-emerald-700 underline">Likely empty</a> images as empty, naming whole capture events, the <a href="#rules" class="text-emerald-700 underline">production rules</a>' saves, and counting images not reviewed yet in <a href="#occupancy" class="text-emerald-700 underline">occupancy</a>. Use them knowing that, and check a sample of what they saved. <a href="#how-the-models-did" class="text-emerald-700 underline">How the models did</a> shows how often reviewers corrected the models in your project.</p>
+
       <h3 class="mt-8 text-lg font-semibold text-slate-900">SpeciesNet</h3>
       <p class="mt-4">A general species model from Google, the same for everyone, on every plan. Its suggestions have no tag.</p>
 
