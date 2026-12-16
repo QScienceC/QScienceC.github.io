@@ -1,0 +1,7 @@
+# Security contact for Quantitative Science Consulting, LLC (qsc.earth) and its software,
+# WildObserve. How we handle reports: the Policy page below.
+Contact: mailto:security@qsc.earth
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.qsc.earth/.well-known/security.txt
+Policy: https://www.qsc.earth/WildObserve/security.html

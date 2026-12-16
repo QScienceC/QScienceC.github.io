@@ -65,6 +65,14 @@ Two preprints are linked in `WildObserve/index.html`:
 
 Each is in two places: the line under the "What WildObserve does" list, and `subjectOf` in the JSON-LD. Link them by DOI (`https://doi.org/...`), which always leads to the newest version. If one is published in a journal, update its title, link, and citation in both places, and check that any numbers quoted on the page still match. The user guide's occupancy references also cite the EcoEvoRxiv preprint.
 
+### Security contact
+
+`WildObserve/security.html` (how to report a security issue, and how WildObserve is kept secure) and `.well-known/security.txt` (RFC 9116, which security reviewers and scanners look for) both give `security@qsc.earth`. If the address or the policy page's URL changes, change both.
+
+- `security.txt` has an `Expires` date (2027-12-01). Before it passes, set a new one, less than a year ahead.
+- `_config.yml` exists only so GitHub Pages' Jekyll publishes `.well-known`, which it otherwise leaves out because the name starts with a dot. Keep it; the site still has no build step of its own.
+- The security page's "How we keep WildObserve secure" list repeats facts from the app (signing, password storage, sharing, the weekly dependency audit, the SBOM). Update it when those change.
+
 ## Private notes
 
 `blog/` is in `.gitignore`, so it stays on this computer and never reaches GitHub (the repo is public) or the website. `blog/ideas.md` is the list of ideas for future blog posts, with the source for each. When a post is published, move its entry to the list's "Published" table. Never copy anything from `blog/` into a public page without the user's say.

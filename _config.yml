@@ -1,0 +1,3 @@
+# GitHub Pages runs Jekyll on this static site, and Jekyll leaves out folders whose names start
+# with a dot. This keeps .well-known (security.txt) in the published site.
+include: [".well-known"]
