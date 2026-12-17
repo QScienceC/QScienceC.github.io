@@ -23,16 +23,7 @@
   <meta name="twitter:description" content="Cài đặt WildObserve™, tạo dự án, xử lý và duyệt ảnh bẫy ảnh, và xuất dữ liệu của bạn." />
   <meta name="twitter:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
   <link rel="canonical" href="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
-  <!-- guide hreflang -->
-  <link rel="alternate" hreflang="en" href="https://www.qsc.earth/WildObserve/user_guide.html" />
-  <link rel="alternate" hreflang="es" href="https://www.qsc.earth/WildObserve/user_guide.es.html" />
-  <link rel="alternate" hreflang="pt-BR" href="https://www.qsc.earth/WildObserve/user_guide.pt-BR.html" />
-  <link rel="alternate" hreflang="de" href="https://www.qsc.earth/WildObserve/user_guide.de.html" />
-  <link rel="alternate" hreflang="fr" href="https://www.qsc.earth/WildObserve/user_guide.fr.html" />
-  <link rel="alternate" hreflang="id" href="https://www.qsc.earth/WildObserve/user_guide.id.html" />
-  <link rel="alternate" hreflang="vi" href="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
-  <link rel="alternate" hreflang="x-default" href="https://www.qsc.earth/WildObserve/user_guide.html" />
-  <!-- /guide hreflang -->
+  <meta name="robots" content="noindex" />
   <link rel="icon" href="../images/logo.webp" />
   <!-- Structured data for search engines. Each <video> in this guide has a matching VideoObject below: add, change, or remove them together. See CLAUDE.md. -->
   <script type="application/ld+json">
@@ -129,6 +120,17 @@
           },
           {
             "@type": "VideoObject",
+            "name": "WildObserve: Estimating occupancy and abundance from camera-trap data",
+            "description": "Estimate each species' occupancy and abundance while accounting for imperfect detection and site covariates, without writing code. This video shows how to add site covariates, read their effects on occupancy and detection, plot the results, and export the estimates, including a script that fits the same models in R with the unmarked package.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/occupancy_panel.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/occupancy_panel.mp4",
+            "uploadDate": "2026-12-17T11:36:48-05:00",
+            "duration": "PT3M8S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=YzQqj3KTrlU"
+          },
+          {
+            "@type": "VideoObject",
             "name": "WildObserve: Add a license key and the people who review",
             "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
             "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
@@ -216,28 +218,6 @@
       <div class="mx-auto max-w-3xl">
         <p class="mb-3 text-sm font-semibold text-green-700"><a href="./" class="hover:underline">WildObserve™</a></p>
         <h1 class="text-4xl font-bold leading-tight text-gray-900 md:text-5xl">Hướng dẫn sử dụng</h1>
-        <!-- guide languages -->
-        <nav class="mt-5 flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm" aria-label="Ngôn ngữ">
-          <a href="user_guide.html" hreflang="en" lang="en" class="text-emerald-700 hover:underline" data-guide-language>English</a>
-          <span aria-hidden="true">·</span>
-          <a href="user_guide.es.html" hreflang="es" lang="es" class="text-emerald-700 hover:underline" data-guide-language>Español</a>
-          <span aria-hidden="true">·</span>
-          <a href="user_guide.pt-BR.html" hreflang="pt-BR" lang="pt-BR" class="text-emerald-700 hover:underline" data-guide-language>Português (Brasil)</a>
-          <span aria-hidden="true">·</span>
-          <a href="user_guide.de.html" hreflang="de" lang="de" class="text-emerald-700 hover:underline" data-guide-language>Deutsch</a>
-          <span aria-hidden="true">·</span>
-          <a href="user_guide.fr.html" hreflang="fr" lang="fr" class="text-emerald-700 hover:underline" data-guide-language>Français</a>
-          <span aria-hidden="true">·</span>
-          <a href="user_guide.id.html" hreflang="id" lang="id" class="text-emerald-700 hover:underline" data-guide-language>Bahasa Indonesia</a>
-          <span aria-hidden="true">·</span>
-          <span class="font-semibold text-gray-900" aria-current="page">Tiếng Việt</span>
-        </nav>
-        <script>
-          // Keep the place in the guide when switching languages: the anchors are the same.
-          document.querySelectorAll('[data-guide-language]').forEach((a) =>
-            a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }));
-        </script>
-        <!-- /guide languages -->
       </div>
     </section>
 
@@ -628,6 +608,10 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <!-- 11 -->
       <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">11. Chiếm cứ và độ phong phú</h2>
       <p class="mt-4">Từ những ảnh đã duyệt, WildObserve™ ước tính <b>chiếm cứ</b> của mỗi loài: tỷ lệ điểm mà loài đó sử dụng, có tính đến những lúc nó có mặt nhưng không camera nào thấy (MacKenzie et al. 2002). Nó cũng ước tính <b>độ phong phú</b> bằng mô hình Royle–Nichols (Royle &amp; Nichols 2003): số con vật trung bình mỗi điểm có thể được nhìn thấy, một chỉ số tương đối dựa trên các giả định của mô hình. Các mô hình được khớp trên máy tính của bạn, theo cách gói unmarked của R khớp chúng (Fiske &amp; Chandler 2011). Nhấp <b>Tổng quan</b>, rồi <b>Chiếm cứ</b>. Tính năng này có ở mọi gói.</p>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/occupancy_panel.jpg" aria-label="Video: estimating occupancy and abundance">
+        <source src="../images/videos/occupancy_panel.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Cần những gì</h3>
       <ul class="mt-4 list-disc space-y-2 pl-6">

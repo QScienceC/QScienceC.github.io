@@ -42,9 +42,9 @@ The `SoftwareApplication` JSON-LD in `WildObserve/index.html` repeats the landin
 
 `WildObserve/user_guide.<language>.html` (`es`, `pt-BR`, `de`, `fr`, `id`, `vi`) are made from `WildObserve/user_guide.html` and the WildObserve app's translations of it (the ones its Ask uses), by the app repo's `tools/packaging/guide_for_web.py`. Don't edit them by hand: the next run replaces them.
 
+They exist only for the app's Ask, which links to the guide in the app's language. The website itself is English (visitors' browsers translate it), so nothing on the site links to them: no menu of languages, no hreflang links, no entries in `sitemap.xml`, and each has `<meta name="robots" content="noindex">` so search engines send everyone to the English page. `guide_for_web.py` keeps it that way. Don't add links to them.
+
 - To change the guide, change the English page. Then, in the app's repo, run `guide_for_chat.py` on it, translate the passages `guide_translations.py` lists, and run `guide_for_web.py` on it (the app's CLAUDE.md and `docs/release_update_protocol.md`). Until a passage is translated again, the other languages show it in English.
-- `guide_for_web.py` also keeps the menu of languages under the title and the hreflang links in the head of every version, the English page included, between `<!-- guide languages -->` and `<!-- guide hreflang -->` marks. Don't edit what's between them.
-- It adds each version to `sitemap.xml`, and sets its `<lastmod>` when its page changes.
 - Each version's JSON-LD is the English page's, with its own URL, language, title, and description. A video added to the English page, with its `VideoObject`, reaches the other versions at the next run.
 
 ### The WildObserve landing page video
