@@ -157,6 +157,18 @@
     html { scroll-behavior: smooth; }
     h2[id], h3[id] { scroll-margin-top: 5.5rem; }
     kbd { display: inline-block; min-width: 1.6em; padding: 0.05rem 0.4rem; border: 1px solid #cbd5e1; border-bottom-width: 2px; border-radius: 0.35rem; background: #fff; font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; color: #0f172a; }
+    #side-toc { display: none; }
+    @media (min-width: 1280px) {
+      #side-toc { display: block; position: fixed; z-index: 40; top: 6rem; right: calc(50% + 24rem); width: 15rem; max-height: calc(100vh - 8rem); overflow-y: auto; overscroll-behavior: contain; font-size: 0.8rem; line-height: 1.25rem; opacity: 0; visibility: hidden; transition: opacity 0.2s, visibility 0.2s; }
+      #side-toc.shown { opacity: 1; visibility: visible; }
+    }
+    #side-toc p { margin-bottom: 0.5rem; font-weight: 600; color: #0f172a; }
+    #side-toc a { display: block; padding: 0.25rem 0.5rem 0.25rem 0.75rem; border-left: 2px solid #e2e8f0; color: #64748b; }
+    #side-toc a:hover { color: #047857; }
+    #side-toc a.active { border-left-color: #047857; color: #047857; font-weight: 600; }
+    #side-toc .subs { display: none; }
+    #side-toc .subs.open { display: block; }
+    #side-toc .subs a { padding-left: 1.5rem; font-size: 0.75rem; }
   </style>
 </head>
 <body class="bg-stone-50 font-sans text-slate-800 antialiased">
@@ -871,6 +883,64 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       const isOpen = mobileMenu.classList.toggle('hidden') === false;
       toggle.setAttribute('aria-expanded', isOpen);
     });
+
+    // Table of contents beside the guide on wide screens, made from the Contents box.
+    (() => {
+      const contents = document.querySelector('article nav');
+      const footer = document.querySelector('footer');
+      const toc = document.createElement('nav');
+      toc.id = 'side-toc';
+      const title = document.createElement('p');
+      title.textContent = contents.querySelector('h2').textContent;
+      toc.setAttribute('aria-label', title.textContent);
+      toc.append(title);
+      const entries = [];
+      const add = (parent, heading, text) => {
+        const a = document.createElement('a');
+        a.href = '#' + heading.id;
+        a.textContent = text;
+        parent.append(a);
+        return a;
+      };
+      contents.querySelectorAll('a[href^="#"]').forEach((link) => {
+        const h2 = document.getElementById(link.hash.slice(1));
+        const number = h2.textContent.match(/^\d+\.\s/);
+        const subs = document.createElement('div');
+        subs.className = 'subs';
+        entries.push({ heading: h2, a: add(toc, h2, (number ? number[0] : '') + link.textContent), subs });
+        toc.append(subs);
+        for (let el = h2.nextElementSibling; el && el.tagName !== 'H2'; el = el.nextElementSibling) {
+          if (el.tagName !== 'H3') continue;
+          if (!el.id) el.id = h2.id + '-' + (subs.children.length + 1);
+          const label = el.cloneNode(true);
+          label.querySelectorAll('span').forEach((badge) => badge.remove());
+          entries.push({ heading: el, a: add(subs, el, label.textContent.trim()), subs });
+        }
+      });
+      document.body.append(toc);
+      let current = null;
+      const update = () => {
+        toc.classList.toggle('shown', contents.getBoundingClientRect().bottom < 80 && footer.getBoundingClientRect().top > window.innerHeight);
+        let now = null;
+        for (const e of entries) {
+          if (e.heading.getBoundingClientRect().top > 120) break;
+          now = e;
+        }
+        if (now === current) return;
+        current = now;
+        entries.forEach((e) => {
+          e.a.classList.toggle('active', e === now);
+          e.subs.classList.toggle('open', !!now && e.subs === now.subs);
+        });
+        if (now) {
+          const top = now.a.offsetTop;
+          if (top < toc.scrollTop || top > toc.scrollTop + toc.clientHeight - 40) toc.scrollTop = top - toc.clientHeight / 3;
+        }
+      };
+      addEventListener('scroll', update, { passive: true });
+      addEventListener('resize', update);
+      update();
+    })();
   </script>
 </body>
 </html>
