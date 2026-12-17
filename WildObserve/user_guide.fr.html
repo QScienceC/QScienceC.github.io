@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SLH2Y342RP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SLH2Y342RP');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guide de l'utilisateur | WildObserve™</title>
+  <meta name="description" content="Comment utiliser WildObserve™ : l&#x27;installer, créer un projet, traiter des images de pièges photographiques, les vérifier et les étiqueter avec les suggestions de l&#x27;IA, et exporter vos données." />
+  <meta property="og:title" content="Guide de l&#x27;utilisateur | WildObserve™" />
+  <meta property="og:description" content="Installez WildObserve™, créez un projet, traitez et vérifiez des images de pièges photographiques, et exportez vos données." />
+  <meta property="og:url" content="https://www.qsc.earth/WildObserve/user_guide.fr.html" />
+  <meta property="og:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guide de l&#x27;utilisateur | WildObserve™" />
+  <meta name="twitter:description" content="Installez WildObserve™, créez un projet, traitez et vérifiez des images de pièges photographiques, et exportez vos données." />
+  <meta name="twitter:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+  <link rel="canonical" href="https://www.qsc.earth/WildObserve/user_guide.fr.html" />
+  <!-- guide hreflang -->
+  <link rel="alternate" hreflang="en" href="https://www.qsc.earth/WildObserve/user_guide.html" />
+  <link rel="alternate" hreflang="es" href="https://www.qsc.earth/WildObserve/user_guide.es.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.qsc.earth/WildObserve/user_guide.pt-BR.html" />
+  <link rel="alternate" hreflang="de" href="https://www.qsc.earth/WildObserve/user_guide.de.html" />
+  <link rel="alternate" hreflang="fr" href="https://www.qsc.earth/WildObserve/user_guide.fr.html" />
+  <link rel="alternate" hreflang="id" href="https://www.qsc.earth/WildObserve/user_guide.id.html" />
+  <link rel="alternate" hreflang="vi" href="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.qsc.earth/WildObserve/user_guide.html" />
+  <!-- /guide hreflang -->
+  <link rel="icon" href="../images/logo.webp" />
+  <!-- Structured data for search engines. Each <video> in this guide has a matching VideoObject below: add, change, or remove them together. See CLAUDE.md. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.qsc.earth/WildObserve/user_guide.fr.html#article",
+        "headline": "Guide de l'utilisateur de WildObserve",
+        "description": "Comment utiliser WildObserve™ : l'installer, créer un projet, traiter des images de pièges photographiques, les vérifier et les étiqueter avec les suggestions de l'IA, et exporter vos données.",
+        "url": "https://www.qsc.earth/WildObserve/user_guide.fr.html",
+        "inLanguage": "fr",
+        "datePublished": "2026-10-06",
+        "about": {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.qsc.earth/WildObserve/#software",
+          "name": "WildObserve",
+          "url": "https://www.qsc.earth/WildObserve/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.qsc.earth/#organization",
+          "name": "Quantitative Science Consulting",
+          "url": "https://www.qsc.earth/",
+          "logo": "https://www.qsc.earth/images/logo.webp"
+        },
+        "video": [
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Setting up your first project and processing its images",
+            "description": "Set up WildObserve for the first time: create the administrator account, make a project from a folder of camera-trap images, and process them. WildObserve finds the animals, people, and vehicles in every image and suggests each animal's species, on your own computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/your_first_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/your_first_project.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT1M54S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=xvz4CtQrvNU"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Try the sample project",
+            "description": "Try WildObserve before using your own images. The sample project comes with it: 247 camera-trap photos from 10 of Snapshot Safari's cameras in South Africa, with people's labels for about half of them. WildObserve processes the photos and your Project Model learns from the labels, all on your own computer. Then review a few with its suggestions.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/sample_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/sample_project.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M9S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=gd8Z3H0T4-c"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Bring in your labels from another tool",
+            "description": "Bring in the labels you gave your camera-trap images in another tool, so that work isn't done again. This example imports a Timelapse database and a Wildlife Insights download, reviews the images whose labels wait for a person, and settles the two images the files label differently. WildObserve also reads Camtrap DP and COCO Camera Traps files.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/import_labels.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/import_labels.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M34S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=MK803eRnK2E"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Independent records in WildObserve: count visits, not pictures",
+            "description": "How WildObserve counts each animal visit once as an independent record: where to find the counts, how to change the interval, and how to export the records for R or a spreadsheet.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/independent_records.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/independent_records.mp4",
+            "uploadDate": "2026-10-20T10:14:15-04:00",
+            "duration": "PT2M28S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=bSOkG5aZHLU"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Reviewing camera-trap images while your Project Model learns",
+            "description": "Review camera-trap images in WildObserve while your Project Model trains in the background, on your own computer. It learns your species, your cameras, and the names you use, and its suggestions get better as you go.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/reviewing.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/reviewing.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT2M20S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=ChFSqNVrgq4"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Reviewing for occupancy estimation",
+            "description": "You don't need to review every camera-trap image to estimate species occupancy. WildObserve's For occupancy list puts the capture events in the order that confirms the most detections for the least review, and tells you when you can stop. In this survey of 60 cameras and about 15,000 images, that took 18% of the images.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/for_occupancy.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/for_occupancy.mp4",
+            "uploadDate": "2026-12-17T07:33:35-05:00",
+            "duration": "PT2M19S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=Pk_iilFy4Cc"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Add a license key and the people who review",
+            "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/license_key_add_people.mp4",
+            "uploadDate": "2026-10-16T16:05:27-04:00",
+            "duration": "PT1M14S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=q-a_CpSfUdw"
+          }
+        ],
+        "translationOfWork": {
+          "@id": "https://www.qsc.earth/WildObserve/user_guide.html#article"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "QSC",
+            "item": "https://www.qsc.earth/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WildObserve",
+            "item": "https://www.qsc.earth/WildObserve/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Guide de l'utilisateur",
+            "item": "https://www.qsc.earth/WildObserve/user_guide.fr.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    h2[id], h3[id] { scroll-margin-top: 5.5rem; }
+    kbd { display: inline-block; min-width: 1.6em; padding: 0.05rem 0.4rem; border: 1px solid #cbd5e1; border-bottom-width: 2px; border-radius: 0.35rem; background: #fff; font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; color: #0f172a; }
+  </style>
+</head>
+<body class="bg-stone-50 font-sans text-slate-800 antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../images/logo.webp" alt="QSC logo" class="h-10 w-10" />
+        <span class="text-base font-bold tracking-tight text-slate-800 sm:text-xl">Quantitative Science Consulting</span>
+      </a>
+      <button id="menu-toggle" class="rounded p-2 text-slate-700 md:hidden" aria-label="Open navigation" aria-expanded="false">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <nav class="hidden items-center gap-4 lg:gap-6 text-sm font-semibold md:flex" aria-label="Main navigation">
+        <a href="../index.html" class="hover:text-emerald-700">Home</a>
+        <a href="../about.html" class="hover:text-emerald-700">About</a>
+        <a href="../services.html" class="hover:text-emerald-700">Services</a>
+        <a href="./" class="hover:text-emerald-700">WildObserve</a>
+        <a href="../mission.html" class="hover:text-emerald-700">Mission</a>
+        <a href="../blog.html" class="hover:text-emerald-700">Blog</a>
+        <a href="../contact.html" class="hover:text-emerald-700">Contact</a>
+      </nav>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-slate-100 px-6 py-4 text-sm font-semibold md:hidden" aria-label="Mobile navigation">
+      <div class="flex flex-col gap-3">
+        <a href="../index.html" class="hover:text-emerald-700">Home</a>
+        <a href="../about.html" class="hover:text-emerald-700">About</a>
+        <a href="../services.html" class="hover:text-emerald-700">Services</a>
+        <a href="./" class="hover:text-emerald-700">WildObserve</a>
+        <a href="../mission.html" class="hover:text-emerald-700">Mission</a>
+        <a href="../blog.html" class="hover:text-emerald-700">Blog</a>
+        <a href="../contact.html" class="hover:text-emerald-700">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-gradient-to-br from-green-100 to-blue-100 px-6 py-14 text-center">
+      <div class="mx-auto max-w-3xl">
+        <p class="mb-3 text-sm font-semibold text-green-700"><a href="./" class="hover:underline">WildObserve™</a></p>
+        <h1 class="text-4xl font-bold leading-tight text-gray-900 md:text-5xl">Guide de l'utilisateur</h1>
+        <!-- guide languages -->
+        <nav class="mt-5 flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm" aria-label="Langues">
+          <a href="user_guide.html" hreflang="en" lang="en" class="text-emerald-700 hover:underline" data-guide-language>English</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.es.html" hreflang="es" lang="es" class="text-emerald-700 hover:underline" data-guide-language>Español</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.pt-BR.html" hreflang="pt-BR" lang="pt-BR" class="text-emerald-700 hover:underline" data-guide-language>Português (Brasil)</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.de.html" hreflang="de" lang="de" class="text-emerald-700 hover:underline" data-guide-language>Deutsch</a>
+          <span aria-hidden="true">·</span>
+          <span class="font-semibold text-gray-900" aria-current="page">Français</span>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.id.html" hreflang="id" lang="id" class="text-emerald-700 hover:underline" data-guide-language>Bahasa Indonesia</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.vi.html" hreflang="vi" lang="vi" class="text-emerald-700 hover:underline" data-guide-language>Tiếng Việt</a>
+        </nav>
+        <script>
+          // Keep the place in the guide when switching languages: the anchors are the same.
+          document.querySelectorAll('[data-guide-language]').forEach((a) =>
+            a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }));
+        </script>
+        <!-- /guide languages -->
+      </div>
+    </section>
+
+    <article class="mx-auto max-w-3xl px-6 py-14 leading-7 text-slate-700">
+      <aside class="rounded-2xl border border-sky-100 bg-sky-50 px-6 py-5">
+        <h2 class="text-lg font-semibold text-sky-950">Prise en main</h2>
+        <ol class="mt-3 list-decimal space-y-1 pl-6 text-sky-950/80">
+          <li><a href="#install" class="underline">Installez WildObserve™</a> et créez votre compte.</li>
+          <li><a href="#projects" class="underline">Créez un projet</a> et ajoutez les dossiers qui contiennent vos images de pièges photographiques.</li>
+          <li>Cliquez sur <b>Traiter</b>, et l'IA <a href="#processing" class="underline">trouve les animaux, les personnes et les véhicules</a>, et suggère des espèces.</li>
+          <li><a href="#reviewing" class="underline">Vérifiez chaque image</a> : confirmez ou corrigez les boîtes et les espèces, puis <b>Enregistrer et suivante</b>.</li>
+          <li><a href="#exporting" class="underline">Exportez</a> vos données vérifiées pour l'analyse ou le partage.</li>
+        </ol>
+        <p class="mt-3 text-sky-950/80">Pas encore d'images ? Essayez d'abord <a href="#sample" class="underline">le projet d'exemple</a>. Vous avez déjà étiqueté vos images dans un autre outil ? <a href="#import-labels" class="underline">Importez ces étiquettes</a>.</p>
+        <p class="mt-3 text-sky-950/80">Tout se passe sur votre ordinateur. Vos images, leurs métadonnées et vos annotations y restent. Vous êtes bloqué ? Cliquez sur <a href="#ask" class="underline">Demander</a> dans l'en-tête et posez votre question avec vos propres mots.</p>
+      </aside>
+
+      <nav class="mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-5" aria-label="Sommaire">
+        <h2 class="text-lg font-semibold text-slate-900">Sommaire</h2>
+        <ol class="mt-3 list-decimal gap-x-8 space-y-1 pl-6 text-sm sm:columns-2">
+          <li><a href="#install" class="text-emerald-700 hover:underline">Installation et connexion</a></li>
+          <li><a href="#projects" class="text-emerald-700 hover:underline">Projets et dossiers d'images</a></li>
+          <li><a href="#processing" class="text-emerald-700 hover:underline">Traiter les images</a></li>
+          <li><a href="#deployments" class="text-emerald-700 hover:underline">Déploiements et événements de capture</a></li>
+          <li><a href="#reviewing" class="text-emerald-700 hover:underline">Vérifier les images</a></li>
+          <li><a href="#faster" class="text-emerald-700 hover:underline">Vérifier plus vite</a></li>
+          <li><a href="#fixed-objects" class="text-emerald-700 hover:underline">Objets fixes</a></li>
+          <li><a href="#models" class="text-emerald-700 hover:underline">Les modèles d'IA</a></li>
+          <li><a href="#animals" class="text-emerald-700 hover:underline">Individus, marques peintes et pointes de bois</a></li>
+          <li><a href="#dashboard" class="text-emerald-700 hover:underline">Tableau de bord et sessions chronométrées</a></li>
+          <li><a href="#occupancy" class="text-emerald-700 hover:underline">Occupation et abondance</a></li>
+          <li><a href="#exporting" class="text-emerald-700 hover:underline">Exporter vos données</a></li>
+          <li><a href="#background" class="text-emerald-700 hover:underline">Dossiers surveillés, règles et alertes</a></li>
+          <li><a href="#sharing" class="text-emerald-700 hover:underline">Projets partagés</a></li>
+          <li><a href="#people" class="text-emerald-700 hover:underline">Personnes, licences et paramètres</a></li>
+          <li><a href="#shortcuts" class="text-emerald-700 hover:underline">Raccourcis clavier</a></li>
+          <li><a href="#ask" class="text-emerald-700 hover:underline">Demander</a></li>
+          <li><a href="#troubleshooting" class="text-emerald-700 hover:underline">Dépannage</a></li>
+        </ol>
+        <p class="mt-3 text-sm"><a href="#privacy" class="text-emerald-700 hover:underline">Votre vie privée</a></p>
+      </nav>
+
+      <p class="mt-8">Certaines fonctions font partie d'une formule payante et sont signalées ici avec les formules qui les incluent. Tout le reste est inclus dans la formule gratuite Community. Les <a href="plans.html" class="font-semibold text-emerald-700 underline">formules</a> indiquent ce que chacune inclut. Pour utiliser une formule payante, saisissez sa clé de licence (<a href="#licenses" class="text-emerald-700 underline">Licences</a>).</p>
+      <p class="mt-4">De courtes vidéos sur les étapes principales sont aussi sur YouTube, dans la playlist <a href="https://www.youtube.com/playlist?list=PLSHbm1lb9jpg" class="font-semibold text-emerald-700 underline">WildObserve Instructions</a>.</p>
+      <p class="mt-4">Ce guide nomme les menus du Mac. Sous Windows et Linux, les mêmes éléments sont dans la fenêtre : <b>Projets</b> en haut à gauche, <b>Modèles</b> parmi les boutons de l'en-tête, <b>À propos</b> en haut à droite, et <b>Licence</b> dans le menu sous votre nom.</p>
+
+      <!-- 1 -->
+      <h2 id="install" class="mt-12 text-2xl font-semibold text-slate-900">1. Installation et connexion</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Ce qu'il vous faut</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac :</b> Apple Silicon (M1 ou plus récent) et macOS 14 ou plus récent.</li>
+        <li><b>Windows :</b> Windows 10 ou plus récent, sur un processeur 64 bits Intel ou AMD, depuis le Microsoft Store. WildObserve™ traite les images sur le processeur.</li>
+        <li><b>Linux :</b> Ubuntu 22.04 ou plus récent, sur un processeur 64 bits Intel ou AMD (x86_64). WildObserve™ utilise une carte graphique NVIDIA si l'ordinateur en a une et qu'elle est <a href="#nvidia" class="text-emerald-700 underline">configurée</a>, et sinon le processeur, ce qui est plus lent.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ traite autant d'images que vous voulez, quelle que soit la formule ; la vitesse dépend de votre ordinateur.</p>
+      <p class="mt-4">En téléchargeant, en installant ou en utilisant WildObserve™, vous acceptez les <a href="terms.html" class="text-emerald-700 underline">Conditions d'utilisation</a> et la <a href="privacy.html" class="text-emerald-700 underline">Politique de confidentialité</a>.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Installer sur un Mac</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Téléchargez WildObserve™ depuis le <a href="./" class="text-emerald-700 underline">site de WildObserve™</a> (<b>Download for Mac</b>).</li>
+        <li>Ouvrez le fichier <code class="rounded bg-slate-100 px-1">WildObserve.dmg</code> téléchargé et faites glisser WildObserve dans votre dossier Applications.</li>
+        <li>Ouvrez WildObserve depuis Applications. Le premier lancement prend plus de temps, le temps de préparer les modèles d'IA pour votre Mac.</li>
+      </ol>
+      <p class="mt-4">Pour la mise à jour, WildObserve™ vous indique quand une nouvelle version est sortie (dans À propos). Téléchargez-la de la même façon et faites-la glisser dans Applications pour remplacer l'ancienne. Vos comptes et vos projets sont conservés. Si macOS indique que WildObserve est en cours d'utilisation, quittez-le d'abord : voir <a href="#troubleshooting" class="text-emerald-700 underline">Dépannage</a>.</p>
+
+      <h3 id="windows" class="mt-8 text-lg font-semibold text-slate-900">Installer sous Windows</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Installez WildObserve™ depuis le <a href="https://apps.microsoft.com/detail/9nlwg3wvnzbk?hl=en-US&amp;gl=US" class="text-emerald-700 underline">Microsoft Store</a>.</li>
+        <li>Ouvrez WildObserve depuis le menu Démarrer.</li>
+      </ol>
+      <p class="mt-4">Le Microsoft Store tient WildObserve™ à jour. Vos comptes, votre licence et votre liste de projets se trouvent dans le dossier <code class="rounded bg-slate-100 px-1">WildObserve</code> de votre dossier personnel, et sont donc conservés même si vous désinstallez l'application.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Installer sous Linux</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Téléchargez WildObserve™ depuis le <a href="./" class="text-emerald-700 underline">site de WildObserve™</a> (<b>Download for Linux</b>). Vous obtenez <code class="rounded bg-slate-100 px-1">WildObserve-amd64.deb</code>.</li>
+        <li>Ouvrez un terminal dans le dossier où vous l'avez téléchargé (en général Téléchargements) et installez-le avec la commande ci-dessous. apt installe aussi ce dont WildObserve a besoin, comme GTK et WebKitGTK.
+          <pre class="mt-3 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>sudo apt install ./WildObserve-amd64.deb</code></pre>
+        </li>
+        <li>Ouvrez WildObserve depuis le menu des applications, ou lancez <code class="rounded bg-slate-100 px-1">wildobserve</code> dans un terminal.</li>
+      </ol>
+      <p class="mt-4">Pour la mise à jour, WildObserve™ vous indique quand une nouvelle version est sortie (dans À propos). Fermez WildObserve, téléchargez la nouvelle version et installez-la avec la même commande ; elle remplace l'ancienne. Pour retirer WildObserve, lancez <code class="rounded bg-slate-100 px-1">sudo apt remove wildobserve</code>. Dans les deux cas, vos comptes et vos projets sont conservés.</p>
+
+      <h3 id="nvidia" class="mt-8 text-lg font-semibold text-slate-900">Utiliser une carte graphique NVIDIA sous Linux</h3>
+      <p class="mt-4">Avec une carte graphique NVIDIA, WildObserve™ traite les images plusieurs fois plus vite qu'avec le processeur seul. Il faut pour cela le pilote de NVIDIA, version 580 ou plus récente, et les bibliothèques CUDA 13 et cuDNN 9 de NVIDIA (environ 2 Go), qui ne sont pas livrées avec WildObserve. Sous Ubuntu 22.04, ceci installe les bibliothèques depuis le dépôt apt de NVIDIA sans toucher à votre pilote :</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i cuda-keyring_1.1-1_all.deb
+# Take only these libraries from NVIDIA's repository, never its drivers:
+printf 'Package: *\nPin: origin developer.download.nvidia.com\nPin-Priority: 100\n' \
+  | sudo tee /etc/apt/preferences.d/nvidia-cuda-libraries-only
+sudo apt update
+sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 libcudnn9-cuda-13</code></pre>
+      <p class="mt-4">Sous Ubuntu 24.04, écrivez <code class="rounded bg-slate-100 px-1">ubuntu2404</code> au lieu de <code class="rounded bg-slate-100 px-1">ubuntu2204</code> dans la première ligne. Redémarrez si votre pilote a été mis à jour. Pendant le traitement des images, l'en-tête indique sur quoi il tourne : <b>CUDA</b> est la carte graphique et <b>CPU</b> le processeur. S'il indique CPU, le journal de WildObserve dit pourquoi (<code class="rounded bg-slate-100 px-1">~/.local/state/WildObserve/logs/wildobserve.log</code>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Votre compte</h3>
+      <p class="mt-4">La première fois que vous ouvrez WildObserve™, créez le compte administrateur : votre nom, votre adresse e-mail et un mot de passe, puis <b>Créer le compte et se connecter</b>. Ou choisissez <b>Configurer avec Google</b> pour utiliser plutôt votre compte Google. L'administrateur peut ensuite ajouter les autres personnes qui utilisent WildObserve™ sur cet ordinateur (<a href="#people" class="text-emerald-700 underline">Personnes</a>).</p>
+      <p class="mt-4">Ensuite, connectez-vous avec votre adresse e-mail et votre mot de passe, ou avec <b>Se connecter avec Google</b>. Cochez <b>Rester connecté sur cet ordinateur</b> pour ne pas avoir à vous connecter la prochaine fois. Si vous avez oublié votre mot de passe, cliquez sur <b>Mot de passe oublié ?</b> sur l'écran de connexion.</p>
+
+      <!-- 2 -->
+      <h2 id="projects" class="mt-12 text-2xl font-semibold text-slate-900">2. Projets et dossiers d'images</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/your_first_project.jpg" aria-label="Video: setting up your first project and processing its images">
+        <source src="../images/videos/your_first_project.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">Un projet est un dossier qui garde les vérifications, les résultats et les paramètres d'un ensemble d'images de pièges photographiques, par exemple pour un inventaire ou une étude. Vos images restent où elles sont : WildObserve™ les lit sur place et ne les copie, ne les déplace et ne les modifie jamais.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Créer un projet</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Dans la barre des menus, choisissez <b>Projet &gt; Projets…</b> (sous Windows et Linux, cliquez sur <b>Projets</b> en haut à gauche), puis <b>Nouveau projet…</b> (la première fois, WildObserve™ démarre ici et propose aussi <a href="#sample" class="text-emerald-700 underline">le projet d'exemple</a>).</li>
+        <li>Donnez-lui un nom et choisissez où le garder (<b>Le garder dans</b>).</li>
+        <li>Sous <b>Dossiers d'images</b>, cliquez sur <b>Ajouter un dossier…</b> et choisissez un dossier d'images. Les sous-dossiers sont inclus, et chaque dossier d'images devient un <a href="#deployments" class="text-emerald-700 underline">déploiement</a>. Vous pourrez ajouter d'autres dossiers plus tard.</li>
+        <li>Cliquez sur <b>Créer le projet</b>. WildObserve™ trouve les images, lit leurs heures de prise de vue et les données de la caméra, et les regroupe en événements de capture.</li>
+      </ol>
+      <p class="mt-4">L'en-tête de la fenêtre indique le nom du projet et combien d'images il contient, combien sont traitées et combien sont vérifiées.</p>
+
+      <h3 id="sample" class="mt-8 text-lg font-semibold text-slate-900">Le projet d'exemple</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/sample_project.jpg" aria-label="Video: trying the sample project">
+        <source src="../images/videos/sample_project.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">Pour essayer WildObserve™ avant d'utiliser vos propres images, cliquez sur <b>Essayer le projet d'exemple</b> : <b>Nouveau projet…</b> le propose la première fois, puis c'est le bouton <b>Projet d'exemple</b> dans <b>Projet &gt; Projets…</b>. Il crée un projet de 247 photos prises par 10 caméras de Snapshot Safari en Afrique du Sud, avec les étiquettes posées par des personnes sur environ la moitié d'entre elles, reprises comme le seraient des étiquettes venant d'un autre outil (<a href="#import-labels" class="text-emerald-700 underline">Importer des étiquettes</a>). Le traitement démarre tout seul et n'a pas besoin d'Internet. Ce faisant, il enregistre comme vérifiées les photos vides et celles dont l'étiquette est claire, au nom de <b>imported</b> ; vous vérifiez le reste comme vous le feriez avec vos propres photos.</p>
+      <p class="mt-4">Cliquer de nouveau sur <b>Projet d'exemple</b> ouvre le même projet. Il ne compte pas parmi les dix projets avec un <a href="#models" class="text-emerald-700 underline">Modèle du projet</a> de Community tant qu'il ne contient que ses propres photos. Le supprimer (<b>Supprimer…</b> dans <b>Projets</b>) supprime aussi ses photos, puisqu'elles sont venues avec WildObserve™ ; cliquez sur <b>Projet d'exemple</b> pour en obtenir un nouveau. Les photos et les étiquettes viennent de Snapshot Safari (Pardo et al. 2021), sous la licence CDLA-Permissive-1.0 ; <b>À propos</b> les cite.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Changer de projet</h3>
+      <p class="mt-4"><b>Projet &gt; Projets…</b> liste vos projets. Cliquez sur <b>Ouvrir</b> pour passer à l'un d'eux. <b>Ouvrir un dossier de projet…</b> ouvre un projet qui n'est pas dans la liste, par exemple un projet copié depuis un autre ordinateur. <b>Retirer de la liste</b> retire un projet de la liste ; son dossier, et tout ce qu'il contient, est conservé.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Dossiers d'images</h3>
+      <p class="mt-4">Cliquez sur <b>Images</b> dans l'en-tête pour gérer les dossiers du projet :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Ajouter un dossier…</b> ajoute un autre dossier d'images. Un dossier situé à l'intérieur d'un des dossiers d'images du projet n'est pas ajouté une seconde fois : WildObserve™ cherche plutôt les nouvelles images dans le dossier d'images qui le contient.</li>
+        <li><b>Chercher de nouvelles images</b> ajoute les images placées dans un dossier depuis son ajout. (Dans les formules Lab et Organization, un dossier peut plutôt être <a href="#background" class="text-emerald-700 underline">surveillé</a>, pour que les nouvelles images s'ajoutent d'elles-mêmes.)</li>
+        <li><b>Copie depuis un lecteur</b> (Lab et Organization) : nommez la carte d'une caméra ou un lecteur, et chaque fois qu'il est connecté, ses nouvelles images sont copiées dans un dossier d'images et traitées. Voir <a href="#drives" class="text-emerald-700 underline">Copie depuis un lecteur</a>.</li>
+        <li><b>Déploiements…</b> à côté d'un dossier qui a des sous-dossiers (un autre bouton que <b>Déploiements</b> dans l'en-tête, qui modifie les détails de chaque déploiement) indique comment ses sous-dossiers sont organisés : quel niveau contient le séjour d'une caméra à un lieu, et quels niveaux nomment les lieux et les caméras. Les cartes mémoire rangées dans des dossiers sous un déploiement en font partie. Cliquez sur <b>Appliquer</b>.</li>
+        <li><b>Déplacé ?</b> apparaît quand un dossier est introuvable, parce qu'il a été déplacé ou que son lecteur n'est pas connecté. Connectez le lecteur, ou cliquez sur <b>Le retrouver…</b> et indiquez où se trouve maintenant le dossier. Si ses images ont été réorganisées pendant le déplacement (dans d'autres sous-dossiers, par exemple), WildObserve indique qu'elles ne sont plus rangées comme avant et propose <b>Les chercher dans …</b> : il ajoute ce dossier et retrouve chaque image déplacée n'importe où à l'intérieur grâce à son contenu, avec ses vérifications. Ajouter le dossier où elles se trouvent maintenant avec <b>Ajouter un dossier…</b> fait la même chose.</li>
+        <li><b>Retirer…</b> retire un dossier du projet, avec ses images et leurs boîtes et suggestions, quand aucune de ses images n'a de vérification : un dossier ajouté par erreur, par exemple, ou un dossier devenu vide parce que ses images ont été retrouvées ailleurs. Les fichiers restent où ils sont. Un dossier qui contient des images vérifiées reste, pour que leurs vérifications ne soient pas perdues.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ lit les images <code class="rounded bg-slate-100 px-1">.jpg</code>, <code class="rounded bg-slate-100 px-1">.jpeg</code> et <code class="rounded bg-slate-100 px-1">.png</code>, et les <a href="#videos" class="text-emerald-700 underline">vidéos</a> <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code>, <code class="rounded bg-slate-100 px-1">.m4v</code> et <code class="rounded bg-slate-100 px-1">.avi</code>. <b>Images</b> indique combien de chacune un dossier contient.</p>
+      <p class="mt-4">Si un dossier se trouve dans iCloud Drive ou un autre service en ligne, rendez-le d'abord disponible hors ligne : les images qui ne sont qu'en ligne se téléchargent pendant que WildObserve les lit, ce qui est lent.</p>
+      <p class="mt-4"><b>Les copies d'une image</b> (le même fichier dans deux dossiers) sont repérées, puis traitées, vérifiées et exportées une seule fois. La copie est celle ajoutée en dernier, ou celle dont le nom indique une copie (<code class="rounded bg-slate-100 px-1">IMG_0001 2.JPG</code> ou <code class="rounded bg-slate-100 px-1">IMG_0001 copy.JPG</code> à côté de <code class="rounded bg-slate-100 px-1">IMG_0001.JPG</code>). Une copie vérifiée avant que WildObserve ne sache que c'en était une transmet sa vérification à l'original, si l'original n'en a pas. Les copies sont dans la liste <b>Doublons</b> du menu <b>Afficher</b>. Pour les images traitées avant que WildObserve ne cherche les copies, cliquez sur <b>Chercher les doublons parmi … images traitées plus tôt</b> dans <b>Images</b>.</p>
+      <p id="file-labels" class="mt-4"><b>Les étiquettes déjà présentes dans les fichiers.</b> Si des étiquettes d'espèce ont été écrites dans vos fichiers d'images (par exemple <code class="rounded bg-slate-100 px-1">Species|Deer</code>), comme les écrivent digiKam, Lightroom et le paquet R ct et comme les lit camtrapR, WildObserve™ lit les étiquettes en ajoutant les images. Là où une étiquette est claire (une espèce, et le détecteur a trouvé des animaux, ou vide, et il n'a rien trouvé), l'image est enregistrée comme vérifiée avec cette étiquette, et votre Modèle du projet en apprend comme de vos propres étiquettes. Les autres vous attendent, avec ce que dit le fichier (<b>Dans le fichier : …</b>) au-dessus de l'image. Toutes sont dans la liste <b>Étiquettes du fichier</b>. Les images ajoutées avant la version 0.13.4 ne sont pas relues.</p>
+
+      <h3 id="import-labels" class="mt-8 text-lg font-semibold text-slate-900">Importer des étiquettes depuis un autre outil</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/import_labels.jpg" aria-label="Video: bringing in labels from Timelapse and Wildlife Insights">
+        <source src="../images/videos/import_labels.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">Si des personnes ont étiqueté ces images dans un autre outil, importez leurs étiquettes pour ne pas refaire ce travail. WildObserve™ lit :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Timelapse</b> : sa base de données, <code class="rounded bg-slate-100 px-1">TimelapseData.ddb</code> dans le dossier de vos images, ou son export CSV.</li>
+        <li><b>Camtrap DP</b> : le zip du paquet, ou ses fichiers <code class="rounded bg-slate-100 px-1">datapackage.json</code>, <code class="rounded bg-slate-100 px-1">media.csv</code> et <code class="rounded bg-slate-100 px-1">observations.csv</code> ensemble.</li>
+        <li><b>Wildlife Insights</b> : le zip d'un téléchargement de projet, ou son <code class="rounded bg-slate-100 px-1">images.csv</code>. Un téléchargement contient les étiquettes, pas les images, donc les images doivent déjà être sur votre ordinateur.</li>
+        <li><b>COCO Camera Traps</b> : son fichier <code class="rounded bg-slate-100 px-1">.json</code>.</li>
+        <li><b>MegaDetector</b> : son fichier de résultats <code class="rounded bg-slate-100 px-1">.json</code>, de MegaDetector lui-même, d'AddaxAI ou d'EcoAssist. Ses boîtes arrivent comme celles du détecteur, pour que vous les vérifiiez (voir <a href="#import-megadetector" class="text-emerald-700 underline">Importer les résultats de MegaDetector</a>).</li>
+      </ul>
+      <p class="mt-4">En dehors des boîtes de MegaDetector, seules les étiquettes posées par des personnes sont importées. Les étiquettes posées par un modèle (l'identification par l'IA de Wildlife Insights, par exemple) sont laissées de côté, comme les images que personne n'a étiquetées.</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Ajoutez d'abord les images au projet (<b>Images</b>, <b>Ajouter un dossier…</b>).</li>
+        <li>Dans <b>Images</b>, cliquez sur <b>Importer des étiquettes…</b> (administrateurs seulement), puis sur <b>Choisir des fichiers…</b>.</li>
+        <li>WildObserve™ retrouve chaque image étiquetée parmi celles du projet grâce à ses dossiers et à son nom de fichier, et grâce à son heure de prise de vue, et indique ce qu'il importerait : combien d'images étiquetées contient le fichier et combien d'entre elles sont dans ce projet, lesquelles seront enregistrées tout de suite, les espèces (en signalant celles qui sont nouvelles dans votre Liste des espèces), et ce qui est laissé de côté. Pour un fichier Timelapse, il indique aussi quels champs de votre modèle il a pris pour l'espèce, son nombre, les images vides et les personnes ; s'il s'est trompé, changez-les et cliquez sur <b>Relire</b>.</li>
+        <li>Cliquez sur <b>Importer les étiquettes de … images</b>.</li>
+      </ol>
+      <p class="mt-4">Les boîtes dessinées dans l'autre outil, et les images vides, sont enregistrées tout de suite comme vérifiées, au nom de <b>imported</b>. Les étiquettes d'une image entière sans boîtes, comme dans la plupart des fichiers Timelapse et Wildlife Insights, attendent le traitement, que l'importation démarre d'elle-même (si le traitement est en pause, reprenez-le pour les enregistrer). Une fois que le détecteur trouve les animaux, chaque boîte reçoit l'espèce et le nombre du fichier, là où on voit clairement lesquels. Là où ce n'est pas clair (deux espèces dans une image, aucun animal trouvé au seuil, ou un nombre qui ne correspond pas aux boîtes), l'image vous attend dans <b>Afficher &gt; Importées : à régler</b>, avec les étiquettes du fichier et la raison pour laquelle elle attend. Une personne ou un véhicule à côté des animaux, comme quelqu'un qui promène un chien, est enregistré comme personne ou véhicule. Votre Modèle du projet apprend des étiquettes importées comme des vôtres. Découvrez <a href="../blog_posts/202612_import_labels.html" class="text-emerald-700 underline">comment des étiquettes importées peuvent entraîner un modèle pour vos prochaines images</a>.</p>
+      <p class="mt-4">Les images déjà vérifiées ici gardent leurs vérifications. Si le fichier étiquette l'une d'elles autrement (une autre espèce, ou quelque chose là où l'autre dit qu'il n'y a rien), elle garde ses étiquettes et va dans <b>Afficher &gt; Sources divergentes</b>, avec ce que dit le fichier. Décidez de ce qui est juste, changez les boîtes si besoin et enregistrez. Il en va de même pour une image que deux importations étiquettent différemment.</p>
+      <p class="mt-4"><b>Importations précédentes</b>, dans la même fenêtre, liste chaque importation. <b>Annuler…</b> en défait une : ses enregistrements que personne n'a modifiés depuis retournent à la vérification, et ses étiquettes encore en attente sont abandonnées. Les vérifications enregistrées par des personnes restent telles quelles.</p>
+
+      <h3 id="import-megadetector" class="mt-8 text-lg font-semibold text-slate-900">Importer les résultats de MegaDetector</h3>
+      <p class="mt-4">Si vous avez déjà passé MegaDetector sur ces images, vous-même ou dans AddaxAI ou EcoAssist, importez son fichier de résultats pour que le détecteur de WildObserve™ ne les examine pas une seconde fois. Sur un grand inventaire, cela fait gagner des jours.</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Ajoutez les images au projet (<b>Images</b>, <b>Ajouter un dossier…</b>) et importez les résultats de MegaDetector avant de les traiter : les images déjà traitées gardent les boîtes de WildObserve™.</li>
+        <li>Dans <b>Images</b>, cliquez sur <b>Importer des étiquettes…</b> (administrateurs seulement), puis sur <b>Choisir des fichiers…</b>, et choisissez le fichier <code class="rounded bg-slate-100 px-1">.json</code> de MegaDetector.</li>
+        <li>WildObserve™ retrouve chaque image que nomme le fichier parmi celles du projet, même si MegaDetector a tourné sur un autre ordinateur, avec d'autres dossiers au-dessus des images. Il indique ce qu'il importerait : combien d'images reçoivent les boîtes de MegaDetector et combien de boîtes (celles qui ont un score de 0,2 ou plus) ; les images où MegaDetector n'a rien trouvé ; celles dont les animaux sont tous sous le seuil de la vérification (abaissez-le dans la vérification pour les voir) ; et celles que MegaDetector n'a pas pu lire, que le détecteur de WildObserve™ examine au traitement.</li>
+        <li>Cliquez sur <b>Importer les boîtes de … images</b>.</li>
+      </ol>
+      <p class="mt-4">Les boîtes de MegaDetector deviennent les détections des images, comme si WildObserve™ les avait trouvées. Rien n'est enregistré comme vérifié, et le traitement ne démarre pas tout seul, si bien que même un grand projet est tout de suite prêt à être vérifié : la vérification suggère des espèces pour chaque image dès que vous l'ouvrez. Cliquez sur <b>Traiter</b> en haut de la fenêtre quand vous voulez des suggestions pour toutes les images à la fois, dont ont besoin les règles de production, les suggestions du Tableau de bord, et <b>Afficher &gt; Cas limites</b>, <b>Nouvelles espèces ?</b> et <b>Pour l'occupation</b>. Avec beaucoup d'images, c'est long. Les images que le fichier ne couvre pas reçoivent leurs boîtes du détecteur de WildObserve™ quand vous cliquez sur Traiter. Les objets fixes sont recherchés tout de suite parmi les boîtes importées. Les espèces du fichier (de SpeciesNet dans AddaxAI, par exemple) ne sont pas lues : WildObserve™ fait ses propres suggestions.</p>
+      <p class="mt-4">Contrairement aux étiquettes venant d'autres outils, les boîtes de MegaDetector ne peuvent pas être annulées après l'importation. Tant qu'aucune des images d'un dossier n'est vérifiée, le dossier repart de zéro si vous le retirez dans <b>Images</b> et l'ajoutez de nouveau.</p>
+
+      <!-- 3 -->
+      <h2 id="processing" class="mt-12 text-2xl font-semibold text-slate-900">3. Traiter les images</h2>
+      <!-- Section 2's video, from where processing starts (#t=67), with a poster of its own: it shares section 2's VideoObject. See CLAUDE.md. -->
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/process_images.jpg" aria-label="Video: processing images, from the video on setting up your first project">
+        <source src="../images/videos/your_first_project.mp4#t=67" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">Cliquez sur <b>Traiter … images</b> dans l'en-tête. Pour chaque image, WildObserve™ :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>trouve les animaux, les personnes et les véhicules avec <b>MegaDetector</b>, et dessine une boîte autour de chacun, avec un score qui dit à quel point il en est sûr ;</li>
+        <li>suggère une espèce pour chaque animal avec <b>SpeciesNet</b>, et avec votre <a href="#models" class="text-emerald-700 underline">Modèle du projet</a> une fois qu'il a appris de vos étiquettes.</li>
+      </ul>
+      <p class="mt-4">L'en-tête indique l'avancement et le temps restant. <b>Pause</b> s'arrête après l'image en cours. Pour reprendre là où il s'est arrêté, cliquez sur <b>Reprendre</b>, ou après avoir rouvert WildObserve™, sur <b>Traiter … images</b>. Vous pouvez vérifier pendant que le traitement continue.</p>
+      <p class="mt-4">Pendant le traitement des images, un Mac ne se met pas en veille. Sous Windows et Linux, fermer la fenêtre quitte WildObserve et arrête le traitement jusqu'à ce que vous le rouvriez, et l'ordinateur peut quand même se mettre en veille. Pour un long traitement, désactivez la mise en veille : dans les paramètres d'alimentation de Windows, ou sous Linux, <b>Mise en veille automatique</b> dans Paramètres &gt; Énergie.</p>
+      <p class="mt-4">Le traitement utilise le matériel de votre ordinateur : le matériel d'IA d'un Mac, le processeur sous Windows, ou sous Linux une <a href="#nvidia" class="text-emerald-700 underline">carte graphique NVIDIA</a> ou le processeur. Rien n'est envoyé nulle part.</p>
+
+      <h3 id="videos" class="mt-8 text-lg font-semibold text-slate-900">Vidéos</h3>
+      <p class="mt-4">Beaucoup de caméras de chasse enregistrent des vidéos, au lieu de photos ou après une photo. WildObserve™ trouve les vidéos dans vos dossiers d'images comme il trouve les images, dans toutes les formules. Le traitement prend une image de chaque seconde d'une vidéo, au milieu de la seconde, donc pas la première image sombre que certaines caméras enregistrent. Une vidéo de plus de 5 minutes donne 300 images, réparties sur toute sa durée. Chaque image de la vidéo est alors une image du projet : elle est traitée, vérifiée et exportée comme les autres, et comptée dans le Tableau de bord, l'occupation, les règles et les alertes. Les dossiers surveillés et la copie depuis un lecteur font aussi entrer les vidéos. Le bouton de l'en-tête indique combien d'images viendront de vidéos, par exemple <b>Traiter 1 240 images, dont 600 de 20 vidéos</b>.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Vérification.</b> Une image de la vidéo est nommée d'après sa vidéo et son moment dans la vidéo, par exemple <b>IMG_0001.MP4 · 0:03.5</b>. Cliquez sur <b>▶ Vidéo</b> à côté du nom pour lire la vidéo à partir de ce moment. La fenêtre de WildObserve ne lit pas les vidéos <code class="rounded bg-slate-100 px-1">.avi</code> : cliquez sur <b>Afficher dans le Finder</b> (sous Windows, <b>Afficher dans l'Explorateur</b> ; sous Linux, <b>Afficher dans Fichiers</b>) et ouvrez-la dans un lecteur vidéo, comme VLC.</li>
+        <li><b>Heures de prise de vue.</b> L'heure de prise de vue d'une image de la vidéo est le début de sa vidéo, selon l'horloge de la caméra, plus son moment dans la vidéo, si bien que les images d'une vidéo tombent dans un même <a href="#capture-events" class="text-emerald-700 underline">événement de capture</a>. Une vidéo que la caméra n'a pas datée prend la date de son fichier, comme les images.</li>
+        <li><b>Copies.</b> Une vidéo présente dans deux dossiers est repérée grâce à son contenu, et ses images ne sont prises qu'une fois.</li>
+        <li><b>Exports.</b> L'export CSV ajoute les colonnes <b>video</b> et <b>video_time</b>, et COCO et le JSON de provenance nomment la vidéo et le moment de chaque image. Dans Camtrap DP, chaque vidéo est un fichier média, et les animaux de ses images sont ses observations, à leurs moments.</li>
+        <li><b>Où sont gardées les images.</b> Les images des vidéos sont enregistrées en JPEG dans le dossier du projet (dans <code class="rounded bg-slate-100 px-1">video_frames</code>), jamais à côté de vos vidéos, donc un projet avec beaucoup de vidéos prend plus de place. Retirer un dossier d'images du projet retire aussi les images de ses vidéos.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ lit les vidéos avec les logiciels de votre ordinateur, donc les vidéos qu'il peut lire dépendent de l'ordinateur :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac :</b> les vidéos <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code> et <code class="rounded bg-slate-100 px-1">.m4v</code> (H.264, HEVC ou Motion JPEG). En <code class="rounded bg-slate-100 px-1">.avi</code>, seulement le Motion JPEG, qu'enregistrent beaucoup de caméras anciennes ou bon marché ; convertissez d'abord tout autre <code class="rounded bg-slate-100 px-1">.avi</code> en <code class="rounded bg-slate-100 px-1">.mp4</code>.</li>
+        <li><b>Linux :</b> tout ce que lit ffmpeg, c'est-à-dire presque toutes les vidéos. apt installe ffmpeg avec WildObserve ; s'il manque, lancez <code class="rounded bg-slate-100 px-1">sudo apt install ffmpeg</code>.</li>
+        <li><b>Windows :</b> les vidéos <code class="rounded bg-slate-100 px-1">.avi</code> en Motion JPEG. Pour les autres vidéos, installez ffmpeg pour l'instant : dans PowerShell, lancez <code class="rounded bg-slate-100 px-1">winget install Gyan.FFmpeg</code>, puis rouvrez WildObserve.</li>
+      </ul>
+      <p class="mt-4">Les vidéos qui n'ont pas pu être lues sont listées dans <b>Images</b>, chacune avec la raison. Après avoir installé ffmpeg, par exemple, cliquez sur <b>Réessayer</b>, et le traitement prend leurs images.</p>
+
+      <!-- 4 -->
+      <h2 id="deployments" class="mt-12 text-2xl font-semibold text-slate-900">4. Déploiements et événements de capture</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Déploiements</h3>
+      <p class="mt-4">Un déploiement, c'est une caméra à un lieu pendant un certain temps : en général un dossier d'images, ou une carte mémoire. Cliquez sur <b>Déploiements</b> dans l'en-tête pour les voir, et pour chacun :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Nom</b> et <b>Lieu</b> : les déploiements au même lieu, comme les cartes mémoire successives d'une caméra, partagent un nom de lieu.</li>
+        <li><b>Latitude</b> et <b>Longitude</b>, en degrés décimaux. <b>Utiliser le GPS des images</b> les remplit à partir des images, là où la caméra les a enregistrées. Certains exports en ont besoin.</li>
+        <li><b>Horloge de la caméra</b> : le décalage UTC sur lequel l'horloge de la caméra était réglée. Si une caméra était à la mauvaise heure, cliquez sur son horloge pour la corriger : WildObserve affiche ce que dit la première image, vous saisissez quand elle a vraiment été prise, et toutes les images du déploiement sont décalées de la différence. <b>L'horloge était juste</b> annule une correction.</li>
+        <li><b>Installée, retirée</b> (facultatif) : quand la caméra a été posée et récupérée. L'<a href="#occupancy" class="text-emerald-700 underline">occupation</a> compte les jours où elle a fonctionné avant sa première image et après sa dernière. Laissées vides, la première et la dernière image en tiennent lieu.</li>
+        <li><b>Champ de vision</b> (facultatif) : jusqu'où la caméra détecte les animaux (m), l'angle qu'elle voit (degrés) et la surface (m²). Laissée vide, la surface est le secteur que forment la distance et l'angle. <b>Utiliser pour tous</b> donne le même champ de vision à chaque déploiement. L'<a href="#exporting" class="text-emerald-700 underline">export pour le paquet R ct</a> a besoin des champs de vision pour les modèles d'abondance de ct, et les exports Camtrap DP les incluent.</li>
+        <li><b>Caméra</b> : le modèle et le numéro de série de la caméra, tirés des images.</li>
+      </ul>
+
+      <h3 id="capture-events" class="mt-8 text-lg font-semibold text-slate-900">Événements de capture</h3>
+      <p class="mt-4">Une caméra prend en général plusieurs photos chaque fois qu'elle se déclenche. WildObserve™ regroupe les images d'un déploiement prises à peu d'intervalle en un <b>événement de capture</b> : par défaut, celles qui ne sont pas séparées de plus de 60 secondes. Changez l'intervalle en haut de <b>Déploiements</b>. Dans la vérification, <a href="#filmstrip" class="text-emerald-700 underline">la bande d'images</a> montre les photos de chaque événement, et scinde ou joint les événements mal regroupés.</p>
+      <p class="mt-4">Les heures de prise de vue viennent des données EXIF des images. Les images qui n'en ont pas utilisent plutôt la date du fichier, que la copie, le téléchargement ou la synchronisation des fichiers peuvent changer. Si les événements de capture semblent beaucoup trop grands, voir <a href="#troubleshooting" class="text-emerald-700 underline">Dépannage</a>.</p>
+
+      <h3 id="events-from-file" class="mt-8 text-lg font-semibold text-slate-900">Événements de capture et heures de prise de vue depuis un fichier</h3>
+      <p class="mt-4">Certaines images n'ont pas d'heure de prise de vue propre : les images qu'un autre programme a extraites de vidéos, par exemple, ne gardent pas de données EXIF. Elles suivent la date de leurs fichiers, souvent à quelques secondes d'intervalle, si bien que de nombreuses vidéos se fondent en un seul long événement de capture. Si vous connaissez l'événement ou l'heure de chaque image, un administrateur peut les donner depuis un fichier : dans <b>Déploiements</b>, sous <b>Événements de capture et heures de prise de vue depuis un fichier</b>, cliquez sur <b>Choisir un fichier…</b> et choisissez un fichier CSV.</p>
+      <p class="mt-4">La première ligne du fichier nomme ses colonnes : une qui nomme l'image (<code class="rounded bg-slate-100 px-1">file</code>, <code class="rounded bg-slate-100 px-1">filename</code> ou <code class="rounded bg-slate-100 px-1">path</code>), et <code class="rounded bg-slate-100 px-1">event</code> (ou <code class="rounded bg-slate-100 px-1">video</code>, pour des images extraites de vidéos), <code class="rounded bg-slate-100 px-1">time</code> ou les deux (ou <code class="rounded bg-slate-100 px-1">date</code> et <code class="rounded bg-slate-100 px-1">time</code>). <b>En savoir plus sur le fichier</b>, sous l'aide de la section, indique ce que contient chaque colonne et tous les autres noms sous lesquels elle est lue ; les autres colonnes sont laissées de côté. Nommez chaque image par le nom de son fichier ou, quand plusieurs images ont le même nom (le <code class="rounded bg-slate-100 px-1">IMG_0001.JPG</code> de chaque caméra), par son chemin dans le dossier d'images, comme <code class="rounded bg-slate-100 px-1">cam1/IMG_0001.JPG</code>. Un chemin depuis un dossier au-dessus du dossier d'images convient aussi, tout comme le chemin complet sur cet ordinateur. Les heures sont lues telles qu'écrites, selon l'horloge de la caméra ; le mieux est <code class="rounded bg-slate-100 px-1">2024-06-01 13:22:05</code>. Les dates avec des barres obliques sont lues jour d'abord ou mois d'abord, selon ce que montre la colonne, et le fichier est refusé quand rien ne l'indique.</p>
+      <p class="mt-4">Pour partir de la liste du projet, cliquez sur <b>Enregistrer une liste des images…</b> (dans un navigateur, <b>Télécharger une liste des images</b>) : un fichier CSV avec une ligne par image, son chemin dans le dossier d'images, et son événement venu d'un fichier et son heure de prise de vue quand elle les a. Remplissez la colonne <code class="rounded bg-slate-100 px-1">event</code> ou <code class="rounded bg-slate-100 px-1">time</code>, dans un tableur ou en y joignant votre propre tableau par fichier (dans R, par exemple), puis choisissez-le. Une heure qu'une image a déjà ne compte pas comme un changement : la liste choisie telle quelle ne change rien.</p>
+      <p class="mt-4">WildObserve™ dit d'abord ce que ferait le fichier : quelles colonnes il lit, combien d'images vont dans combien d'événements, combien reçoivent des heures, et quelles lignes il ne peut pas utiliser (introuvables, nommant un fichier que plusieurs images ont, ou avec une heure illisible). Rien ne change tant que vous ne cliquez pas sur <b>Utiliser ce fichier</b>. Chaque événement que nomme le fichier devient un événement dans chaque déploiement où se trouvent ses images, et reste tel quel quand les autres images sont regroupées de nouveau par heure ; les images que le fichier ne nomme pas sont regroupées par heure comme d'habitude. Les heures remplacent celles des images, si bien que les événements, les <a href="#independent-records" class="text-emerald-700 underline">contacts indépendants</a>, l'occupation et les exportations les utilisent, et la correction de l'horloge de la caméra s'applique toujours. Dans la vérification, le bandeau de l'événement montre le nom de l'événement et le fichier, et l'export CSV ajoute les colonnes <code class="rounded bg-slate-100 px-1">event_name</code> et <code class="rounded bg-slate-100 px-1">taken_at_source</code>.</p>
+      <p class="mt-4">Un fichier ultérieur déplace les images qu'il nomme vers ses propres événements. Pour annuler, <b>Regrouper de nouveau par heure</b> abandonne les événements de tous les fichiers (les événements que vous avez scindés ou joints à la main restent), et <b>Utiliser les heures propres des images</b> relit l'heure propre de chaque image.</p>
+
+      <h3 id="independent-records" class="mt-8 text-lg font-semibold text-slate-900">Contacts indépendants</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/independent_records.jpg" aria-label="Video: independent records, and exporting them">
+        <source src="../images/videos/independent_records.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">Les études d'abondance relative et de rythmes d'activité comptent des <b>contacts indépendants</b>, pas des photos, pour qu'un animal qui reste devant une caméra, ou qui y revient sans cesse, compte une seule fois. WildObserve™ regroupe les observations d'une espèce à un déploiement en un seul contact tant qu'elles ne sont pas séparées de plus de 30 minutes, par défaut. Chaque observation est comparée à la précédente de la même espèce à ce déploiement (la règle que camtrapR appelle « lastRecord »), si bien qu'un contact dure tant que l'espèce continue d'être vue, et qu'un nouveau commence dès que 30 minutes passent sans elle. Changez l'intervalle d'indépendance en haut de <b>Déploiements</b>, sous l'intervalle entre événements.</p>
+      <p class="mt-4">Les contacts viennent des images vérifiées. Le <a href="#dashboard" class="text-emerald-700 underline">Tableau de bord</a> compte les contacts de chaque espèce, et l'<a href="#exporting" class="text-emerald-700 underline">export CSV</a> donne à chaque boîte le numéro de son contact. Les contacts ne sont pas enregistrés, donc un nouvel intervalle les change tout de suite.</p>
+
+      <!-- 5 -->
+      <h2 id="reviewing" class="mt-12 text-2xl font-semibold text-slate-900">5. Vérifier les images</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/reviewing.jpg" aria-label="Video: reviewing images while your Project Model learns">
+        <source src="../images/videos/reviewing.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">L'écran de vérification a le <b>panneau des filtres</b> à gauche (le menu <b>Afficher</b> des listes, les filtres et les images de la liste), l'image au milieu avec ses boîtes et ses espèces, et en dessous le bandeau et la bande d'images de l'événement de capture. Pour donner plus de place à l'image, masquez le panneau des filtres avec <b>‹</b> en haut à droite (<b>›</b> le fait revenir), et le panneau de l'événement de capture avec <b>^</b> à son extrémité droite.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Listes</h3>
+      <p class="mt-4">Chaque liste montre un ensemble d'images. Les listes sont dans le menu <b>Afficher</b> en haut du panneau des filtres ; son bouton nomme les listes activées, ou <b>Toutes les images</b> quand aucune ne l'est. Cliquez dessus, puis cochez une liste pour l'activer, ou décochez-la pour la désactiver. Chaque liste dit en quelques mots ce qu'elle contient ; survolez-la pour en savoir plus. Le menu les regroupe sous <b>À vérifier</b> et <b>Vérifiées</b>, avec <b>Incertaines</b>, <b>Étiquettes du fichier</b>, <b>Importées</b>, <b>Sources divergentes</b> et <b>Doublons</b> à la fin (toutes sauf <b>Incertaines</b> seulement quand il y en a). Quand plusieurs sont activées, vous voyez les images qui sont dans toutes : <b>Vérifiées</b> avec <b>Incertaines</b> montre les images vérifiées marquées incertaines. Une liste qui ne peut pas aller avec celles qui sont activées (<b>À vérifier</b> et <b>Vérifiées</b>, par exemple) est grisée, et la cocher désactive les autres. <b>Toutes les images</b> décoche toutes les listes, pour que vous voyiez toutes les images.</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-300 text-slate-900">
+            <tr><th class="py-2 pr-4 font-semibold">Liste</th><th class="py-2 font-semibold">Ce qu'elle contient</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 align-top">
+            <tr><td class="py-2 pr-4 font-medium">À vérifier </td><td class="py-2">Toutes les images pas encore vérifiées.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Avec détections </td><td class="py-2">Les images à vérifier qui ont une boîte au seuil.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Probablement vides </td><td class="py-2">Les images à vérifier sans boîte au seuil. Vous pouvez <a href="#mark-empty" class="text-emerald-700 underline">les marquer vides ensemble</a>.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Personnes et véhicules </td><td class="py-2">Les images à vérifier avec une personne ou un véhicule.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Cas limites </td><td class="py-2">Les images dont les suggestions d'espèce sont les moins sûres, le cas le plus serré d'abord.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Nouvelles espèces ? </td><td class="py-2">Les images où SpeciesNet nomme un animal pas encore étiqueté dans ce projet.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Pour l'occupation </td><td class="py-2">Les images à vérifier pour un inventaire d'occupation, un événement de capture à la fois, dans l'ordre qui confirme le plus de détections pour le moins de vérification (<a href="#for-occupancy" class="text-emerald-700 underline">Quelles images vérifier</a>).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Signalées </td><td class="py-2">Les images que les règles de production ont signalées, chacune avec la raison (<a href="#rules" class="text-emerald-700 underline">Règles</a>, dans Lab et Organization).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Importées : à régler </td><td class="py-2">Les images dont les étiquettes importées n'ont pas pu être enregistrées toutes seules, chacune avec les étiquettes du fichier et la raison pour laquelle elle attend (<a href="#import-labels" class="text-emerald-700 underline">Importer des étiquettes</a>), affichée seulement quand il y en a.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Vérifiées </td><td class="py-2">Les images déjà vérifiées.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Enregistrées par règles </td><td class="py-2">Les images que les règles de production ont enregistrées d'elles-mêmes (Lab et Organization).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Incertaines </td><td class="py-2">Les images qu'un vérificateur a marquées incertaines.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Plus d'une espèce </td><td class="py-2">Les images avec des boîtes de deux espèces ou plus : pour les images vérifiées, d'après leurs boîtes enregistrées ; pour les images à vérifier, d'après la meilleure suggestion pour chaque boîte d'animal au seuil, sans compter les boîtes sur lesquelles SpeciesNet et votre Modèle du projet divergent.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Étiquettes du fichier </td><td class="py-2">Les images dont les fichiers portent des étiquettes d'espèce venant d'autres logiciels (<a href="#file-labels" class="text-emerald-700 underline">Les étiquettes déjà présentes dans les fichiers</a>), affichée seulement quand il y en a.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Importées </td><td class="py-2">Les images qui ont reçu des étiquettes par une importation depuis un autre outil, enregistrées ou en attente, affichée seulement quand il y en a.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Sources divergentes </td><td class="py-2">Les images qu'un fichier importé étiquette autrement qu'elles ne l'étaient déjà, avec ce que dit le fichier, affichée seulement quand il y en a.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Doublons </td><td class="py-2">Les copies d'autres images du projet (affichée seulement quand il y en a).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4">Sous le bouton <b>Afficher</b>, les <b>filtres</b> limitent n'importe quelle liste à un lieu ou une caméra, à des dates (<b>Du</b> et <b>Au</b>, selon l'horloge corrigée de la caméra) ou à une espèce. Avec une espèce choisie, <b>Et ses espèces semblables</b> ajoute les espèces qui lui ressemblent d'après vos étiquettes (<a href="#look-alikes" class="text-emerald-700 underline">Étiquettes nécessaires à chaque espèce</a>), puisque les erreurs sûres d'elles des modèles se font surtout entre espèces semblables. <b>Afficher les boîtes avec un score ≥ …</b> fixe le seuil : les boîtes dont le détecteur est moins sûr sont masquées (50 % au départ).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Boîtes</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Sélectionnez une boîte</b> en cliquant dessus, ou sur son étiquette : une boîte trop petite pour être cliquée se sélectionne par son étiquette. Une image avec une seule boîte d'animal s'ouvre avec celle-ci déjà sélectionnée.</li>
+        <li><b>Dessinez une boîte</b> en faisant glisser sur l'image. Elle reçoit la classe choisie avec les boutons <b>1 · animal</b>, <b>2 · personne</b> et <b>3 · véhicule</b> (touches <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>). Avec une boîte sélectionnée, ces boutons changent sa classe.</li>
+        <li><b>Déplacez une boîte</b> en la faisant glisser, et <b>redimensionnez-la</b> en faisant glisser un coin de la boîte sélectionnée. Les coins d'une petite boîte sont à l'extérieur, écartés, pour qu'on puisse attraper chacun.</li>
+        <li><b>Supprimer la boîte</b> (<kbd>Suppr</kbd>) retire la boîte sélectionnée. <b>Supprimer toutes les boîtes</b> (<kbd>B</kbd> ou <kbd>0</kbd>) laisse l'image vide.</li>
+        <li><b>Annuler</b> (<kbd>⌘Z</kbd> sur un Mac, <kbd>Ctrl+Z</kbd> sous Windows et Linux) défait la dernière modification, une à la fois. Quand il ne reste plus de modification, il défait votre dernier enregistrement et revient à cette image. <kbd>Échap</kbd> défait d'un coup toutes les modifications de l'image. (Avec une boîte sélectionnée, le premier <kbd>Échap</kbd> la désélectionne seulement.)</li>
+        <li><b>Zoomez</b> avec les boutons de zoom, avec <kbd>+</kbd> et <kbd>-</kbd>, en faisant défiler (la molette d'une souris, ou deux doigts sur un trackpad), ou en pinçant. Le zoom se fait là où se trouve le pointeur. Une fois zoomé, maintenez la barre d'espace et faites glisser, ou faites glisser avec la molette enfoncée, pour vous déplacer. <b>Ajuster</b> montre l'image entière.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Espèces</h3>
+      <p class="mt-4">Sélectionnez une boîte d'animal pour voir ses <b>suggestions d'espèce</b> sous l'image, chacune avec un score. Cliquez sur l'une d'elles pour l'utiliser. Une mention indique d'où elle vient :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>pas de mention : <b>SpeciesNet</b>, un modèle général qui connaît environ 2 500 espèces et groupes d'espèces ;</li>
+        <li><b>projet</b> : votre <a href="#models" class="text-emerald-700 underline">Modèle du projet</a>, qui apprend les espèces de ce projet à partir de vos étiquettes ;</li>
+        <li><b>production</b> : le <a href="#models" class="text-emerald-700 underline">modèle de production</a> de ce projet, s'il en a un (Lab et Organization).</li>
+      </ul>
+      <p class="mt-4">Quand les modèles sont sûrs, WildObserve™ remplit l'espèce pour vous, à confirmer ou à changer. Quand votre Modèle du projet et SpeciesNet ne sont pas d'accord, il ne remplit rien et vous demande de choisir. Vous pouvez aussi taper une espèce dans le champ d'espèce : il propose les noms de la <a href="#species-list" class="text-emerald-700 underline">Liste des espèces</a> du projet pendant la saisie, et un nouveau nom rejoint la liste une fois enregistré. <b>Appliquer à tous les animaux</b> donne à chaque animal de l'image l'espèce de la boîte sélectionnée, pour un troupeau par exemple.</p>
+      <p class="mt-4">Avec une boîte sélectionnée, vous pouvez aussi noter son <b>nombre</b> (une boîte peut représenter un groupe), son <b>sexe</b>, son <b>stade de vie</b> et son <b>comportement</b>. Les <b>notes</b> portent sur l'image entière. Tout cela est exporté.</p>
+
+      <h3 id="filmstrip" class="mt-8 text-lg font-semibold text-slate-900">La bande d'images</h3>
+      <p class="mt-4">Sous l'image que vous vérifiez, le bandeau de l'<a href="#capture-events" class="text-emerald-700 underline">événement de capture</a> indique de quel événement il s'agit et ce qu'on y a vu, et la <b>bande d'images</b> montre ses photos, avec leurs boîtes. Cliquez sur une image, ou appuyez sur <kbd>[</kbd> et <kbd>]</kbd>, pour ouvrir l'image voisine. Une image qui n'est pas dans la liste que vous parcourez s'ouvre aussi ; <kbd>←</kbd> revient à la liste. Si WildObserve a mal regroupé des photos, <b>Scinder ici</b> commence un nouvel événement à cette image, et <b>Joindre au précédent</b> joint cet événement à celui d'avant. Dans la liste d'images, un trait plus épais marque le début de chaque événement de capture, sauf dans <b>Cas limites</b> et <b>Nouvelles espèces ?</b>, qui vont image par image.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Enregistrer</h3>
+      <p class="mt-4"><b>Enregistrer et suivante</b> (<kbd>Entrée</kbd>) enregistre l'image comme vérifiée et ouvre la suivante. Sur une image déjà vérifiée, c'est <b>Confirmer et suivante</b>. <kbd>←</kbd> et <kbd>→</kbd> passent d'une image à l'autre. Si vous avez modifié l'image, passer à une autre l'enregistre, comme Enregistrer et suivante ; sinon, elle reste comme elle était. Cochez <b>Incertaine</b> (<kbd>U</kbd>) quand vous n'êtes pas sûr : l'image est enregistrée, listée dans Incertaines, et laissée hors de l'entraînement de votre Modèle du projet.</p>
+
+      <!-- 6 -->
+      <h2 id="faster" class="mt-12 text-2xl font-semibold text-slate-900">6. Vérifier plus vite</h2>
+
+      <h3 id="species-list" class="mt-8 text-lg font-semibold text-slate-900">La Liste des espèces et les touches d'espèce</h3>
+      <p class="mt-4">Cliquez sur <b>Liste des espèces</b> dans l'en-tête pour les espèces proposées quand vous étiquetez des boîtes. Chaque espèce enregistrée sur une boîte la rejoint. Pour ajouter des espèces à l'avance, tapez-en une dans <b>Ajouter une espèce</b> en haut et cliquez sur <b>Ajouter</b>, ou sous <b>Importer une liste</b>, choisissez un fichier CSV avec une espèce par ligne : son nom, puis, si vous voulez, son nom scientifique et sa touche, par exemple <code class="rounded bg-slate-100 px-1">Raccoon,Procyon lotor,R</code>.</p>
+      <p class="mt-4">Donnez une touche aux espèces courantes : dans la vérification, appuyer dessus nomme la boîte sélectionnée, ou s'il n'y en a pas, toutes les boîtes d'animal de l'image. Les touches s'affichent sous l'image pour mémoire.</p>
+
+      <h3 id="mark-empty" class="mt-8 text-lg font-semibold text-slate-900">Marquer des images vides ensemble</h3>
+      <p class="mt-4">Dans le menu <b>Afficher</b>, cochez <b>Probablement vides</b>, puis cliquez sur <b>Marquer … comme vides…</b>. WildObserve™ indique ce qu'il va enregistrer, et à quel point il en est sûr : dans combien d'images le détecteur n'a rien trouvé, et le score le plus élevé parmi les autres. Cliquez sur <b>Les marquer vides</b>. Avec <b>Ignorer les rafales avec des boîtes</b> coché, les images d'un événement de capture où une autre photo a une boîte vous sont laissées à vérifier, car l'animal y est peut-être aussi, manqué. <b>Annuler</b> remet les images à vérifier.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Nommer des événements de capture entiers</h3>
+      <p class="mt-4">Quand vous voyez qu'une série de photos montre une seule espèce, cochez leurs images dans la liste (Maj-clic coche une série). Un champ <b>Espèce</b> apparaît sous la liste : tapez-y l'espèce, et cliquez sur <b>Nommer leurs événements…</b>. L'événement de capture entier de chaque image cochée est nommé, donc une image par événement suffit. WildObserve™ indique ce qu'il va faire : combien de boîtes d'animal il va nommer, dans combien d'images et d'événements de capture. Il laisse de côté les images sans boîte d'animal (à vérifier une par une, car l'animal y est peut-être, manqué) et les images déjà vérifiées, et il liste les espèces que les suggestions préfèrent à la place. Confirmez, et les images sont enregistrées comme vérifiées. <b>Annuler</b> les remet à vérifier.</p>
+
+      <!-- 7 -->
+      <h2 id="fixed-objects" class="mt-12 text-2xl font-semibold text-slate-900">7. Objets fixes</h2>
+      <p class="mt-4">Un rocher, une souche ou une branche peut ressembler à un animal pour le détecteur, photo après photo. WildObserve™ trouve les endroits où il trouve sans cesse une boîte à une caméra, dans 5 événements de capture ou plus sur 2 jours ou plus, et vous les soumet dans <b>Déploiements &gt; Objets fixes…</b>. Dites lesquels sont des objets fixes : leurs boîtes sont alors masquées, dans les images à vérifier et dans celles qui viendront encore de cette caméra, pour que ces images puissent être marquées vides. Rien n'est masqué tant que personne ne le dit, car un animal qui se repose au même endroit peut avoir le même aspect.</p>
+      <p class="mt-4">Pour en marquer un vous-même, sélectionnez sa boîte dans une image et cliquez sur <b>Objet fixe</b>. La note sous l'image indique combien de boîtes à cet endroit sont masquées, avec <b>Annuler</b>. Une image avec des boîtes masquées l'indique au-dessus d'elle ; cliquez sur cette mention pour les voir. Changez d'avis à tout moment dans <b>Objets fixes…</b>.</p>
+      <p class="mt-4">La lumière et les ombres déplacent la boîte du détecteur sur un rocher ou une souche, donc certaines boîtes ultérieures à cet endroit peuvent manquer un objet fixe et rester affichées. Dans <b>Objets fixes…</b>, <b>Masquer les boîtes qui chevauchent un objet fixe à … ou plus</b> fixe à quel point une boîte doit chevaucher un objet fixe pour être masquée : 80 % en général, entre 50 % et 95 %. Un réglage plus bas en masque davantage, mais peut aussi masquer un animal qui se tient près de l'objet.</p>
+
+      <!-- 8 -->
+      <h2 id="models" class="mt-12 text-2xl font-semibold text-slate-900">8. Les modèles d'IA</h2>
+      <p class="mt-4">WildObserve™ utilise trois sortes de modèles pour suggérer des espèces, plus MegaDetector pour trouver d'abord les animaux, les personnes et les véhicules.</p>
+
+      <h3 id="trust" class="mt-8 text-lg font-semibold text-slate-900">Jusqu'où faire confiance aux modèles</h3>
+      <p class="mt-4">Les modèles font des erreurs. Ils peuvent mal nommer une espèce, et MegaDetector peut manquer complètement un animal, une personne ou un véhicule, si bien qu'une image semble vide alors qu'elle ne l'est pas. Le score d'un modèle dit à quel point il est sûr, pas qu'il a raison. Vérifier vous-même chaque image est le seul moyen d'être sûr de vos données.</p>
+      <p class="mt-4">Tout ce qui enregistre ou compte des images que personne n'a regardées échange un peu de cette certitude contre du temps : marquer comme vides les images <b><a href="#mark-empty" class="text-emerald-700 underline">Probablement vides</a></b>, nommer des événements de capture entiers, les enregistrements des <a href="#rules" class="text-emerald-700 underline">règles de production</a>, et <a href="#occupancy" class="text-emerald-700 underline">compter une espèce comme vue sur des images pas encore vérifiées</a>. Utilisez-les en le sachant, et vérifiez un échantillon de ce qu'ils ont enregistré. <a href="#how-the-models-did" class="text-emerald-700 underline">Comment les modèles s'en sont sortis</a> montre combien de fois les vérificateurs ont corrigé les modèles dans votre projet.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">SpeciesNet</h3>
+      <p class="mt-4">Un modèle d'espèces général de Google, le même pour tout le monde, dans toutes les formules. Ses suggestions n'ont pas de mention.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Votre Modèle du projet</h3>
+      <p class="mt-4">Le modèle propre à chaque projet, entraîné sur votre ordinateur à partir des boîtes que vous étiquetez dans ce projet. Il démarre une fois que vous avez étiqueté quelques exemples de deux espèces, et se réentraîne tout seul pendant que vous vérifiez, si bien qu'il continue d'apprendre vos espèces, vos caméras et vos lieux. Ses suggestions portent la mention <b>projet</b>. Les images marquées incertaines, et les enregistrements faits par les règles de production, ne servent pas à l'entraîner. Découvrez <a href="../blog_posts/202611_project_model.html" class="text-emerald-700 underline">comment le Modèle du projet apprend, et à quel point il fonctionne bien</a>.</p>
+      <p class="mt-4">Dans <b>Projet &gt; Modèles…</b>, <b>Votre Modèle du projet</b> montre ce qu'il sait. <b>Améliorer maintenant</b> le réentraîne tout de suite. <b>Versions…</b> liste chaque version qu'il a entraînée, avec ses résultats sur des étiquettes tenues à l'écart de son entraînement, les espèces qu'il trouve et celles qu'il confond. <b>Utiliser cette version</b> revient à une version antérieure, et <b>Utiliser la plus récente</b> le laisse de nouveau se mettre à jour. <b>Exporter votre Modèle du projet</b> l'enregistre comme paquet de modèle.</p>
+      <p class="mt-4">La formule gratuite Community inclut un Modèle du projet dans les 10 premiers projets qui en entraînent un, et les formules payantes en incluent autant que vous voulez. Tout autre projet reçoit quand même les suggestions de SpeciesNet, mais n'utilise ni n'entraîne de modèle à lui. Pour faire de la place, ouvrez <b>Projets</b> et cliquez sur <b>Retirer de la liste</b> à côté de l'un de ces 10 projets. Son dossier, et tout ce qu'il contient, est conservé. Quand une licence payante prend fin, les projets au-delà des 10 premiers gardent leurs modèles et leurs versions, et les utilisent de nouveau avec une licence.</p>
+
+      <h3 id="look-alikes" class="mt-8 text-lg font-semibold text-slate-900">Étiquettes nécessaires à chaque espèce</h3>
+      <p class="mt-4">Certaines espèces ressemblent à d'autres pour les modèles : du point de vue de SpeciesNet, leurs photos se trouvent parmi celles d'autres espèces. Une telle espèce semblable a besoin de plus d'étiquettes avant que votre Modèle du projet approche de son meilleur niveau, et les erreurs sûres d'elles des modèles se font surtout entre espèces semblables. Dans nos tests sur 28 projets de pièges photographiques, une espèce semblable a eu besoin d'environ 20 événements de capture étiquetés, alors que la plupart des autres espèces approchaient de leur meilleur niveau en 5.</p>
+      <p class="mt-4">Dans <b>Projet &gt; Modèles…</b>, <b>Étiquettes nécessaires à chaque espèce</b> liste les espèces que vous avez étiquetées : les événements de capture et les lieux étiquetés de chacune, combien de ses plus proches correspondances dans d'autres lieux sont d'autres espèces (<b>Chevauchement</b>), à quelle espèce elle ressemble (<b>Ressemble à</b>), et ce qu'il faut encore à ses étiquettes, comme <b>Environ 12 de plus, dans d'autres lieux</b>, ou <b>Suffisant</b>. Une espèce est évaluée dès qu'elle a 5 événements de capture étiquetés dans 3 lieux ou plus. C'est une espèce semblable quand 40 % ou plus de ses plus proches correspondances sont d'autres espèces, comme dans nos tests ; pour être plus prudent, un administrateur peut abaisser ce seuil, jusqu'à 10 %. C'est inclus dans toutes les formules.</p>
+      <p class="mt-4">Les espèces semblables apparaissent à deux autres endroits : <b>Et ses espèces semblables</b>, dans le filtre d'espèce, liste leurs images avec celles de l'espèce choisie, et les <a href="#rules" class="text-emerald-700 underline">règles de production</a> laissent à une personne le soin de vérifier l'espèce sûre d'une espèce semblable.</p>
+
+      <h3 id="how-the-models-did" class="mt-8 text-lg font-semibold text-slate-900">Comment les modèles s'en sont sortis</h3>
+      <p class="mt-4">Dans <b>Projet &gt; Modèles…</b>, <b>Comment les modèles s'en sont sortis</b> compare les modèles avec ce que vos vérificateurs ont enregistré. Seules comptent les images qu'une personne a enregistrées une par une : pas celles marquées Incertaines, ni celles que les règles de production, une importation, les étiquettes de leurs fichiers, ou le marquage ou le nommage groupé ont enregistrées. Cela montre donc combien les vérificateurs ont corrigé les modèles, pas l'exactitude des modèles : les vérificateurs voient d'abord les boîtes du détecteur et n'ajoutent que les animaux qu'ils remarquent. C'est dans toutes les formules.</p>
+      <p class="mt-4"><b>Le détecteur.</b> Choisissez un score, de 20 % à 95 % (il commence au seuil de la vérification). Pour les boîtes de MegaDetector qui ont ce score ou plus, il indique combien il en a trouvé (gardées telles qu'il les a tracées, ou redimensionnées), combien il en a manqué, et combien étaient des faux positifs, des boîtes que personne n'a gardées, avec sa précision et son rappel. Une boîte tracée à la main par-dessus une boîte du détecteur dont le score était trop bas pour qu'elle soit affichée compte comme cette boîte : un score plus bas montre donc si un seuil plus bas l'aurait trouvée. <b>Manquées, par espèce</b> montre les espèces dont il a manqué le plus d'animaux.</p>
+      <p class="mt-4"><b>Les suggestions d'espèce.</b> Pour SpeciesNet, et pour votre Modèle du projet et un modèle de production une fois leurs suggestions enregistrées, un tableau donne les boîtes de chaque espèce et combien le modèle en a nommé justes, justes mais moins précises (famille des écureuils pour un écureuil roux, ce qui n'est pas une correction), ou corrigées, ses scores quand il avait raison et quand il a été corrigé, et, sous <b>Nommée à la place</b>, ce qu'il a dit des boîtes que les vérificateurs ont corrigées. Un second tableau compte la même chose selon le score du modèle, pour voir combien de fois ses suggestions de 90 % ou plus ont été corrigées. La vérification n'enregistre les suggestions du Modèle du projet et du modèle de production que depuis l'ajout de cette partie : les boîtes enregistrées avant ne comptent que pour SpeciesNet. Les noms qui ne peuvent pas être comparés, comme un nom à vous que la taxonomie de SpeciesNet ne connaît pas, ne comptent que dans <b>Boîtes</b>.</p>
+      <p class="mt-4"><b>La validation croisée de votre Modèle du projet.</b> Le Modèle du projet apprend de ces mêmes vérifications : le juger sur elles le flatterait. Sa version actuelle est donc évaluée sur des boîtes dont il n'a pas appris, un événement de capture à la fois : la part des boîtes de chaque espèce qu'il a bien nommées, la fréquence à laquelle il avait raison quand il nommait cette espèce, et les espèces avec lesquelles il l'a confondue.</p>
+      <p class="mt-4"><b>Enregistrer en CSV…</b> (<b>Télécharger en CSV</b> dans un navigateur) enregistre chaque boîte de ces images, une ligne chacune : ce que le détecteur a trouvé et son score, ce qui a été enregistré et qui l'a enregistré, combien les deux se recouvraient, et comment chaque suggestion d'espèce s'en est sortie. Cela ne dépend d'aucun seuil : choisissez le vôtre avec la colonne <code class="rounded bg-slate-100 px-1">detector_confidence</code>.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Modèles de production <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab et Organization</span></h3>
+      <p class="mt-4">Un modèle de production est le modèle sur lequel un projet s'appuie quand personne ne vérifie : les <a href="#rules" class="text-emerald-700 underline">règles de production</a>, les notifications et les alertes par e-mail se fondent sur lui. Contrairement à votre Modèle du projet, il ne change que lorsqu'un administrateur en choisit un autre. Ses suggestions portent la mention <b>production</b>.</p>
+      <p class="mt-4">Ce peut être le Modèle du projet du projet lui-même, ou un modèle importé comme paquet de modèle. Nous pouvons en entraîner un pour vous à partir de votre ensemble complet d'images étiquetées, testé sur des caméras qu'il n'a jamais vues et étalonné pour que ses scores veuillent dire ce qu'ils disent (voir <a href="plans.html" class="text-emerald-700 underline">Formules</a>). Pour en utiliser un :</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Dans <b>Projet &gt; Modèles…</b>, sous <b>Dépôt de modèles</b>, cliquez sur <b>Importer un paquet de modèle…</b> et choisissez le paquet (un fichier zip). WildObserve™ le vérifie avant de l'ajouter. Les modèles importés sont disponibles pour tous les projets de l'ordinateur.</li>
+        <li>Sous <b>Le modèle de production de ce projet</b>, choisissez-le, dites pourquoi et cliquez sur <b>L'utiliser</b>. Chaque changement est journalisé avec son auteur et sa raison.</li>
+      </ol>
+      <p class="mt-4">Quand le modèle de production change, WildObserve™ recalcule avec le nouveau les scores des images traitées, et les règles réexaminent les images encore à vérifier. Les images que les règles ont enregistrées avec un modèle de production antérieur gardent son espèce : <b>Les renvoyer pour une nouvelle vérification…</b> les remet à vérifier, pour que les règles les examinent avec le modèle actuel.</p>
+
+      <!-- 9 -->
+      <h2 id="animals" class="mt-12 text-2xl font-semibold text-slate-900">9. Individus, marques peintes et pointes de bois</h2>
+      <p class="mt-4">Au-delà de son espèce, on peut noter davantage sur un animal : de quel individu il s'agit, des marques comme des lésions peintes sur lui, et les pointes de ses bois. Chacune est désactivée tant que vous ne l'activez pas pour une espèce dans la <b>Liste des espèces</b>, et chacune est incluse dans toutes les formules.</p>
+
+      <h3 id="individuals" class="mt-8 text-lg font-semibold text-slate-900">Individus, pour la capture–recapture</h3>
+      <p class="mt-4">Indiquer quel individu montre chaque boîte permet à un inventaire d'estimer combien d'animaux il y a, et leur densité. Cela fonctionne pour les animaux qu'une personne sait distinguer à leurs marques naturelles (taches, rayures ou cicatrices), et pour les animaux porteurs de marques ou de colliers, quand certains ne sont pas marqués (marquage–réobservation). Dans la Liste des espèces, choisissez comment les individus d'une espèce se distinguent, sous <b>Individus</b> : <b>Par leurs marques naturelles</b> ou <b>Par des marques posées</b>.</p>
+      <p class="mt-4">Dans la vérification, dès qu'un animal a cette espèce, il reçoit une ligne <b>Individu</b>. Choisissez dans la liste de quel individu il s'agit, ou cliquez sur <b>Nouveau</b> pour un individu jamais vu : il reçoit le code suivant (L03, par exemple), que vous pouvez changer. <b>Comparer…</b> place l'animal à côté des photos de chaque individu, le même côté d'abord. <kbd>↑</kbd> et <kbd>↓</kbd> parcourent les individus, et <kbd>←</kbd> et <kbd>→</kbd> les photos de l'un d'eux. <b>Même animal</b> (<kbd>Entrée</kbd>) choisit celui qui est affiché, et <b>Un nouvel individu</b> (<kbd>N</kbd>) en ajoute un.</p>
+      <p class="mt-4">Indiquez aussi quel côté de l'animal est visible (son propre côté gauche ou droit, son avant ou son arrière), car chez beaucoup d'animaux les deux côtés diffèrent. Cochez <b>Meilleure photo</b> pour ses meilleures images, que Comparer et la liste des Individus montrent en premier. <b>Indéterminable</b> sert pour un animal dont le côté distinctif n'est pas visible, ou qui est flou ou trop loin. Pour une espèce distinguée par des marques posées, <b>non marqué</b> sert pour un animal sans marque ni collier. Une boîte avec un individu contient un seul animal, et un individu ne peut pas être dans deux boîtes d'une même image.</p>
+      <p class="mt-4"><b>Individus</b>, dans l'en-tête à côté de Liste des espèces, liste les individus de chaque espèce, avec leur meilleure photo, leurs observations et leurs lieux, et quand chacun a été vu pour la première et la dernière fois. Cliquez sur l'un d'eux pour changer son code, son sexe ou ses notes, pour le retirer si aucune boîte ne le montre, ou pour le fusionner avec un autre qui s'avère être le même animal (<b>Même animal que…</b>).</p>
+      <p class="mt-4">Deux exports les utilisent : <b>Historiques de capture</b>, pour secr dans R, et <b>Pour Wildbook</b>, pour apparier les individus dans Wildbook (voir <a href="#exporting" class="text-emerald-700 underline">Exporter vos données</a>). L'export CSV donne l'individu de chaque boîte, et Camtrap DP son <code class="rounded bg-slate-100 px-1">individualID</code>.</p>
+
+      <h3 id="painted-marks" class="mt-8 text-lg font-semibold text-slate-900">Marques peintes</h3>
+      <p class="mt-4">Pour les marques que vous cherchez sur les animaux, comme une lésion ou une blessure. Dans la Liste des espèces, ajoutez chaque marque sous <b>Marques à peindre</b>, avec un nom et une couleur, et cochez <b>Peindre des marques</b> à côté de l'espèce. Dans la vérification, ses animaux reçoivent une ligne <b>Marques</b>. Sélectionnez-en un, cliquez sur <b>Peindre</b>, choisissez une marque (touches <kbd>1</kbd> à <kbd>9</kbd>, dans l'ordre de la liste) et faites glisser sur l'animal pour le peindre. La peinture reste dans la boîte de l'animal, et peindre une marque par-dessus une autre la remplace. <b>Gomme</b> (<kbd>E</kbd>) enlève la peinture, et <kbd>,</kbd> et <kbd>.</kbd> rendent le pinceau plus petit et plus grand (zoomez pour peindre plus finement). Décochez <b>Afficher la peinture</b> (<kbd>H</kbd>) pour voir ce qu'il y a dessous. <b>Annuler le trait</b> (<kbd>Retour arrière</kbd>) défait le dernier trait.</p>
+      <p class="mt-4">Peindre indique que l'animal a été examiné. Pour un animal sans aucune des marques, cliquez sur <b>aucune vue</b> (<kbd>N</kbd>). Pour un animal qui ne peut pas être examiné (tourné, flou ou coupé), cliquez sur <b>Indéterminable</b> (<kbd>C</kbd>) : les marques que vous voyez comptent quand même si elles sont peintes. <kbd>Tab</kbd> passe à l'animal suivant à peindre, et <kbd>Échap</kbd> arrête de peindre.</p>
+      <p class="mt-4">L'export CSV indique si chaque animal a chaque marque et combien de pixels elle couvre, et les exports COCO portent la peinture sous forme de masques. L'export <b>Marques peintes</b> contient chaque animal examiné, découpé dans son image en pleine taille, avec un masque de sa peinture, pour entraîner un modèle à trouver les marques.</p>
+
+      <h3 id="antler-points" class="mt-8 text-lg font-semibold text-slate-900">Pointes de bois</h3>
+      <p class="mt-4">Cochez <b>Pointes de bois</b> à côté d'une espèce, comme le caribou, dans la Liste des espèces. Dans la vérification, ses animaux reçoivent une ligne <b>Bois</b>. Sélectionnez-en un, cliquez sur <b>Compter les pointes</b>, et cliquez sur l'extrémité de chaque pointe dans l'image, un bois à la fois : <b>Gauche</b> (<kbd>L</kbd>) et <b>Droite</b> (<kbd>R</kbd>) sont le propre côté gauche et droit de l'animal. Cliquez de nouveau sur une pointe pour la retirer, ou appuyez sur <kbd>Retour arrière</kbd> pour retirer la dernière. Marquez un côté <b>caché</b> quand il ne peut pas être compté entièrement (tourné, hors de l'image ou trop flou) : les pointes que vous y cliquez comptent comme un minimum. <b>Aucun</b> veut dire pas de bois de ce côté, et <b>Velours</b> que les bois poussent encore. La ligne additionne les pointes. <kbd>Tab</kbd> passe à l'animal suivant à compter, et <kbd>Échap</kbd> arrête de compter.</p>
+      <p class="mt-4">L'export CSV donne les pointes de chaque animal, à gauche, à droite et au total. L'export <b>Pointes de bois</b> contient chaque animal découpé dans son image en pleine taille, avec ses pointes, pour entraîner un modèle à les compter ou pour comparer les comptages de deux personnes.</p>
+
+      <!-- 10 -->
+      <h2 id="dashboard" class="mt-12 text-2xl font-semibold text-slate-900">10. Tableau de bord et sessions chronométrées</h2>
+      <p class="mt-4">Cliquez sur <b>Tableau de bord</b> dans l'en-tête pour l'avancement du projet : ce que contiennent les images, les espèces trouvées sur les images vérifiées (avec leurs images, boîtes, événements de capture, <a href="#independent-records" class="text-emerald-700 underline">contacts indépendants</a> et déploiements), et l'avancement de chaque déploiement. Cliquez sur une espèce pour lister ses images. <b>Occupation</b> ouvre l'<a href="#occupancy" class="text-emerald-700 underline">occupation et l'abondance</a>.</p>
+      <p class="mt-4">Pour chronométrer votre vérification, cliquez sur <b>Démarrer une session chronométrée</b>, vérifiez comme d'habitude, et arrêtez-la quand vous avez fini. Le chronomètre de la session est dans l'en-tête, avec <b>Pause</b>, <b>Reprendre</b> et <b>Arrêter</b>. Le Tableau de bord liste chaque session avec le nombre d'événements de capture vérifiés, et combien par heure.</p>
+
+      <!-- 11 -->
+      <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">11. Occupation et abondance</h2>
+      <p class="mt-4">À partir de vos images vérifiées, WildObserve™ estime l'<b>occupation</b> de chaque espèce : la part des sites qu'elle utilise, en tenant compte des fois où elle était là mais où aucune caméra ne l'a vue (MacKenzie et al. 2002). Il estime aussi l'<b>abondance</b> avec le modèle de Royle–Nichols (Royle &amp; Nichols 2003) : le nombre moyen d'animaux par site qui pouvaient être vus, un indice relatif qui repose sur les hypothèses du modèle. Les modèles sont ajustés sur votre ordinateur, comme les ajuste le paquet R unmarked (Fiske &amp; Chandler 2011). Cliquez sur <b>Tableau de bord</b>, puis sur <b>Occupation</b>. C'est inclus dans toutes les formules.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Ce qu'il faut</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Les heures de prise de vue</b>, tirées des images, pour que chaque détection tombe dans la bonne semaine.</li>
+        <li><b>Beaucoup de lieux.</b> L'occupation compare des sites, donc il en faut idéalement des dizaines. Le panneau prévient quand il y en a peu.</li>
+        <li><b>Des visites répétées.</b> Les jours de chaque site sont découpés en occasions, d'une semaine chacune par défaut. Une espèce manquée une semaine et vue une autre indique au modèle à quelle fréquence elle est manquée.</li>
+        <li><b>Quand les caméras ont fonctionné.</b> Indiquez les dates d'installation et de retrait de chaque caméra dans <a href="#deployments" class="text-emerald-700 underline">Déploiements</a>, si vous les connaissez. Sinon, sa première et sa dernière image en tiennent lieu.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Paramètres</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Sites</b> : des lieux (les déploiements qui partagent un nom de lieu sont regroupés), ou des déploiements individuels.</li>
+        <li><b>Jours par occasion</b>, et si <b>Les occasions commencent</b> le premier jour de chaque site ou celui de l'inventaire.</li>
+        <li><b>Aussi les images pas encore vérifiées</b> : une espèce compte comme vue sur une image que personne n'a vérifiée quand elle y est la meilleure suggestion, avec au moins le score que vous indiquez. Les suggestions font des erreurs, donc deux autres estimations l'accompagnent pour comparer : l'occupation à partir des images <b>Vérifiées seulement</b>, et l'occupation <b>Avec faux positifs</b> (Miller et al. 2011), qui se fonde sur ce que vos vérifications confirment.</li>
+        <li><b>Seulement les espèces de la Liste des espèces</b>, activé par défaut quand les suggestions comptent. Les noms de SpeciesNet comprennent des groupes plus larges (Canine family), des personnes (Human) et des espèces d'autres régions, et chacun compterait comme une espèce à part. Quand c'est activé, une suggestion ne compte que si elle nomme une espèce de votre <a href="#species-list" class="text-emerald-700 underline">Liste des espèces</a>, et un avertissement liste les noms laissés de côté. Pour en inclure un, ajoutez-le à la Liste des espèces, écrit comme la suggestion l'écrit.</li>
+        <li><b>Inclure les images marquées incertaines</b>.</li>
+      </ul>
+
+      <h3 id="for-occupancy" class="mt-8 text-lg font-semibold text-slate-900">Quelles images vérifier : la liste Pour l'occupation</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/for_occupancy.jpg" aria-label="Video: reviewing for occupancy estimation">
+        <source src="../images/videos/for_occupancy.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+      <p class="mt-4">Vous n'avez pas besoin de vérifier toutes les images pour estimer l'occupation. Les modèles utilisent le fait que chaque espèce a été vue ou non à chaque site à chaque occasion, pas le nombre d'images qui la montrent. Avec des occasions d'une semaine, c'est une <b>espèce-site-semaine</b> (l'application dit espèce-site-occasion pour les autres durées). La liste <b>Pour l'occupation</b> propose des événements de capture à vérifier dans l'ordre qui confirme le plus d'espèces-sites-semaines pour le moins de vérification. Dans des tests sur quatre inventaires, vérifier à partir d'elle jusqu'à ce qu'elle dise d'arrêter a pris de 15 à 27 % des images, et l'occupation tirée des images vérifiées s'est située en moyenne à moins de 0,04 de celle d'une vérification complète (<a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline">Tabak 2026</a>). C'est inclus dans toutes les formules.</p>
+      <p class="mt-4">Dans l'écran de vérification, ouvrez le menu <b>Afficher</b> et cochez <b>Pour l'occupation</b>. La liste avance en deux étapes, et le panneau en dessous indique à quelle étape elle en est et ce qui reste :</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Deux événements de capture avec des animaux de chaque site</b>, un site à la fois, pour que votre Modèle du projet apprenne les espèces courantes de chaque site. Les événements de capture déjà vérifiés, depuis n'importe quelle liste, comptent.</li>
+        <li><b>Pour chaque espèce-site-semaine que montrent les suggestions mais qu'aucune vérification n'a confirmée, l'événement de capture avec la suggestion la plus sûre.</b> Les suggestions comptent comme dans le panneau Occupation : la meilleure suggestion pour un animal (celle de votre Modèle du projet une fois entraîné, celle de SpeciesNet avant), avec au moins le score indiqué pour <b>Aussi les images pas encore vérifiées</b> (0,9 par défaut), et qui nomme une espèce de votre Liste des espèces, sauf si le panneau compte tous les noms. Si un événement de capture ne montre pas son espèce, le suivant le plus sûr pour cette espèce-site-semaine arrive.</li>
+      </ol>
+      <p class="mt-4">La liste est refaite chaque fois qu'elle se charge, et quand vous arrivez à sa fin, si bien qu'elle suit vos dernières vérifications et votre Modèle du projet tel qu'il a été réentraîné en dernier. <b>Refaire</b> la refait tout de suite. <b>Paramètres…</b> ouvre le panneau Occupation, dont la liste utilise les sites, les occasions et les réglages des suggestions.</p>
+      <p class="mt-4"><b>Quand arrêter.</b> Le panneau montre combien des événements de capture que vous avez vérifiés depuis la liste (les 50 derniers, une fois qu'il y en a autant) ont confirmé une nouvelle espèce-site-semaine. Une fois que vous en avez vérifié 50 et que moins de 1 sur 5 des 50 derniers l'a fait, il indique que vous pouvez arrêter. Il indique aussi <b>Terminé</b> quand vos vérifications confirment toutes les espèces-sites-semaines que montrent les suggestions. Estimez alors l'occupation à partir de vos images vérifiées, avec <b>Aussi les images pas encore vérifiées</b> désactivé, comme dans les tests.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Covariables de site</h3>
+      <p class="mt-4">L'occupation et la détection peuvent dépendre de ce que vous savez de chaque lieu : son habitat, son altitude ou sa distance à l'eau, ou si la caméra est tournée vers un sentier. Cliquez sur <b>Covariables de site…</b>, puis sur <b>Enregistrer en CSV…</b> pour obtenir un fichier qui liste tous les lieux. Ajoutez une colonne par covariable dans Excel ou Numbers, enregistrez-le en CSV, et cliquez sur <b>Importer un fichier CSV…</b>. Une colonne de nombres est numérique ; toute autre colonne est une catégorie. Cochez ensuite les covariables dont dépendent l'occupation et la détection. Chaque espèce reçoit un effet pour chacune, avec son intervalle, sur l'échelle logit : par écart-type pour un nombre, et par rapport au premier niveau pour une catégorie. Avec peu de sites, utilisez peu de covariables : avec beaucoup à la fois, des effets dus au hasard peuvent sembler réels.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Les résultats</h3>
+      <p class="mt-4">Sous <b>Tableau</b>, une ligne par espèce : les sites où elle a été vue, son <b>Occupation</b>, la probabilité de la voir lors d'une occasion à un site qu'elle utilise (<b>Vue en 7 jours</b>, pour des occasions d'une semaine), et <b>Animaux par site</b>. Chacune vient avec son intervalle à 95 % (borne inférieure et supérieure). La colonne <b>Notes</b> dit quand être prudent : une espèce vue dans très peu de sites, un modèle qui n'a pas convergé vers une réponse, ou une estimation à sa limite. Les avertissements au-dessus du tableau concernent tout l'inventaire. Sous <b>Graphiques</b>, choisissez-en un parmi six :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Occupation par espèce</b> : chaque estimation avec son intervalle, à côté de la part des sites où l'espèce a été vue. L'écart entre les deux montre combien les détections manquées comptent.</li>
+        <li><b>Réponse à une covariable</b> : comment l'occupation d'une espèce, ou sa détection, change avec une covariable de site que vous choisissez.</li>
+        <li><b>Effets des covariables</b> : l'effet de chaque covariable pour une espèce, ou celui d'une covariable pour toutes les espèces.</li>
+        <li><b>Effort nécessaire</b> : combien de jours-caméra donnent 95 % de chances de voir une espèce au moins une fois là où elle est. Utile pour préparer la saison suivante.</li>
+        <li><b>Fonctionnement des caméras</b> : quand chaque caméra a fonctionné, et les jours où une espèce a été vue.</li>
+        <li><b>Probabilité que chaque site soit occupé</b>, pour chaque espèce et chaque site, compte tenu de ce qui y a été vu.</li>
+      </ul>
+      <p class="mt-4">Survolez un graphique pour voir ses chiffres. <b>Enregistrer en SVG…</b> et <b>Enregistrer en PNG…</b> l'enregistrent, pour un rapport ou un article.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Enregistrer les résultats</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Enregistrer les estimations en CSV…</b> : le tableau des espèces, une ligne par espèce, avec une colonne pour chaque estimation et chaque intervalle.</li>
+        <li><b>Exporter les tableaux d'estimation (zip)…</b> : le même tableau, les tableaux de détection sur lesquels il repose (sites, occasions, jours-caméra, détections et nombres), et un script qui ajuste les mêmes modèles dans R avec le paquet unmarked. Il est aussi dans <b>Exporter</b>, sous le nom <b>Tableaux d'occupation (zip)</b>.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Références</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6 text-sm">
+        <li>MacKenzie, D. I., Nichols, J. D., Lachman, G. B., Droege, S., Royle, J. A., &amp; Langtimm, C. A. (2002). Estimating site occupancy rates when detection probabilities are less than one. <i>Ecology</i>, 83(8), 2248–2255. <a href="https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2</a></li>
+        <li>Royle, J. A., &amp; Nichols, J. D. (2003). Estimating abundance from repeated presence–absence data or point counts. <i>Ecology</i>, 84(3), 777–790. <a href="https://doi.org/10.1890/0012-9658(2003)084[0777:EAFRPA]2.0.CO;2" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/0012-9658(2003)084[0777:EAFRPA]2.0.CO;2</a></li>
+        <li>Miller, D. A., Nichols, J. D., McClintock, B. T., Grant, E. H. C., Bailey, L. L., &amp; Weir, L. A. (2011). Improving occupancy estimation when two types of observational error occur: non-detection and species misidentification. <i>Ecology</i>, 92(7), 1422–1428. <a href="https://doi.org/10.1890/10-1396.1" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/10-1396.1</a></li>
+        <li>Tabak, M. (2026). Which camera-trap images to review? Estimating occupancy from a small part of a survey. <i>EcoEvoRxiv</i>. <a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.32942/X20M63</a></li>
+        <li>Fiske, I., &amp; Chandler, R. (2011). unmarked: An R package for fitting hierarchical models of wildlife occurrence and abundance. <i>Journal of Statistical Software</i>, 43(10). <a href="https://doi.org/10.18637/jss.v043.i10" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.18637/jss.v043.i10</a></li>
+      </ul>
+
+      <!-- 12 -->
+      <h2 id="exporting" class="mt-12 text-2xl font-semibold text-slate-900">12. Exporter vos données</h2>
+      <p class="mt-4">Cliquez sur <b>Exporter</b> dans l'en-tête. Un export contient chaque image vérifiée : ses boîtes et ses espèces, qui l'a vérifiée, et si chaque boîte vient du détecteur ou d'une personne. Vous pouvez aussi inclure les images pas encore vérifiées, avec seulement les prédictions des modèles, et les images marquées incertaines. Les formats :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Tableur CSV</b> : une ligne par boîte, pour Excel, R ou Python. Ses dernières colonnes donnent le déploiement de chaque image et quand elle a été prise, le <a href="#independent-records" class="text-emerald-700 underline">contact indépendant</a> de chaque boîte (un numéro que partagent toutes les boîtes d'un même contact), et l'intervalle d'indépendance qui les a produits. La fenêtre Exporter montre l'intervalle, avec <b>Changer l'intervalle…</b>. Une fois qu'un fichier a donné aux images leurs <a href="#events-from-file" class="text-emerald-700 underline">événements de capture ou leurs heures</a>, deux autres donnent le nom de chaque événement selon le fichier et d'où vient chaque heure (celle de l'image, de sa vidéo, la date de son fichier, ou le fichier). Une fois que le projet les note, d'autres colonnes donnent <a href="#animals" class="text-emerald-700 underline">l'individu, les marques peintes et les pointes de bois</a> de chaque animal.</li>
+        <li><b>COCO Camera Traps (JSON)</b> : le format qu'utilisent LILA BC et les outils de MegaDetector.</li>
+        <li><b>COCO (JSON)</b> : le COCO standard, pour entraîner et évaluer des détecteurs.</li>
+        <li><b>Résultats MegaDetector (JSON)</b> : le format qu'ouvrent Timelapse et AddaxAI.</li>
+        <li><b>Étiquettes YOLO (zip)</b> : pour entraîner des détecteurs YOLO.</li>
+        <li><b>Camtrap DP (zip)</b> : la norme de données pour pièges photographiques que lisent le GBIF et d'autres plateformes, avec les observations de chaque événement de capture ainsi que celles de chaque boîte. Il faut l'emplacement de chaque caméra.</li>
+        <li><b>R avec le paquet ct (zip)</b> : le paquet Camtrap DP, avec un script R et un rapport R Markdown pour le paquet R ct (Gandaho &amp; Palencia 2026) : contacts indépendants et taux de piégeage, activité et chevauchement, diversité, et abondance une fois que les caméras ont des <a href="#deployments" class="text-emerald-700 underline">champs de vision</a>. RStudio compile le rapport en page web (Knit), et ses réglages peuvent être changés à ce moment-là. Il faut l'emplacement de chaque caméra.</li>
+        <li><b>Téléversement en masse Wildlife Insights (zip)</b> : les fichiers CSV qu'accepte le téléversement en masse de Wildlife Insights. Il faut l'emplacement de chaque caméra.</li>
+        <li><b>Tableaux d'occupation (zip)</b> : les tableaux et le script pour R issus d'<a href="#occupancy" class="text-emerald-700 underline">Occupation et abondance</a>.</li>
+        <li><b>Historiques de capture (zip)</b> : pour la capture–recapture avec secr dans R, à partir des <a href="#individuals" class="text-emerald-700 underline">individus</a> que vous avez nommés : quel individu a été vu à quel lieu lors de quelle occasion, l'emplacement de chaque lieu, et combien de jours une caméra a fonctionné dans chacun, avec un script R qui estime la densité. Choisissez les détecteurs (lieux ou déploiements), les jours par occasion, et quels côtés des animaux comptent. Pour les espèces distinguées par des marques posées, il compte aussi les animaux non marqués, pour le marquage–réobservation. Il faut l'emplacement de chaque lieu.</li>
+        <li><b>Pour Wildbook (zip)</b> : chaque animal d'une espèce dont les individus se distinguent, découpé dans son image, dans un tableur pour l'import en masse de Wildbook, pour apparier les individus dans Wildbook, où tournent HotSpotter et les autres algorithmes de Wild Me. Les animaux que vous avez nommés portent leur code.</li>
+        <li><b>Pointes de bois (zip)</b> et <b>Marques peintes (zip)</b> : chaque animal découpé en pleine taille avec ses <a href="#antler-points" class="text-emerald-700 underline">pointes</a> ou un masque de sa <a href="#painted-marks" class="text-emerald-700 underline">peinture</a>, pour entraîner un modèle.</li>
+        <li><b>JSON avec provenance complète</b> : comment chaque donnée a été produite, pour une section méthodes, un audit ou une réanalyse ultérieure : ce qu'ont dit les modèles à côté de ce qu'ont enregistré les vérificateurs, et chaque enregistrement.</li>
+      </ul>
+      <p class="mt-4">Pour les images tirées de <a href="#videos" class="text-emerald-700 underline">vidéos</a>, les exports nomment la vidéo de chaque image et son moment dans la vidéo.</p>
+      <p class="mt-4">Les formats qui ont besoin des emplacements proposent <b>Modifier les déploiements…</b> pour les remplir. Les exports avec un script R listent les articles à citer avec. Les exports sont des fichiers sur votre ordinateur ; ce que vous en faites ensuite ne dépend que de vous.</p>
+
+      <!-- 13 -->
+      <h2 id="background" class="mt-12 text-2xl font-semibold text-slate-900">13. Dossiers surveillés, règles et alertes <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab et Organization</span></h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Dossiers surveillés</h3>
+      <p class="mt-4">Dans <b>Images</b>, cochez <b>Surveiller les nouvelles images</b> sous un dossier, par exemple un dossier dans lequel vos images de caméra se synchronisent ou sont copiées. Ses nouvelles images sont alors ajoutées et traitées dès leur arrivée, et le dossier indique quand WildObserve™ a regardé pour la dernière fois. Un projet qui a des dossiers surveillés continue de les surveiller pendant qu'un autre projet est ouvert.</p>
+      <p class="mt-4">Sur un Mac, fermer la fenêtre pendant qu'un dossier est surveillé, ou pendant que des images sont ajoutées ou traitées, laisse WildObserve™ travailler en arrière-plan, avec une icône dans la barre des menus. Son menu indique ce que fait WildObserve, rouvre la fenêtre ou le quitte. Une fois le travail fini et plus rien de surveillé, il se quitte tout seul. Pour continuer la surveillance après un redémarrage de votre Mac, activez <b>Ouvrir WildObserve à l'ouverture de session</b> dans À propos.</p>
+      <p class="mt-4">Sous Windows et Linux, les dossiers sont surveillés tant que WildObserve™ est ouvert. Fermer la fenêtre le quitte ; quand vous le rouvrez, il ajoute ce qui est arrivé entre-temps.</p>
+
+      <h3 id="drives" class="mt-8 text-lg font-semibold text-slate-900">Copie depuis un lecteur</h3>
+      <p class="mt-4">Nommez un lecteur, comme la carte d'une caméra ou un disque où vous gardez des images, et chaque fois qu'il est connecté à l'ordinateur, WildObserve™ copie les images qu'il contient et qu'il n'a pas encore copiées dans un des dossiers d'images du projet, où elles sont ajoutées et traitées comme les autres. Dans <b>Images</b>, sous <b>Copie depuis un lecteur</b>, un administrateur clique sur <b>Copier depuis un lecteur…</b> :</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Nom du lecteur</b> : tapez-le, ou choisissez-le dans <b>Connectés maintenant</b>. Tout lecteur de ce nom est copié, donc donnez à la carte ou au lecteur un nom bien à lui (sur un Mac, dans le Finder ou l'Utilitaire de disque ; sous Windows, dans l'Explorateur) : les cartes que formatent les caméras s'appellent souvent toutes NO NAME ou UNTITLED. Les majuscules n'ont pas d'importance.</li>
+        <li><b>Copier les images dans</b> : le premier dossier d'images du projet, sauf si vous en choisissez un autre (<b>Choisir…</b> s'ouvre là). Un dossier à l'intérieur d'un dossier d'images est surveillé comme une partie de celui-ci, pas ajouté de nouveau. S'il n'y a pas encore de dossier d'images, c'est un nouveau dossier nommé d'après le lecteur, dans le dossier du projet.</li>
+        <li>Cochez <b>Copier depuis le lecteur chaque fois qu'il est connecté, dès maintenant s'il l'est</b>, et cliquez sur <b>Enregistrer</b>.</li>
+      </ol>
+      <p class="mt-4">Le nom de chaque copie se termine par le jour où elle a été copiée, par exemple <code class="rounded bg-slate-100 px-1">IMG_0001_imported_20261203.JPG</code>. Les images se distinguent par leur heure et leur taille, pas par leur seul nom, si bien qu'une carte que la caméra a vidée et renumérotée à partir de 1 est copiée en entier, et qu'une copie interrompue par le retrait du lecteur reprend à son retour. Les dossiers du lecteur sont conservés, mais pas les dossiers DCIM que créent les caméras, si bien que les images d'une carte vont directement dans le dossier d'images, comme un seul déploiement. Rien n'est modifié ni supprimé sur le lecteur. Sur un Mac, une notification indique quand la copie est terminée et que le lecteur peut être éjecté.</p>
+      <p class="mt-4">WildObserve™ cherche le lecteur tant que le projet est ouvert, ou sur un Mac, tant qu'il est surveillé en arrière-plan. <b>Copier maintenant</b> copie de nouveau ce qui est nouveau sur un lecteur connecté, après l'interruption d'une copie, par exemple. <b>Arrêter</b> et <b>Démarrer</b> désactivent et réactivent la copie, <b>Changer…</b> change le lecteur ou le dossier, et <b>Retirer</b> oublie le lecteur ; le dossier reste, surveillé, avec les images qui y ont été copiées.</p>
+
+      <h3 id="rules" class="mt-8 text-lg font-semibold text-slate-900">Règles de production</h3>
+      <p class="mt-4">Cliquez sur <b>Règles</b> dans l'en-tête pour ce que WildObserve™ décide tout seul une fois les images traitées, y compris quand elles arrivent dans des dossiers surveillés. Un administrateur les fixe pour chaque projet.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Enregistrer des vérifications d'elles-mêmes</b>, désactivé tant que vous ne l'activez pas : enregistrer comme vides les images sûrement vides (aucune boîte au-dessus d'un score que vous choisissez, sauf si une autre photo de son événement de capture a une boîte), et, avec un modèle de production, enregistrer l'espèce dont il est sûr, sauf pour les espèces qui en rappellent d'autres d'après vos étiquettes (<a href="#look-alikes" class="text-emerald-700 underline">espèces semblables</a>), dont les noms sûrs sont le plus souvent faux, à moins que vous ne décochiez cette option. Ces enregistrements sont listés dans <b>Enregistrées par règles</b>, attribués à « production-rules » et tenus hors de l'entraînement de votre Modèle du projet. Remettez-les à vérifier depuis là, ou enregistrez-en un pour le faire vôtre.</li>
+        <li><b>Signaler pour qu'une personne regarde</b> : une personne dans l'image, une espèce absente de la liste des espèces du projet, un animal pour lequel aucune espèce ne se détache, et les <b>espèces d'intérêt</b>, que vous listez. Les images signalées sont dans la liste Signalées, chacune avec la raison.</li>
+      </ul>
+      <p class="mt-4">Changer les règles, le modèle de production ou le seuil des espèces semblables fait réexaminer les images encore à vérifier, de même qu'une nouvelle version de votre Modèle du projet qui change leurs suggestions.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Notifications (Mac)</h3>
+      <p class="mt-4">Avec <b>Me prévenir quand l'une d'elles apparaît</b> coché dans Règles, une espèce d'intérêt dans une image qu'un dossier surveillé a fait entrer au cours du dernier jour déclenche une notification sur le Mac, une fois par événement de capture. Cliquer dessus ouvre WildObserve sur cette image, en passant à son projet si un autre est ouvert. La première fois, macOS demande si WildObserve peut envoyer des notifications ; vous pouvez changer cela plus tard dans Réglages Système &gt; Notifications. Les notifications ne quittent jamais votre ordinateur.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Alertes par e-mail</h3>
+      <p class="mt-4">Les alertes par e-mail préviennent les personnes éloignées de l'ordinateur quand une espèce d'intérêt apparaît dans un dossier surveillé. Elles passent par votre propre serveur de messagerie, jamais par le nôtre. Configurez-les dans <b>Règles &gt; Alertes par e-mail…</b> :</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Serveur de messagerie</b>, réglé une seule fois pour tous les projets de l'ordinateur. <b>Remplir pour</b> règle le serveur, le port et la sécurité pour Gmail, iCloud Mail, Yahoo Mail ou Fastmail. Saisissez le nom d'utilisateur (en général son adresse e-mail) et le mot de passe de votre <b>compte de messagerie</b>. La plupart des comptes de messagerie demandent pour cela un <b>mot de passe d'application</b>, créé dans les paramètres de sécurité du compte : dans Gmail, activez la validation en deux étapes, puis créez-en un sous Mots de passe des applications (<a href="https://support.google.com/mail/answer/185833" class="text-emerald-700 underline">aide de Google</a>). Outlook.com ne le permet pas, et Microsoft 365 seulement là où votre service informatique active la connexion SMTP ; un service d'envoi d'e-mails comme Amazon SES fonctionne aussi. Cliquez sur <b>Enregistrer le serveur de messagerie</b>. Le mot de passe est gardé dans le Trousseau de votre Mac, ou sous Windows et Linux dans un fichier que seul votre compte utilisateur peut lire.</li>
+        <li><b>Ce projet</b> : listez les adresses auxquelles vont les alertes, et activez <b>Envoyer des alertes pour ce projet</b>. Si vous voulez, <b>Joindre l'image</b> : une copie réduite avec une boîte autour de ce qui a été trouvé, et sans aucune des métadonnées de l'original. Vous pouvez aussi fixer combien de temps attendre avant une autre alerte sur la même espèce au même déploiement.</li>
+        <li><b>Envoyer un test</b> pour vérifier que tout fonctionne.</li>
+      </ol>
+      <p class="mt-4">Une alerte part pour les images qu'un dossier surveillé fait entrer après l'activation des alertes, une fois par événement de capture. Ajouter des archives, ou changer les règles, ne déclenche jamais d'alertes sur d'anciennes images. <b>Récemment</b> liste les alertes envoyées, retenues ou non envoyées, avec la raison. Ce que contiennent les alertes est décrit dans la <a href="privacy.html#email-alerts" class="text-emerald-700 underline">Politique de confidentialité</a>.</p>
+
+      <!-- 14 -->
+      <h2 id="sharing" class="mt-12 text-2xl font-semibold text-slate-900">14. Projets partagés <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab et Organization</span></h2>
+      <p class="mt-4">Un ordinateur, l'<b>ordinateur hôte</b>, garde un projet et ses images, et WildObserve™ sur vos autres ordinateurs l'ouvre par votre propre réseau. Tout le monde travaille sur la copie de l'hôte, donc il n'y a rien à fusionner ni à recopier. L'hôte a besoin d'une licence Lab ou Organization, et les ordinateurs qu'il associe comptent dans le nombre d'ordinateurs de la licence, l'hôte compris.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Sur l'hôte</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>En tant qu'administrateur, ouvrez <b>Partage</b> dans le menu sous votre nom, et cochez <b>Partager des projets depuis cet ordinateur</b>.</li>
+        <li>Sous <b>Projets à partager</b>, cochez les projets, et sous chacun, les personnes qui peuvent l'ouvrir depuis d'autres ordinateurs. Les administrateurs le peuvent toujours. Les personnes se connectent avec leurs comptes sur l'hôte, donc ajoutez-les d'abord dans <a href="#people" class="text-emerald-700 underline">Personnes</a> sur l'hôte.</li>
+        <li>Cliquez sur <b>Ajouter un ordinateur…</b>. Cela affiche l'adresse de l'hôte et un code, qui associe un ordinateur, dans les 20 minutes.</li>
+      </ol>
+      <p class="mt-4"><b>Ordinateurs</b> liste les ordinateurs associés ; <b>Retirer</b> en coupe un tout de suite. <b>Au travail ici en ce moment</b> indique qui est connecté depuis quel ordinateur, et à quel projet. Tant que le partage est activé, l'hôte reste éveillé, et sur un Mac, fermer la fenêtre laisse WildObserve™ tourner depuis la barre des menus. Les autres ordinateurs joignent l'hôte sur le port 47380 : changez-le sous <b>Port</b> seulement si un autre programme l'utilise.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Sur un autre ordinateur</h3>
+      <p class="mt-4">Dans <b>Projets</b>, cliquez sur <b>Rejoindre un projet partagé…</b>, et tapez l'adresse et le code qu'affiche l'hôte. Connectez-vous ensuite avec votre compte sur l'hôte, et choisissez un projet. Un bandeau en haut indique à qui est le projet, avec <b>Quitter</b> pour revenir aux projets de cet ordinateur. À la prochaine ouverture, WildObserve™ revient au projet partagé que vous aviez ouvert. Les hôtes que vous avez rejoints sont listés sous <b>Partagés par d'autres ordinateurs</b> dans Projets, avec <b>Ouvrir</b>, et <b>Oublier</b> pour en retirer un.</p>
+      <p class="mt-4">Vous pouvez faire tout ce que votre compte permet, comme sur l'hôte : vérifier, changer la Liste des espèces, entraîner, traiter, exporter et changer les paramètres du projet. Le gros du travail se fait sur l'hôte. Ajouter des images et choisir des dossiers d'images demandent le disque de l'hôte lui-même, donc cela se fait sur l'hôte. Les exports sont enregistrés sur votre propre ordinateur. Les licences et les mises à jour appartiennent à chaque ordinateur, donc elles ne sont pas proposées pendant que vous êtes connecté.</p>
+      <p class="mt-4">Sur un autre ordinateur, connectez-vous avec un mot de passe, pas avec Google. Si votre compte sur l'hôte a été configuré avec Google, définissez-y d'abord un mot de passe : <b>Définir un mot de passe</b>, dans le menu sous votre nom.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Deux personnes en même temps</h3>
+      <p class="mt-4">Les listes sautent les événements de capture que quelqu'un d'autre a ouverts, et ouvrir un événement que quelqu'un a ouvert fait passer au suivant, avec une note. Si quelqu'un d'autre a enregistré une image après que vous l'avez ouverte, votre enregistrement est refusé, avec une note qui dit qui l'a enregistrée et quand.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Quand l'hôte est éteint</h3>
+      <p class="mt-4">Les autres ordinateurs ne peuvent pas travailler sur ses projets, puisque rien n'est copié chez eux. WildObserve™ indique qu'il ne peut pas joindre l'hôte et garde à l'écran ce que vous n'avez pas enregistré, pour l'enregistrer quand l'hôte répondra de nouveau. <b>Réessayer</b> réessaie, et <b>Utiliser les projets de cet ordinateur</b> le quitte.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Réseaux et pare-feu</h3>
+      <p class="mt-4">Le partage fonctionne sur votre propre réseau. Pour partager avec des ordinateurs situés ailleurs, reliez-les par un VPN qui leur donne des adresses privées, comme celui de votre organisation : l'hôte refuse les connexions venant directement d'Internet. Les données du projet circulent entre vos ordinateurs, chiffrées, et jamais par nous.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac :</b> si le pare-feu est activé, macOS demande si WildObserve peut accepter les connexions entrantes : autorisez-le sur l'hôte. Rejoindre demande l'autorisation de trouver des appareils sur votre réseau local : autorisez-la aussi.</li>
+        <li><b>Windows :</b> autorisez WildObserve à travers le pare-feu de Windows quand il le demande, et définissez le réseau comme Privé, dans Paramètres &gt; Réseau et Internet.</li>
+        <li><b>Linux :</b> si ufw est activé, ouvrez le port sur l'hôte : <code class="rounded bg-slate-100 px-1">sudo ufw allow 47380/tcp</code>.</li>
+      </ul>
+
+      <!-- 15 -->
+      <h2 id="people" class="mt-12 text-2xl font-semibold text-slate-900">15. Personnes, licences et paramètres</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1242" controls preload="metadata" playsinline poster="../images/videos/license_key_add_people.jpg" aria-label="Video: adding a license key and people">
+        <source src="../images/videos/license_key_add_people.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Vidéo en anglais.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Personnes</h3>
+      <p class="mt-4">Cliquez sur votre nom en haut à droite pour votre compte : <b>Changer le mot de passe</b> et <b>Se déconnecter</b>. Les administrateurs y trouvent aussi <b>Personnes</b>, et <a href="#sharing" class="text-emerald-700 underline">Partage</a>. <b>Personnes</b>, ce sont tous ceux qui utilisent WildObserve™ sur cet ordinateur. <b>Ajouter une personne</b> avec son adresse e-mail, son nom et un mot de passe, comme vérificateur ou administrateur. Les vérificateurs vérifient les images ; les administrateurs peuvent aussi gérer les personnes, les règles, les alertes et les modèles qu'utilise un projet. Un compte désactivé ne peut pas se connecter, et ses vérifications gardent son nom.</p>
+
+      <h3 id="licenses" class="mt-8 text-lg font-semibold text-slate-900">Licences</h3>
+      <p class="mt-4">La formule gratuite Community n'a pas besoin de licence. Pour une formule payante, choisissez <b>WildObserve &gt; Licence…</b> dans la barre des menus (sous Windows et Linux, <b>Licence</b> dans le menu sous votre nom) et saisissez votre clé de licence sous <b>Activer avec une clé de licence</b>. Sur un ordinateur qui ne peut pas se connecter à Internet, choisissez plutôt le fichier de licence que vous avez reçu (<b>Choisir le fichier de licence…</b> ; son nom se termine par <code class="rounded bg-slate-100 px-1">.wolicense</code>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">À propos</h3>
+      <p class="mt-4"><b>WildObserve &gt; À propos de WildObserve</b> (sous Windows et Linux, <b>À propos</b> en haut à droite) contient :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mises à jour</b> : si une version plus récente est sortie. Décochez <b>Se connecter à Internet pour rechercher les mises à jour et activer les licences</b> pour garder WildObserve™ hors ligne ; les alertes par e-mail s'arrêtent aussi, et le modèle de <a href="#ask" class="text-emerald-700 underline">Demander</a> ne peut pas être téléchargé. Tout le reste fonctionne hors ligne.</li>
+        <li><b>Travail en arrière-plan</b> (Mac) : <b>Ouvrir WildObserve à l'ouverture de session</b>.</li>
+        <li><b>Rapport de diagnostic</b> : <b>Enregistrer le rapport de diagnostic</b> enregistre un zip du journal de WildObserve et une description de votre ordinateur et de vos paramètres, sans images, espèces ni vérifications. WildObserve ne l'envoie nulle part ; envoyez-le-nous par e-mail avec votre question.</li>
+        <li>Les modèles d'IA et les logiciels libres avec lesquels WildObserve™ est construit, et leurs licences.</li>
+      </ul>
+
+      <!-- 16 -->
+      <h2 id="shortcuts" class="mt-12 text-2xl font-semibold text-slate-900">16. Raccourcis clavier</h2>
+      <p class="mt-4">Dans la vérification, quand vous n'êtes pas en train de taper dans un champ :</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-300 text-slate-900">
+            <tr><th class="py-2 pr-4 font-semibold">Touche</th><th class="py-2 font-semibold">Action</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 align-top">
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Entrée</kbd> </td><td class="py-2">Enregistrer et suivante</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>←</kbd> <kbd>→</kbd> </td><td class="py-2">Image précédente et suivante</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>[</kbd> <kbd>]</kbd> </td><td class="py-2">Image précédente et suivante de l'événement de capture</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd> </td><td class="py-2">Animal, personne ou véhicule : la classe de la boîte sélectionnée, ou de la prochaine boîte que vous dessinez</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap">Touches d'espèce </td><td class="py-2">donner cette espèce à la boîte sélectionnée, ou à toutes les boîtes d'animal (réglées dans la Liste des espèces)</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>B</kbd> ou <kbd>0</kbd> </td><td class="py-2">Vide : retirer toutes les boîtes</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Suppr</kbd> </td><td class="py-2">Supprimer la boîte sélectionnée</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>U</kbd> </td><td class="py-2">Incertaine, activé ou non</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>⌘Z</kbd> (Mac), <kbd>Ctrl+Z</kbd> </td><td class="py-2">Annuler la dernière modification, ou s'il n'en reste plus, le dernier enregistrement</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Échap</kbd> </td><td class="py-2">Désélectionner la boîte ; sans boîte sélectionnée, annuler toutes les modifications de l'image</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>+</kbd> <kbd>-</kbd> </td><td class="py-2">Zoomer et dézoomer (aussi en faisant défiler, ou en pinçant)</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Espace</kbd> + glisser </td><td class="py-2">Se déplacer dans une image zoomée (ou glisser avec la molette enfoncée)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4"><b>Compter les pointes de bois :</b> <kbd>L</kbd> et <kbd>R</kbd> choisissent le bois, <kbd>Retour arrière</kbd> retire sa dernière pointe, <kbd>Tab</kbd> passe à l'animal suivant à compter, et <kbd>Échap</kbd> arrête. Les touches d'espèce sont désactivées pendant ce temps.</p>
+      <p class="mt-4"><b>Peindre des marques :</b> <kbd>1</kbd> à <kbd>9</kbd> choisissent la marque, <kbd>E</kbd> la gomme, <kbd>,</kbd> et <kbd>.</kbd> la taille du pinceau, <kbd>H</kbd> affiche ou masque la peinture, <kbd>N</kbd> correspond à aucune vue et <kbd>C</kbd> à Indéterminable, <kbd>Retour arrière</kbd> annule le dernier trait, <kbd>Tab</kbd> passe à l'animal suivant à peindre, et <kbd>Échap</kbd> arrête. Les touches d'espèce sont désactivées pendant ce temps.</p>
+      <p class="mt-4"><b>Comparer des individus :</b> <kbd>↑</kbd> et <kbd>↓</kbd> parcourent les individus, <kbd>←</kbd> et <kbd>→</kbd> les photos de l'un d'eux, <kbd>Entrée</kbd> choisit celui qui est affiché, <kbd>N</kbd> ajoute un nouvel individu, et <kbd>Échap</kbd> ferme.</p>
+
+      <!-- 17 -->
+      <h2 id="ask" class="mt-12 text-2xl font-semibold text-slate-900">17. Demander</h2>
+      <p class="mt-4">Cliquez sur <b>Demander</b> dans l'en-tête, et une colonne s'ouvre à côté de la vérification, où vous pouvez poser des questions sur votre projet, ou sur l'utilisation de WildObserve™, avec vos propres mots. Demander est inclus dans toutes les formules. Tapez une question et appuyez sur <kbd>Entrée</kbd> (<kbd>Maj+Entrée</kbd> commence une nouvelle ligne), ou cliquez sur l'une des questions d'exemple.</p>
+
+      <h3 id="ask-how" class="mt-8 text-lg font-semibold text-slate-900">Comment faire quelque chose</h3>
+      <p class="mt-4">Les questions sur l'utilisation de WildObserve™ trouvent leur réponse dans ce guide de l'utilisateur, qui est livré avec l'application, donc elles ne demandent aucun téléchargement. Demander montre le passage qui répond le mieux, avec des liens vers d'autres qui peuvent aider. Demandez ce que veut dire un mot, comme <i>Qu'est-ce qu'un jour-caméra ?</i>, et il l'explique. Demandez quels articles expliquent WildObserve™, ou comment le citer, et il donne leurs liens.</p>
+
+      <h3 id="ask-data" class="mt-8 text-lg font-semibold text-slate-900">Questions sur vos données</h3>
+      <p class="mt-4">Pour poser des questions sur les données de votre projet, téléchargez une fois le modèle de Demander : dans Demander, cliquez sur <b>Télécharger le modèle (2,7 Go)</b>. C'est un petit modèle de langage qui tourne sur votre ordinateur, pas un chatbot en ligne. Il lit votre question, et WildObserve™ calcule la réponse à partir de votre projet, comme le font ses propres panneaux. Rien de votre projet ne quitte l'ordinateur. Le téléchargement a besoin d'Internet ; <b>Arrêter</b> garde ce qui est téléchargé, pour la prochaine fois. Découvrez <a href="../blog_posts/202612_ask.html" class="text-emerald-700 underline">comment Demander répond à partir de vos données, et pourquoi son modèle peut être petit</a>.</p>
+      <p class="mt-4">Avec le modèle, Demander répond à des questions comme celles-ci, sur les espèces, les lieux et les dates de votre projet :</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Où et quand :</b> les espèces vues à un lieu ; où une espèce a été vue, et quand elle a été vue pour la dernière fois ; les lieux que partagent deux espèces ; combien de fois deux espèces ont été vues au même lieu à peu de temps d'intervalle ; et le plus grand groupe d'une espèce.</li>
+        <li><b>À quelle fréquence :</b> les <a href="#independent-records" class="text-emerald-700 underline">contacts indépendants</a> d'une espèce, par lieu, mois, année ou heure, et pour 100 jours-caméra ; les jours-caméra au total et à chaque lieu, et quand chaque caméra ne fonctionnait pas ; les animaux par sexe et par stade de vie ; et les personnes et les véhicules.</li>
+        <li><b>Occupation et abondance :</b> l'occupation d'une espèce, la probabilité qu'elle occupe chaque lieu, son abondance de Royle–Nichols, l'effet des covariables de site sur elles, sa probabilité de détection et son historique de détection, et quelles espèces ont assez de contacts pour les modèles. Ces réponses utilisent les paramètres enregistrés dans <a href="#occupancy" class="text-emerald-700 underline">Occupation</a>.</li>
+        <li><b>Individus :</b> les <a href="#individuals" class="text-emerald-700 underline">individus</a> identifiés d'une espèce, et où chacun a été vu. Pour la densité, il vous renvoie à l'export pour R.</li>
+        <li><b>La vérification :</b> combien d'images sont vérifiées et restent à vérifier, et combien chaque personne en a vérifié (celles de tout le monde pour les administrateurs ; les vôtres pour les vérificateurs) ; les images sans date, ou datées en dehors de leur déploiement ; les images dont l'IA est le moins sûre ; quelles espèces ont besoin de plus d'étiquettes ; la précision des suggestions de l'IA ; et ce que l'IA a trouvé dans l'image ouverte dans la vérification.</li>
+      </ul>
+      <p class="mt-4">Chaque réponse se termine par une ligne en gris qui dit comment WildObserve™ a lu la question : l'espèce, le lieu et les dates, et ce qu'il a compté. S'il a mal lu la question, cette ligne le montre ; reposez-la avec d'autres mots. Les réponses ne comptent que les images vérifiées, et disent combien d'images personne n'a encore vérifiées. Les réponses sur vos données sont en anglais. Les dates comme 6/1 sont lues comme les écrit la région de votre ordinateur.</p>
+      <p class="mt-4"><b>Afficher les images dans la vérification</b>, sous une réponse, ouvre les images qu'elle a comptées. <b>Enregistrer en CSV…</b> enregistre le tableau d'une réponse, avec à côté un fichier README qui donne la question, la réponse et ce qui a été compté. Demander se souvient de vos dernières questions, donc une question de suivi comme <i>Et en 2025 ?</i> poursuit à partir d'elles.</p>
+
+      <h3 id="ask-model" class="mt-8 text-lg font-semibold text-slate-900">Le modèle sur votre ordinateur</h3>
+      <p class="mt-4">La première question sur un projet prend plus de temps, pendant que le modèle lit les listes d'espèces et de lieux du projet ; les suivantes prennent quelques secondes. Sous Windows et Linux, le modèle tourne sur le processeur, donc sur un ordinateur plus lent, la première question sur un projet peut prendre quelques minutes. Il y faut un processeur avec AVX2, ce qu'ont la plupart de ceux fabriqués depuis 2015 environ, mais pas certains Celeron et Pentium d'entrée de gamme. Sans cela, c'est le guide de l'utilisateur qui répond aux questions.</p>
+      <p class="mt-4">Le modèle occupe 2,7 Go sur l'ordinateur, partagés par tous ceux qui y utilisent WildObserve™. Un administrateur peut le retirer avec <b>Retirer le modèle de Demander</b>, en bas de Demander, et n'importe qui peut le télécharger de nouveau. Si WildObserve™ est gardé hors ligne (dans <a href="#people" class="text-emerald-700 underline">À propos</a>), le modèle ne peut pas être téléchargé, et c'est le guide de l'utilisateur qui répond aux questions.</p>
+
+      <!-- 18 -->
+      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">18. Dépannage</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">macOS indique que WildObserve est en cours d'utilisation quand j'essaie de le remplacer ou de le supprimer</h3>
+      <p class="mt-4">Il tourne encore, sans doute en arrière-plan pour un dossier surveillé. Cliquez sur l'icône de WildObserve dans la barre des menus et choisissez <b>Quitter</b>, ou appuyez sur ⌘Q avec sa fenêtre au premier plan. Remplacez-le ensuite. Si plusieurs images disque de WildObserve sont ouvertes, éjectez d'abord les anciennes, pour faire glisser la nouvelle version.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Un dossier indique « Introuvable »</h3>
+      <p class="mt-4">Son lecteur n'est pas connecté, ou le dossier a été déplacé ou renommé. Connectez le lecteur, ou dans <b>Images</b>, cliquez sur <b>Déplacé ?</b> et <b>Le retrouver…</b> pour indiquer à WildObserve™ où il se trouve maintenant. Vos vérifications sont conservées. Si ses images ont été réorganisées pendant le déplacement, cliquez sur <b>Les chercher dans …</b> quand c'est proposé, ou ajoutez le dossier où elles se trouvent maintenant avec <b>Ajouter un dossier…</b> : chaque image est retrouvée grâce à son contenu, avec ses vérifications. L'ancien dossier est alors vide, et <b>Retirer…</b> le retire du projet.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Déplacer un projet vers un autre ordinateur</h3>
+      <p class="mt-4">Copiez le dossier du projet, et vos dossiers d'images, sur l'autre ordinateur. Là-bas, choisissez <b>Projet &gt; Projets… &gt; Ouvrir un dossier de projet…</b> (sous Windows et Linux, <b>Projets</b> en haut à gauche) et ouvrez la copie. Puis, dans <b>Images</b>, utilisez <b>Déplacé ?</b> pour indiquer à chaque dossier d'images son nouvel emplacement.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Importer des étiquettes ne trouve aucune de mes images</h3>
+      <p class="mt-4">Les images doivent d'abord être dans le projet : ajoutez leurs dossiers dans <b>Images</b>, puis choisissez de nouveau le fichier. WildObserve™ retrouve chaque image étiquetée grâce aux dossiers que nomme le fichier et à son nom de fichier, ou, là où les dossiers diffèrent, grâce à son nom de fichier et à son heure de prise de vue ensemble ; l'aperçu donne des exemples d'images qu'il n'a pas trouvées. Un téléchargement Wildlife Insights ne contient pas d'images, seulement des liens pour les voir en ligne, donc il ne correspond qu'aux images que vous avez sur cet ordinateur.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Les événements de capture sont beaucoup trop grands</h3>
+      <p class="mt-4">Les images sans heure de prise de vue dans leurs données EXIF utilisent plutôt la date du fichier, et copier, télécharger ou synchroniser des fichiers donne souvent la même date à beaucoup d'entre elles, si bien qu'elles s'enchaînent en un seul événement énorme. WildObserve™ vous en avertit quand vous nommez des événements de capture. Vérifiez <b>Déploiements</b> : l'intervalle entre événements, et l'horloge de chaque caméra. Si vous connaissez les événements ou les heures des images, comme pour des images extraites de vidéos, donnez-les depuis un fichier (<a href="#events-from-file" class="text-emerald-700 underline">Événements de capture et heures de prise de vue depuis un fichier</a>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">L'e-mail de test échoue</h3>
+      <p class="mt-4">Le nom d'utilisateur et le mot de passe sont ceux de votre compte de messagerie, pas ceux de WildObserve, et la plupart des comptes demandent un mot de passe d'application plutôt que votre mot de passe habituel (voir <a href="#background" class="text-emerald-700 underline">Alertes par e-mail</a>). Si le serveur dit qu'il ne les a pas acceptés, créez un nouveau mot de passe d'application et réessayez. Vérifiez aussi le port et la sécurité : 465 avec SSL/TLS, ou 587 avec STARTTLS.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Les notifications n'apparaissent pas (Mac)</h3>
+      <p class="mt-4">Dans Réglages Système &gt; Notifications &gt; WildObserve, autorisez les notifications. Les notifications ne viennent que pour des espèces d'intérêt dans des images qu'un dossier surveillé a fait entrer au cours du dernier jour, une fois par événement de capture.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Aucun administrateur ne peut se connecter</h3>
+      <p class="mt-4">Essayez d'abord <b>Mot de passe oublié ?</b> sur l'écran de connexion. Si cela ne marche pas, quittez WildObserve, ouvrez Terminal, et lancez la commande ci-dessous avec l'adresse e-mail de l'administrateur. Elle demande un nouveau mot de passe.</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>/Applications/WildObserve.app/Contents/MacOS/WildObserve --reset-password you@example.org</code></pre>
+      <p class="mt-4">Sous Linux, fermez WildObserve et lancez plutôt ceci dans un terminal :</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>wildobserve --reset-password you@example.org</code></pre>
+      <p class="mt-4">Sous Windows, fermez WildObserve et ouvrez plutôt <b>Réinitialiser le mot de passe WildObserve</b> depuis le menu Démarrer. Il demande l'adresse e-mail du compte et un nouveau mot de passe.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Obtenir de l'aide</h3>
+      <p class="mt-4">Dans <b>WildObserve &gt; À propos de WildObserve</b> (sous Windows et Linux, <b>À propos</b>), cliquez sur <b>Enregistrer le rapport de diagnostic</b>, et envoyez-le par e-mail à <a href="mailto:info@qsc.earth" class="font-semibold text-emerald-700 underline">info@qsc.earth</a> avec une description du problème.</p>
+
+      <h2 id="privacy" class="mt-12 text-2xl font-semibold text-slate-900">Votre vie privée</h2>
+      <p class="mt-4">WildObserve™ tourne sur votre ordinateur. Vos images, leurs métadonnées et vos annotations y restent, et nous ne les recevons jamais. Il ne se connecte à Internet que pour rechercher les mises à jour, activer une licence, vous connecter avec Google si vous le choisissez, envoyer des alertes par e-mail si vous les activez, et télécharger le modèle de Demander si vous le demandez. Les projets partagés ne font passer les données du projet qu'entre vos propres ordinateurs : sur votre propre réseau, ou par un VPN, si vous en mettez un en place pour partager avec des ordinateurs situés ailleurs. La <a href="privacy.html" class="text-emerald-700 underline">Politique de confidentialité</a> donne les détails.</p>
+
+      <p class="mt-10 text-sm text-slate-500">Voir aussi les <a href="plans.html" class="text-emerald-700 underline">Formules</a>, les <a href="terms.html" class="text-emerald-700 underline">Conditions d'utilisation</a> et la <a href="privacy.html" class="text-emerald-700 underline">Politique de confidentialité</a>.</p>
+    </article>
+  </main>
+
+  <footer class="bg-slate-900 px-6 py-9 text-sm text-slate-300">
+    <div class="mx-auto flex max-w-6xl flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="font-bold text-white">Quantitative Science Consulting</p>
+        <p class="mt-1">Science-grounded AI for sustainable impact.</p>
+      </div>
+      <div class="sm:text-right">
+        <p><a href="user_guide.fr.html" class="hover:text-white hover:underline">Guide de l'utilisateur</a> · <a href="./#faq" class="hover:text-white hover:underline">FAQ</a> · <a href="compare.html" class="hover:text-white hover:underline">Compare</a> · <a href="privacy.html" class="hover:text-white hover:underline">Privacy</a> · <a href="terms.html" class="hover:text-white hover:underline">Terms</a> · <a href="security.html" class="hover:text-white hover:underline">Security</a></p>
+        <p class="mt-1">&copy; <script>document.write(new Date().getFullYear())</script> QSC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+</body>
+</html>
