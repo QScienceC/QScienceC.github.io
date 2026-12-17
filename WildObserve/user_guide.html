@@ -108,6 +108,17 @@
           },
           {
             "@type": "VideoObject",
+            "name": "WildObserve: Reviewing for occupancy estimation",
+            "description": "You don't need to review every camera-trap image to estimate species occupancy. WildObserve's For occupancy list puts the capture events in the order that confirms the most detections for the least review, and tells you when you can stop. In this survey of 60 cameras and about 15,000 images, that took 18% of the images.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/for_occupancy.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/for_occupancy.mp4",
+            "uploadDate": "2026-12-17T07:33:35-05:00",
+            "duration": "PT2M19S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=Pk_iilFy4Cc"
+          },
+          {
+            "@type": "VideoObject",
             "name": "WildObserve: Add a license key and the people who review",
             "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
             "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
@@ -580,6 +591,9 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       </ul>
 
       <h3 id="for-occupancy" class="mt-8 text-lg font-semibold text-slate-900">Which images to review: the For occupancy list</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/for_occupancy.jpg" aria-label="Video: reviewing for occupancy estimation">
+        <source src="../images/videos/for_occupancy.mp4" type="video/mp4" />
+      </video>
       <p class="mt-4">You don't need to review every image to estimate occupancy. The models use whether each species was seen at each site in each occasion, not how many images show it. With week-long occasions, that's a <b>species-site-week</b> (the app says species-site-occasion for other lengths). The <b>For occupancy</b> list offers capture events to review in the order that confirms the most species-site-weeks for the least review. In tests on four surveys, reviewing from it until it said to stop took 15–27% of the images, and occupancy from the reviewed images came within 0.04 of a full review's on average (<a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline">Tabak 2026</a>). It's in every plan.</p>
       <p class="mt-4">In the review screen, open the <b>Show</b> menu and tick <b>For occupancy</b>. The list goes in two steps, and the panel under it says which step it's on and what's left:</p>
       <ol class="mt-4 list-decimal space-y-2 pl-6">
