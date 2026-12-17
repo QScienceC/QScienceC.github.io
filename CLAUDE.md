@@ -38,6 +38,15 @@ The site's videos are smaller copies of what went to YouTube (2560 × 1440, in `
 
 The `SoftwareApplication` JSON-LD in `WildObserve/index.html` repeats the landing page's features (`featureList`), operating systems, and download links. If those change on the page, update the JSON-LD.
 
+### The user guide in other languages
+
+`WildObserve/user_guide.<language>.html` (`es`, `pt-BR`, `de`, `fr`, `id`, `vi`) are made from `WildObserve/user_guide.html` and the WildObserve app's translations of it (the ones its Ask uses), by the app repo's `tools/packaging/guide_for_web.py`. Don't edit them by hand: the next run replaces them.
+
+- To change the guide, change the English page. Then, in the app's repo, run `guide_for_chat.py` on it, translate the passages `guide_translations.py` lists, and run `guide_for_web.py` on it (the app's CLAUDE.md and `docs/release_update_protocol.md`). Until a passage is translated again, the other languages show it in English.
+- `guide_for_web.py` also keeps the menu of languages under the title and the hreflang links in the head of every version, the English page included, between `<!-- guide languages -->` and `<!-- guide hreflang -->` marks. Don't edit what's between them.
+- It adds each version to `sitemap.xml`, and sets its `<lastmod>` when its page changes.
+- Each version's JSON-LD is the English page's, with its own URL, language, title, and description. A video added to the English page, with its `VideoObject`, reaches the other versions at the next run.
+
 ### The WildObserve landing page video
 
 The video above the FAQ in `WildObserve/index.html` (`<section id="video">`, where "Watch it in action" at the top of the page jumps) is the same file as the video in section 5 of the user guide: `images/videos/reviewing.mp4`, with `images/videos/reviewing.jpg` (its YouTube thumbnail) as the poster. It has `preload="none"`, so nothing downloads until someone plays it. It's also in the `VideoObject` JSON-LD in that page's `<head>`. To change the video, update the file, the poster, the caption under it (which gives its length), and the `VideoObject` on both pages (name, description, thumbnails, `uploadDate`, `duration`, `contentUrl`, `sameAs`).

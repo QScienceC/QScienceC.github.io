@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SLH2Y342RP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SLH2Y342RP');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panduan Pengguna | WildObserve™</title>
+  <meta name="description" content="Cara menggunakan WildObserve™: memasangnya, membuat proyek, memproses gambar kamera jebak, meninjau dan melabelinya dengan saran AI, dan mengekspor data Anda." />
+  <meta property="og:title" content="Panduan Pengguna | WildObserve™" />
+  <meta property="og:description" content="Pasang WildObserve™, buat proyek, proses dan tinjau gambar kamera jebak, dan ekspor data Anda." />
+  <meta property="og:url" content="https://www.qsc.earth/WildObserve/user_guide.id.html" />
+  <meta property="og:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Panduan Pengguna | WildObserve™" />
+  <meta name="twitter:description" content="Pasang WildObserve™, buat proyek, proses dan tinjau gambar kamera jebak, dan ekspor data Anda." />
+  <meta name="twitter:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+  <link rel="canonical" href="https://www.qsc.earth/WildObserve/user_guide.id.html" />
+  <!-- guide hreflang -->
+  <link rel="alternate" hreflang="en" href="https://www.qsc.earth/WildObserve/user_guide.html" />
+  <link rel="alternate" hreflang="es" href="https://www.qsc.earth/WildObserve/user_guide.es.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.qsc.earth/WildObserve/user_guide.pt-BR.html" />
+  <link rel="alternate" hreflang="de" href="https://www.qsc.earth/WildObserve/user_guide.de.html" />
+  <link rel="alternate" hreflang="fr" href="https://www.qsc.earth/WildObserve/user_guide.fr.html" />
+  <link rel="alternate" hreflang="id" href="https://www.qsc.earth/WildObserve/user_guide.id.html" />
+  <link rel="alternate" hreflang="vi" href="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.qsc.earth/WildObserve/user_guide.html" />
+  <!-- /guide hreflang -->
+  <link rel="icon" href="../images/logo.webp" />
+  <!-- Structured data for search engines. Each <video> in this guide has a matching VideoObject below: add, change, or remove them together. See CLAUDE.md. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.qsc.earth/WildObserve/user_guide.id.html#article",
+        "headline": "Panduan Pengguna WildObserve",
+        "description": "Cara menggunakan WildObserve™: memasangnya, membuat proyek, memproses gambar kamera jebak, meninjau dan melabelinya dengan saran AI, dan mengekspor data Anda.",
+        "url": "https://www.qsc.earth/WildObserve/user_guide.id.html",
+        "inLanguage": "id",
+        "datePublished": "2026-10-06",
+        "about": {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.qsc.earth/WildObserve/#software",
+          "name": "WildObserve",
+          "url": "https://www.qsc.earth/WildObserve/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.qsc.earth/#organization",
+          "name": "Quantitative Science Consulting",
+          "url": "https://www.qsc.earth/",
+          "logo": "https://www.qsc.earth/images/logo.webp"
+        },
+        "video": [
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Setting up your first project and processing its images",
+            "description": "Set up WildObserve for the first time: create the administrator account, make a project from a folder of camera-trap images, and process them. WildObserve finds the animals, people, and vehicles in every image and suggests each animal's species, on your own computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/your_first_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/your_first_project.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT1M54S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=xvz4CtQrvNU"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Try the sample project",
+            "description": "Try WildObserve before using your own images. The sample project comes with it: 247 camera-trap photos from 10 of Snapshot Safari's cameras in South Africa, with people's labels for about half of them. WildObserve processes the photos and your Project Model learns from the labels, all on your own computer. Then review a few with its suggestions.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/sample_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/sample_project.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M9S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=gd8Z3H0T4-c"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Bring in your labels from another tool",
+            "description": "Bring in the labels you gave your camera-trap images in another tool, so that work isn't done again. This example imports a Timelapse database and a Wildlife Insights download, reviews the images whose labels wait for a person, and settles the two images the files label differently. WildObserve also reads Camtrap DP and COCO Camera Traps files.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/import_labels.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/import_labels.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M34S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=MK803eRnK2E"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Independent records in WildObserve: count visits, not pictures",
+            "description": "How WildObserve counts each animal visit once as an independent record: where to find the counts, how to change the interval, and how to export the records for R or a spreadsheet.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/independent_records.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/independent_records.mp4",
+            "uploadDate": "2026-10-20T10:14:15-04:00",
+            "duration": "PT2M28S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=bSOkG5aZHLU"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Reviewing camera-trap images while your Project Model learns",
+            "description": "Review camera-trap images in WildObserve while your Project Model trains in the background, on your own computer. It learns your species, your cameras, and the names you use, and its suggestions get better as you go.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/reviewing.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/reviewing.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT2M20S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=ChFSqNVrgq4"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Reviewing for occupancy estimation",
+            "description": "You don't need to review every camera-trap image to estimate species occupancy. WildObserve's For occupancy list puts the capture events in the order that confirms the most detections for the least review, and tells you when you can stop. In this survey of 60 cameras and about 15,000 images, that took 18% of the images.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/for_occupancy.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/for_occupancy.mp4",
+            "uploadDate": "2026-12-17T07:33:35-05:00",
+            "duration": "PT2M19S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=Pk_iilFy4Cc"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Add a license key and the people who review",
+            "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/license_key_add_people.mp4",
+            "uploadDate": "2026-10-16T16:05:27-04:00",
+            "duration": "PT1M14S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=q-a_CpSfUdw"
+          }
+        ],
+        "translationOfWork": {
+          "@id": "https://www.qsc.earth/WildObserve/user_guide.html#article"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "QSC",
+            "item": "https://www.qsc.earth/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WildObserve",
+            "item": "https://www.qsc.earth/WildObserve/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Panduan Pengguna",
+            "item": "https://www.qsc.earth/WildObserve/user_guide.id.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    h2[id], h3[id] { scroll-margin-top: 5.5rem; }
+    kbd { display: inline-block; min-width: 1.6em; padding: 0.05rem 0.4rem; border: 1px solid #cbd5e1; border-bottom-width: 2px; border-radius: 0.35rem; background: #fff; font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; color: #0f172a; }
+  </style>
+</head>
+<body class="bg-stone-50 font-sans text-slate-800 antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../images/logo.webp" alt="QSC logo" class="h-10 w-10" />
+        <span class="text-base font-bold tracking-tight text-slate-800 sm:text-xl">Quantitative Science Consulting</span>
+      </a>
+      <button id="menu-toggle" class="rounded p-2 text-slate-700 md:hidden" aria-label="Open navigation" aria-expanded="false">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <nav class="hidden items-center gap-4 lg:gap-6 text-sm font-semibold md:flex" aria-label="Main navigation">
+        <a href="../index.html" class="hover:text-emerald-700">Home</a>
+        <a href="../about.html" class="hover:text-emerald-700">About</a>
+        <a href="../services.html" class="hover:text-emerald-700">Services</a>
+        <a href="./" class="hover:text-emerald-700">WildObserve</a>
+        <a href="../mission.html" class="hover:text-emerald-700">Mission</a>
+        <a href="../blog.html" class="hover:text-emerald-700">Blog</a>
+        <a href="../contact.html" class="hover:text-emerald-700">Contact</a>
+      </nav>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-slate-100 px-6 py-4 text-sm font-semibold md:hidden" aria-label="Mobile navigation">
+      <div class="flex flex-col gap-3">
+        <a href="../index.html" class="hover:text-emerald-700">Home</a>
+        <a href="../about.html" class="hover:text-emerald-700">About</a>
+        <a href="../services.html" class="hover:text-emerald-700">Services</a>
+        <a href="./" class="hover:text-emerald-700">WildObserve</a>
+        <a href="../mission.html" class="hover:text-emerald-700">Mission</a>
+        <a href="../blog.html" class="hover:text-emerald-700">Blog</a>
+        <a href="../contact.html" class="hover:text-emerald-700">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-gradient-to-br from-green-100 to-blue-100 px-6 py-14 text-center">
+      <div class="mx-auto max-w-3xl">
+        <p class="mb-3 text-sm font-semibold text-green-700"><a href="./" class="hover:underline">WildObserve™</a></p>
+        <h1 class="text-4xl font-bold leading-tight text-gray-900 md:text-5xl">Panduan Pengguna</h1>
+        <!-- guide languages -->
+        <nav class="mt-5 flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm" aria-label="Bahasa">
+          <a href="user_guide.html" hreflang="en" lang="en" class="text-emerald-700 hover:underline" data-guide-language>English</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.es.html" hreflang="es" lang="es" class="text-emerald-700 hover:underline" data-guide-language>Español</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.pt-BR.html" hreflang="pt-BR" lang="pt-BR" class="text-emerald-700 hover:underline" data-guide-language>Português (Brasil)</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.de.html" hreflang="de" lang="de" class="text-emerald-700 hover:underline" data-guide-language>Deutsch</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.fr.html" hreflang="fr" lang="fr" class="text-emerald-700 hover:underline" data-guide-language>Français</a>
+          <span aria-hidden="true">·</span>
+          <span class="font-semibold text-gray-900" aria-current="page">Bahasa Indonesia</span>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.vi.html" hreflang="vi" lang="vi" class="text-emerald-700 hover:underline" data-guide-language>Tiếng Việt</a>
+        </nav>
+        <script>
+          // Keep the place in the guide when switching languages: the anchors are the same.
+          document.querySelectorAll('[data-guide-language]').forEach((a) =>
+            a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }));
+        </script>
+        <!-- /guide languages -->
+      </div>
+    </section>
+
+    <article class="mx-auto max-w-3xl px-6 py-14 leading-7 text-slate-700">
+      <aside class="rounded-2xl border border-sky-100 bg-sky-50 px-6 py-5">
+        <h2 class="text-lg font-semibold text-sky-950">Mulai cepat</h2>
+        <ol class="mt-3 list-decimal space-y-1 pl-6 text-sky-950/80">
+          <li><a href="#install" class="underline">Pasang WildObserve™</a> dan buat akun Anda.</li>
+          <li><a href="#projects" class="underline">Buat proyek</a> dan tambahkan folder yang berisi gambar kamera jebak Anda.</li>
+          <li>Klik <b>Proses</b>, dan AI <a href="#processing" class="underline">menemukan hewan, orang, dan kendaraan</a>, lalu menyarankan spesies.</li>
+          <li><a href="#reviewing" class="underline">Tinjau setiap gambar</a>: konfirmasi atau koreksi kotak dan spesiesnya, lalu <b>Simpan &amp; berikutnya</b>.</li>
+          <li><a href="#exporting" class="underline">Ekspor</a> data yang sudah ditinjau untuk dianalisis atau dibagikan.</li>
+        </ol>
+        <p class="mt-3 text-sky-950/80">Belum punya gambar? Coba <a href="#sample" class="underline">proyek contoh</a> dulu. Sudah melabeli gambar di alat lain? <a href="#import-labels" class="underline">Impor label itu</a>.</p>
+        <p class="mt-3 text-sky-950/80">Semuanya berlangsung di komputer Anda. Gambar Anda, metadatanya, dan anotasi Anda tetap di sana. Bingung? Klik <a href="#ask" class="underline">Tanya</a> di header, lalu bertanyalah dengan kata-kata Anda sendiri.</p>
+      </aside>
+
+      <nav class="mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-5" aria-label="Daftar isi">
+        <h2 class="text-lg font-semibold text-slate-900">Daftar isi</h2>
+        <ol class="mt-3 list-decimal gap-x-8 space-y-1 pl-6 text-sm sm:columns-2">
+          <li><a href="#install" class="text-emerald-700 hover:underline">Memasang dan masuk</a></li>
+          <li><a href="#projects" class="text-emerald-700 hover:underline">Proyek dan folder gambar</a></li>
+          <li><a href="#processing" class="text-emerald-700 hover:underline">Memproses gambar</a></li>
+          <li><a href="#deployments" class="text-emerald-700 hover:underline">Pemasangan dan peristiwa tangkapan</a></li>
+          <li><a href="#reviewing" class="text-emerald-700 hover:underline">Meninjau gambar</a></li>
+          <li><a href="#faster" class="text-emerald-700 hover:underline">Meninjau lebih cepat</a></li>
+          <li><a href="#fixed-objects" class="text-emerald-700 hover:underline">Objek tetap</a></li>
+          <li><a href="#models" class="text-emerald-700 hover:underline">Model AI</a></li>
+          <li><a href="#animals" class="text-emerald-700 hover:underline">Individu, tanda yang diwarnai, dan cabang ranggah</a></li>
+          <li><a href="#dashboard" class="text-emerald-700 hover:underline">Dasbor dan sesi berwaktu</a></li>
+          <li><a href="#occupancy" class="text-emerald-700 hover:underline">Okupansi dan kelimpahan</a></li>
+          <li><a href="#exporting" class="text-emerald-700 hover:underline">Mengekspor data Anda</a></li>
+          <li><a href="#background" class="text-emerald-700 hover:underline">Folder pantauan, aturan, dan peringatan</a></li>
+          <li><a href="#sharing" class="text-emerald-700 hover:underline">Proyek bersama</a></li>
+          <li><a href="#people" class="text-emerald-700 hover:underline">Pengguna, lisensi, dan pengaturan</a></li>
+          <li><a href="#shortcuts" class="text-emerald-700 hover:underline">Pintasan keyboard</a></li>
+          <li><a href="#ask" class="text-emerald-700 hover:underline">Tanya</a></li>
+          <li><a href="#troubleshooting" class="text-emerald-700 hover:underline">Pemecahan masalah</a></li>
+        </ol>
+        <p class="mt-3 text-sm"><a href="#privacy" class="text-emerald-700 hover:underline">Privasi Anda</a></p>
+      </nav>
+
+      <p class="mt-8">Beberapa fitur tersedia di paket berbayar, dan di sini ditandai dengan paket yang mencakupnya. Selebihnya ada di paket gratis Community. Lihat <a href="plans.html" class="font-semibold text-emerald-700 underline">Paket</a> untuk mengetahui isi setiap paket. Untuk memakai paket berbayar, masukkan kunci lisensinya (<a href="#licenses" class="text-emerald-700 underline">Lisensi</a>).</p>
+      <p class="mt-4">Video singkat tentang langkah-langkah utama juga ada di YouTube, dalam daftar putar <a href="https://www.youtube.com/playlist?list=PLSHbm1lb9jpg" class="font-semibold text-emerald-700 underline">WildObserve Instructions</a>.</p>
+      <p class="mt-4">Panduan ini menyebut menu di Mac. Di Windows dan Linux, item yang sama ada di jendela: <b>Proyek</b> di kiri atas, <b>Model</b> bersama tombol-tombol di header, <b>Tentang</b> di kanan atas, dan <b>Lisensi</b> di menu di bawah nama Anda.</p>
+
+      <!-- 1 -->
+      <h2 id="install" class="mt-12 text-2xl font-semibold text-slate-900">1. Memasang dan masuk</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Yang Anda butuhkan</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> Apple silicon (M1 atau yang lebih baru) dan macOS 14 atau yang lebih baru.</li>
+        <li><b>Windows:</b> Windows 10 atau yang lebih baru, pada prosesor Intel atau AMD 64-bit, dari Microsoft Store. WildObserve™ memproses gambar dengan prosesor.</li>
+        <li><b>Linux:</b> Ubuntu 22.04 atau yang lebih baru, pada prosesor Intel atau AMD 64-bit (x86_64). WildObserve™ memakai kartu grafis NVIDIA jika komputer memilikinya dan sudah <a href="#nvidia" class="text-emerald-700 underline">disiapkan</a>, dan prosesor jika tidak, yang lebih lambat.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ memproses gambar berapa pun jumlahnya di setiap paket; kecepatannya bergantung pada komputer Anda.</p>
+      <p class="mt-4">Dengan mengunduh, memasang, atau memakai WildObserve™, Anda menyetujui <a href="terms.html" class="text-emerald-700 underline">Ketentuan Layanan</a> dan <a href="privacy.html" class="text-emerald-700 underline">Kebijakan Privasi</a>.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Memasang di Mac</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Unduh WildObserve™ dari <a href="./" class="text-emerald-700 underline">halaman WildObserve™</a> (<b>Download for Mac</b>).</li>
+        <li>Buka berkas <code class="rounded bg-slate-100 px-1">WildObserve.dmg</code> yang diunduh, lalu seret WildObserve ke folder Applications Anda.</li>
+        <li>Buka WildObserve dari Applications. Peluncuran pertama lebih lama karena WildObserve menyiapkan model AI untuk Mac Anda.</li>
+      </ol>
+      <p class="mt-4">Untuk memperbarui, WildObserve™ memberi tahu Anda saat versi baru keluar (di Tentang). Unduh dengan cara yang sama, lalu seret ke Applications untuk menggantikan versi lama. Akun dan proyek Anda tetap tersimpan. Jika macOS mengatakan WildObserve sedang dipakai, keluar dulu dari aplikasi itu: lihat <a href="#troubleshooting" class="text-emerald-700 underline">Pemecahan masalah</a>.</p>
+
+      <h3 id="windows" class="mt-8 text-lg font-semibold text-slate-900">Memasang di Windows</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Pasang WildObserve™ dari <a href="https://apps.microsoft.com/detail/9nlwg3wvnzbk?hl=en-US&amp;gl=US" class="text-emerald-700 underline">Microsoft Store</a>.</li>
+        <li>Buka WildObserve dari menu Start.</li>
+      </ol>
+      <p class="mt-4">Microsoft Store menjaga WildObserve™ tetap terbaru. Akun, lisensi, dan daftar proyek Anda disimpan di folder <code class="rounded bg-slate-100 px-1">WildObserve</code> di folder pengguna Anda, jadi tetap ada meskipun aplikasinya dicopot.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Memasang di Linux</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Unduh WildObserve™ dari <a href="./" class="text-emerald-700 underline">halaman WildObserve™</a> (<b>Download for Linux</b>). Anda mendapatkan <code class="rounded bg-slate-100 px-1">WildObserve-amd64.deb</code>.</li>
+        <li>Buka terminal di folder tempat Anda mengunduhnya (biasanya Downloads), lalu pasang dengan perintah di bawah. apt juga memasang yang dibutuhkan WildObserve, seperti GTK dan WebKitGTK.
+          <pre class="mt-3 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>sudo apt install ./WildObserve-amd64.deb</code></pre>
+        </li>
+        <li>Buka WildObserve dari menu aplikasi, atau jalankan <code class="rounded bg-slate-100 px-1">wildobserve</code> di terminal.</li>
+      </ol>
+      <p class="mt-4">Untuk memperbarui, WildObserve™ memberi tahu Anda saat versi baru keluar (di Tentang). Tutup WildObserve, unduh versi baru, lalu pasang dengan perintah yang sama; versi baru menggantikan yang lama. Untuk menghapus WildObserve, jalankan <code class="rounded bg-slate-100 px-1">sudo apt remove wildobserve</code>. Dalam kedua kasus, akun dan proyek Anda tetap tersimpan.</p>
+
+      <h3 id="nvidia" class="mt-8 text-lg font-semibold text-slate-900">Memakai kartu grafis NVIDIA di Linux</h3>
+      <p class="mt-4">Dengan kartu grafis NVIDIA, WildObserve™ memproses gambar beberapa kali lebih cepat daripada dengan prosesor saja. Ini membutuhkan driver NVIDIA versi 580 atau yang lebih baru, serta pustaka CUDA 13 dan cuDNN 9 dari NVIDIA (sekitar 2 GB), yang tidak disertakan dengan WildObserve. Di Ubuntu 22.04, perintah ini memasang pustaka tersebut dari repositori apt NVIDIA, tanpa menyentuh driver Anda:</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i cuda-keyring_1.1-1_all.deb
+# Take only these libraries from NVIDIA's repository, never its drivers:
+printf 'Package: *\nPin: origin developer.download.nvidia.com\nPin-Priority: 100\n' \
+  | sudo tee /etc/apt/preferences.d/nvidia-cuda-libraries-only
+sudo apt update
+sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 libcudnn9-cuda-13</code></pre>
+      <p class="mt-4">Di Ubuntu 24.04, tulis <code class="rounded bg-slate-100 px-1">ubuntu2404</code>, bukan <code class="rounded bg-slate-100 px-1">ubuntu2204</code>, di baris pertama. Nyalakan ulang jika driver Anda diperbarui. Selama gambar diproses, header menyebutkan perangkat pemrosesnya: <b>CUDA</b> adalah kartu grafis, dan <b>CPU</b> adalah prosesor. Jika tertulis CPU, log WildObserve menjelaskan alasannya (<code class="rounded bg-slate-100 px-1">~/.local/state/WildObserve/logs/wildobserve.log</code>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Akun Anda</h3>
+      <p class="mt-4">Saat pertama kali membuka WildObserve™, Anda membuat akun administrator: nama, alamat email, dan kata sandi Anda, lalu <b>Buat akun dan masuk</b>. Atau pilih <b>Siapkan dengan Google</b> untuk memakai akun Google Anda. Administrator kemudian dapat menambahkan orang lain yang memakai WildObserve™ di komputer itu (<a href="#people" class="text-emerald-700 underline">Pengguna</a>).</p>
+      <p class="mt-4">Setelah itu, masuk dengan alamat email dan kata sandi Anda, atau dengan <b>Masuk dengan Google</b>. Centang <b>Tetap masuk di komputer ini</b> agar tidak perlu masuk lagi lain kali. Jika Anda lupa kata sandi, klik <b>Lupa kata sandi?</b> di layar masuk.</p>
+
+      <!-- 2 -->
+      <h2 id="projects" class="mt-12 text-2xl font-semibold text-slate-900">2. Proyek dan folder gambar</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/your_first_project.jpg" aria-label="Video: setting up your first project and processing its images">
+        <source src="../images/videos/your_first_project.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Proyek adalah folder yang menyimpan peninjauan, hasil, dan pengaturan untuk sekumpulan gambar kamera jebak, misalnya sebuah survei atau studi. Gambar Anda tetap di tempatnya: WildObserve™ membacanya di tempat, dan tidak pernah menyalin, memindahkan, atau mengubahnya.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Membuat proyek</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Di bilah menu, pilih <b>Proyek &gt; Proyek…</b> (di Windows dan Linux, klik <b>Proyek</b> di kiri atas), lalu <b>Proyek baru…</b> (pertama kali, WildObserve™ dimulai di sini, dan juga menawarkan <a href="#sample" class="text-emerald-700 underline">proyek contoh</a>).</li>
+        <li>Beri nama, dan pilih tempat menyimpannya (<b>Simpan di</b>).</li>
+        <li>Di bawah <b>Folder gambar</b>, klik <b>Tambah folder…</b> dan pilih folder gambar. Subfolder ikut disertakan, dan setiap folder gambar menjadi satu <a href="#deployments" class="text-emerald-700 underline">pemasangan</a>. Anda dapat menambahkan folder lain nanti.</li>
+        <li>Klik <b>Buat proyek</b>. WildObserve™ menemukan gambar, membaca waktu pengambilan dan detail kameranya, lalu mengelompokkannya menjadi peristiwa tangkapan.</li>
+      </ol>
+      <p class="mt-4">Header jendela menampilkan nama proyek dan jumlah gambarnya, berapa yang sudah diproses, dan berapa yang sudah ditinjau.</p>
+
+      <h3 id="sample" class="mt-8 text-lg font-semibold text-slate-900">Proyek contoh</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/sample_project.jpg" aria-label="Video: trying the sample project">
+        <source src="../images/videos/sample_project.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Untuk mencoba WildObserve™ sebelum memakai gambar Anda sendiri, klik <b>Coba proyek contoh</b>: <b>Proyek baru…</b> menawarkannya pertama kali, dan setelah itu tersedia sebagai tombol <b>Proyek contoh</b> di <b>Proyek &gt; Proyek…</b>. Tombol ini membuat proyek berisi 247 foto dari 10 kamera Snapshot Safari di Afrika Selatan, dengan label dari manusia untuk sekitar separuhnya, yang dimasukkan seperti label dari alat lain (<a href="#import-labels" class="text-emerald-700 underline">Mengimpor label</a>). Pemrosesan dimulai dengan sendirinya, dan tidak membutuhkan internet. Selama berjalan, foto kosong dan foto yang labelnya jelas disimpan sebagai sudah ditinjau, atas nama <b>imported</b>; sisanya untuk Anda tinjau, seperti foto Anda sendiri.</p>
+      <p class="mt-4">Mengklik <b>Proyek contoh</b> lagi membuka proyek yang sama. Proyek ini tidak dihitung dalam sepuluh proyek Community yang memiliki <a href="#models" class="text-emerald-700 underline">Model Proyek</a>, selama hanya memuat fotonya sendiri. Menghapusnya (<b>Hapus…</b> di <b>Proyek</b>) juga menghapus fotonya, karena foto itu datang bersama WildObserve™; klik <b>Proyek contoh</b> untuk proyek baru. Foto dan labelnya milik Snapshot Safari (Pardo et al. 2021), di bawah lisensi CDLA-Permissive-1.0; <b>Tentang</b> mencantumkan sumbernya.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Berganti proyek</h3>
+      <p class="mt-4"><b>Proyek &gt; Proyek…</b> menampilkan daftar proyek Anda. Klik <b>Buka</b> untuk beralih ke salah satunya. <b>Buka folder proyek…</b> membuka proyek yang tidak ada di daftar, misalnya proyek yang disalin dari komputer lain. <b>Hapus dari daftar</b> mengeluarkan proyek dari daftar; foldernya, dan semua isinya, tetap ada.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Folder gambar</h3>
+      <p class="mt-4">Klik <b>Gambar</b> di header untuk mengelola folder proyek:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Tambah folder…</b> menambahkan folder gambar lain. Folder di dalam salah satu folder gambar proyek tidak ditambahkan lagi: WildObserve™ mencari gambar baru di folder gambar tempat folder itu berada.</li>
+        <li><b>Cari gambar baru</b> menambahkan gambar yang dimasukkan ke folder sejak folder itu ditambahkan. (Di paket Lab dan Organization, folder dapat <a href="#background" class="text-emerald-700 underline">dipantau</a>, sehingga gambar baru ditambahkan dengan sendirinya.)</li>
+        <li><b>Menyalin dari drive</b> (Lab dan Organization): sebutkan nama kartu kamera atau drive, dan setiap kali terpasang, gambar barunya disalin ke folder gambar lalu diproses. Lihat <a href="#drives" class="text-emerald-700 underline">Menyalin dari drive</a>.</li>
+        <li><b>Pemasangan…</b> di samping folder yang memiliki subfolder (tombol yang berbeda dari <b>Pemasangan</b> di header, yang mengubah detail setiap pemasangan) menyatakan susunan subfoldernya: tingkat mana yang memuat masa satu kamera di satu tempat, dan tingkat mana yang menamai tempat dan kamera. Kartu memori di folder di bawah sebuah pemasangan bergabung dengannya. Klik <b>Terapkan</b>.</li>
+        <li><b>Dipindahkan?</b> muncul saat folder tidak dapat ditemukan, karena dipindahkan atau drive-nya tidak tersambung. Sambungkan drive itu, atau klik <b>Temukan…</b> dan arahkan ke tempat folder itu sekarang berada. Jika gambarnya disusun ulang saat dipindahkan (misalnya ke subfolder lain), WildObserve memberi tahu bahwa gambar itu tidak ada seperti sebelumnya dan menawarkan <b>Cari di …</b>: WildObserve menambahkan folder itu dan menemukan setiap gambar yang dipindahkan di mana pun di dalamnya berdasarkan isinya, beserta tinjauannya. Menambahkan folder tempat gambar itu sekarang berada dengan <b>Tambah folder…</b> memberi hasil yang sama.</li>
+        <li><b>Hapus…</b> mengeluarkan folder dari proyek, beserta gambarnya dan kotak serta sarannya, jika tidak ada gambarnya yang memiliki tinjauan: misalnya folder yang ditambahkan karena keliru, atau folder yang dikosongkan karena gambarnya ditemukan di tempat lain. Berkasnya tetap di tempatnya. Folder dengan gambar yang sudah ditinjau tetap ada, agar tinjauannya tidak hilang.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ membaca gambar <code class="rounded bg-slate-100 px-1">.jpg</code>, <code class="rounded bg-slate-100 px-1">.jpeg</code>, dan <code class="rounded bg-slate-100 px-1">.png</code>, serta <a href="#videos" class="text-emerald-700 underline">video</a> <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code>, <code class="rounded bg-slate-100 px-1">.m4v</code>, dan <code class="rounded bg-slate-100 px-1">.avi</code>. <b>Gambar</b> menyebutkan berapa banyak masing-masing jenis di sebuah folder.</p>
+      <p class="mt-4">Jika folder berada di iCloud Drive atau layanan cloud lain, jadikan tersedia luring dulu: gambar yang hanya ada daring diunduh saat WildObserve membacanya, yang lambat.</p>
+      <p class="mt-4"><b>Salinan gambar</b> (berkas yang sama di dua folder) dikenali lalu diproses, ditinjau, dan diekspor sekali saja. Salinannya adalah yang ditambahkan belakangan, atau yang namanya menyatakan bahwa itu salinan (<code class="rounded bg-slate-100 px-1">IMG_0001 2.JPG</code> atau <code class="rounded bg-slate-100 px-1">IMG_0001 copy.JPG</code> di samping <code class="rounded bg-slate-100 px-1">IMG_0001.JPG</code>). Salinan yang ditinjau sebelum WildObserve tahu bahwa itu salinan memberikan tinjauannya ke aslinya, jika aslinya belum punya. Salinan ada di daftar <b>Duplikat</b>, di menu <b>Tampilkan</b>. Untuk gambar yang diproses sebelum WildObserve memeriksa salinan, klik <b>Cari duplikat di antara … gambar yang diproses sebelumnya</b> di <b>Gambar</b>.</p>
+      <p id="file-labels" class="mt-4"><b>Label yang sudah ada di berkas.</b> Jika tag spesies ditulis ke berkas gambar Anda (misalnya <code class="rounded bg-slate-100 px-1">Species|Deer</code>), seperti yang ditulis digiKam, Lightroom, dan paket ct di R dan dibaca camtrapR, WildObserve™ membaca tag itu saat menambahkan gambar. Jika labelnya jelas (satu spesies, dan detektor menemukan hewan, atau kosong, dan detektor tidak menemukan apa pun), gambar disimpan sebagai sudah ditinjau dengan label itu, dan Model Proyek Anda belajar darinya seperti dari label Anda sendiri. Sisanya menunggu Anda, dengan isi berkasnya (<b>Di berkas: …</b>) di atas gambar. Semuanya ada di daftar <b>Berlabel di berkasnya</b>. Gambar yang ditambahkan sebelum versi 0.13.4 tidak dibaca lagi.</p>
+
+      <h3 id="import-labels" class="mt-8 text-lg font-semibold text-slate-900">Mengimpor label dari alat lain</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/import_labels.jpg" aria-label="Video: bringing in labels from Timelapse and Wildlife Insights">
+        <source src="../images/videos/import_labels.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Jika orang sudah melabeli gambar ini di alat lain, impor labelnya agar pekerjaan itu tidak diulang. WildObserve™ membaca:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Timelapse</b>: basis datanya, <code class="rounded bg-slate-100 px-1">TimelapseData.ddb</code> di folder gambar Anda, atau ekspor CSV-nya.</li>
+        <li><b>Camtrap DP</b>: berkas zip paketnya, atau <code class="rounded bg-slate-100 px-1">datapackage.json</code>, <code class="rounded bg-slate-100 px-1">media.csv</code>, dan <code class="rounded bg-slate-100 px-1">observations.csv</code> bersama-sama.</li>
+        <li><b>Wildlife Insights</b>: berkas zip unduhan proyek, atau <code class="rounded bg-slate-100 px-1">images.csv</code>-nya. Unduhan memuat label, bukan gambar, jadi gambarnya harus sudah ada di komputer Anda.</li>
+        <li><b>COCO Camera Traps</b>: berkas <code class="rounded bg-slate-100 px-1">.json</code>-nya.</li>
+        <li><b>MegaDetector</b>: berkas hasil <code class="rounded bg-slate-100 px-1">.json</code>-nya, dari MegaDetector sendiri, AddaxAI, atau EcoAssist. Kotaknya masuk sebagai kotak detektor, untuk Anda tinjau (lihat <a href="#import-megadetector" class="text-emerald-700 underline">Mengimpor hasil MegaDetector</a>).</li>
+      </ul>
+      <p class="mt-4">Selain kotak MegaDetector, hanya label yang diberikan manusia yang diimpor. Label yang diberikan model (misalnya computer vision Wildlife Insights) tidak disertakan, begitu pula gambar yang tidak dilabeli siapa pun.</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Tambahkan dulu gambarnya ke proyek (<b>Gambar</b>, <b>Tambah folder…</b>).</li>
+        <li>Di <b>Gambar</b>, klik <b>Impor label…</b> (hanya administrator), lalu <b>Pilih berkas…</b>.</li>
+        <li>WildObserve™ menemukan setiap gambar berlabel di antara gambar proyek menurut folder dan nama berkasnya, serta menurut waktu pengambilannya, lalu menyebutkan apa yang akan diimpor: berapa gambar berlabel yang ada di berkas dan berapa di antaranya ada di proyek ini, mana yang langsung disimpan, spesiesnya (menandai yang baru bagi daftar spesies Anda), dan apa yang tidak disertakan. Untuk berkas Timelapse, WildObserve juga menyebutkan field templat mana yang diambil untuk spesies, jumlahnya, gambar kosong, dan orang; jika tebakannya salah, ubah lalu klik <b>Baca lagi</b>.</li>
+        <li>Klik <b>Impor label untuk … gambar</b>.</li>
+      </ol>
+      <p class="mt-4">Kotak yang digambar di alat lain, dan gambar kosong, langsung disimpan sebagai sudah ditinjau, atas nama <b>imported</b>. Label untuk seluruh gambar, tanpa kotak, seperti di kebanyakan berkas Timelapse dan Wildlife Insights, menunggu pemrosesan, yang dimulai sendiri oleh impor (jika pemrosesan dijeda, lanjutkan untuk menyimpannya). Setelah detektor menemukan hewannya, setiap kotak mendapat spesies dan jumlah dari berkas, jika jelas yang mana. Jika tidak jelas (dua spesies dalam satu gambar, tidak ada hewan yang ditemukan pada ambang, atau jumlah yang tidak cocok dengan kotaknya), gambar menunggu Anda di <b>Tampilkan &gt; Diimpor: menunggu</b>, dengan label berkas dan alasan ia menunggu. Orang atau kendaraan yang ditemukan di samping hewan, misalnya seseorang yang berjalan dengan anjing, disimpan sebagai orang atau kendaraan. Model Proyek Anda belajar dari label impor seperti dari label Anda sendiri. Baca <a href="../blog_posts/202612_import_labels.html" class="text-emerald-700 underline">bagaimana label impor dapat melatih model untuk gambar Anda berikutnya</a>.</p>
+      <p class="mt-4">Gambar yang sudah ditinjau di sini tetap memakai tinjauannya. Jika berkas melabelinya secara berbeda (spesies lain, atau ada sesuatu padahal yang lain mengatakan tidak ada apa-apa), gambar itu tetap memakai labelnya dan masuk ke <b>Tampilkan &gt; Sumber berbeda</b>, dengan isi berkasnya. Putuskan mana yang benar, ubah kotaknya jika perlu, lalu simpan. Hal yang sama berlaku untuk gambar yang dilabeli berbeda oleh dua impor.</p>
+      <p class="mt-4"><b>Diimpor sebelumnya</b>, di jendela yang sama, mencantumkan setiap impor. <b>Tarik kembali…</b> membatalkan salah satunya: simpanannya yang belum diubah siapa pun sejak itu kembali ke peninjauan, dan labelnya yang masih menunggu dibuang. Tinjauan yang disimpan orang tetap seperti adanya.</p>
+
+      <h3 id="import-megadetector" class="mt-8 text-lg font-semibold text-slate-900">Mengimpor hasil MegaDetector</h3>
+      <p class="mt-4">Jika Anda sudah menjalankan MegaDetector pada gambar ini, sendiri atau di AddaxAI atau EcoAssist, impor berkas hasilnya agar detektor WildObserve™ tidak memeriksanya lagi. Pada survei besar, ini menghemat berhari-hari.</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Tambahkan gambarnya ke proyek (<b>Gambar</b>, <b>Tambah folder…</b>), lalu impor hasil MegaDetector sebelum memprosesnya: gambar yang sudah diproses tetap memakai kotak WildObserve™ sendiri.</li>
+        <li>Di <b>Gambar</b>, klik <b>Impor label…</b> (hanya administrator), lalu <b>Pilih berkas…</b>, dan pilih berkas <code class="rounded bg-slate-100 px-1">.json</code> MegaDetector.</li>
+        <li>WildObserve™ menemukan setiap gambar yang disebut berkas di antara gambar proyek, bahkan ketika MegaDetector dijalankan di komputer lain, dengan folder lain di atas gambarnya. WildObserve menyebutkan apa yang akan diimpor: berapa gambar yang mendapat kotak MegaDetector, dan berapa kotaknya (yang berskor 0,2 atau lebih); gambar tempat MegaDetector tidak menemukan apa pun; gambar yang hewannya berskor di bawah ambang peninjauan saja (turunkan ambang di peninjauan untuk melihatnya); dan gambar yang tidak dapat dibaca MegaDetector, yang akan diperiksa detektor WildObserve™ saat pemrosesan.</li>
+        <li>Klik <b>Impor kotak untuk … gambar</b>.</li>
+      </ol>
+      <p class="mt-4">Kotak MegaDetector menjadi deteksi gambar, seolah-olah WildObserve™ yang menemukannya. Tidak ada yang disimpan sebagai sudah ditinjau, dan pemrosesan tidak dimulai dengan sendirinya, sehingga proyek besar pun langsung siap ditinjau: peninjauan menyarankan spesies untuk setiap gambar saat Anda membukanya. Klik <b>Proses</b> di bagian atas jendela saat Anda menginginkan saran untuk semua gambar sekaligus, yang dibutuhkan aturan produksi, saran Dasbor, dan <b>Tampilkan &gt; Kasus batas</b>, <b>Spesies baru?</b>, serta <b>Untuk okupansi</b>. Untuk banyak gambar, ini memakan waktu lama. Gambar yang tidak dicakup berkas mendapat kotak dari detektor WildObserve™ saat Anda mengklik Proses. Objek tetap langsung dicari di antara kotak yang diimpor. Spesies di berkas (misalnya dari SpeciesNet di AddaxAI) tidak dibaca: WildObserve™ membuat sarannya sendiri.</p>
+      <p class="mt-4">Tidak seperti label dari alat lain, kotak MegaDetector tidak dapat ditarik kembali setelah diimpor. Selama belum ada gambar di sebuah folder yang ditinjau, menghapus folder itu di <b>Gambar</b> lalu menambahkannya lagi akan memulainya dari awal.</p>
+
+      <!-- 3 -->
+      <h2 id="processing" class="mt-12 text-2xl font-semibold text-slate-900">3. Memproses gambar</h2>
+      <!-- Section 2's video, from where processing starts (#t=67), with a poster of its own: it shares section 2's VideoObject. See CLAUDE.md. -->
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/process_images.jpg" aria-label="Video: processing images, from the video on setting up your first project">
+        <source src="../images/videos/your_first_project.mp4#t=67" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Klik <b>Proses … gambar</b> di header. Untuk setiap gambar, WildObserve™:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>menemukan hewan, orang, dan kendaraan dengan <b>MegaDetector</b>, lalu menggambar kotak di sekeliling masing-masing, dengan skor seberapa yakin ia;</li>
+        <li>menyarankan spesies untuk setiap hewan dengan <b>SpeciesNet</b>, dan dengan <a href="#models" class="text-emerald-700 underline">Model Proyek</a> Anda setelah model itu belajar dari label Anda.</li>
+      </ul>
+      <p class="mt-4">Header menampilkan kemajuan dan sisa waktu. <b>Jeda</b> berhenti setelah gambar yang sedang diproses. Untuk melanjutkan dari tempat berhentinya, klik <b>Lanjutkan</b>, atau setelah membuka WildObserve™ lagi, <b>Proses … gambar</b>. Anda dapat meninjau sementara pemrosesan berjalan.</p>
+      <p class="mt-4">Selama gambar diproses, Mac tidak tertidur. Di Windows dan Linux, menutup jendela akan keluar dari WildObserve dan menghentikan pemrosesan sampai Anda membukanya lagi, dan komputer tetap dapat tertidur. Untuk proses yang panjang, matikan mode tidur: di pengaturan daya Windows, atau di Linux, <b>Automatic Suspend</b> di Settings &gt; Power.</p>
+      <p class="mt-4">Pemrosesan memakai perangkat keras komputer Anda sendiri: perangkat keras AI pada Mac, prosesor di Windows, atau di Linux <a href="#nvidia" class="text-emerald-700 underline">kartu grafis NVIDIA</a> atau prosesor. Tidak ada yang dikirim ke mana pun.</p>
+
+      <h3 id="videos" class="mt-8 text-lg font-semibold text-slate-900">Video</h3>
+      <p class="mt-4">Banyak kamera jebak merekam video, sebagai ganti foto atau setelahnya. WildObserve™ menemukan video di folder gambar Anda seperti menemukan gambar, di setiap paket. Pemrosesan mengambil satu bingkai dari setiap detik video, dari tengah detik itu, jadi bukan bingkai pertama yang gelap yang direkam sebagian kamera. Video yang lebih dari 5 menit menghasilkan 300 bingkai, tersebar di sepanjang video. Setiap bingkai lalu menjadi gambar proyek: diproses, ditinjau, dan diekspor seperti gambar lain, dan dihitung di Dasbor, okupansi, aturan, dan peringatan. Folder pantauan dan penyalinan dari drive juga memasukkan video. Tombol di header menyebutkan berapa gambar yang akan berasal dari video, misalnya <b>Proses 1.240 gambar, 600 dari 20 video</b>.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Peninjauan.</b> Sebuah bingkai dinamai menurut videonya dan waktunya di video itu, misalnya <b>IMG_0001.MP4 · 0:03.5</b>. Klik <b>▶ Video</b> di samping nama untuk memutar video dari saat itu. Jendela WildObserve tidak memutar video <code class="rounded bg-slate-100 px-1">.avi</code>: klik <b>Show in Finder</b> (di Windows, <b>Show in File Explorer</b>; di Linux, <b>Show in Files</b>) lalu buka di pemutar video, seperti VLC.</li>
+        <li><b>Waktu pengambilan.</b> Waktu pengambilan sebuah bingkai adalah saat videonya dimulai, menurut jam kamera, ditambah waktu bingkai di video, sehingga bingkai-bingkai sebuah video masuk ke satu <a href="#capture-events" class="text-emerald-700 underline">peristiwa tangkapan</a>. Video yang tidak diberi tanggal oleh kamera memakai tanggal berkasnya, seperti gambar.</li>
+        <li><b>Salinan.</b> Video yang ada di dua folder dikenali dari isinya, dan bingkainya diambil sekali saja.</li>
+        <li><b>Ekspor.</b> Ekspor CSV menambahkan kolom <b>video</b> dan <b>video_time</b>, dan COCO serta JSON asal-usul menyebut video dan waktu setiap bingkai. Di Camtrap DP, setiap video adalah satu berkas media, dan hewan di bingkainya adalah pengamatannya, pada waktunya masing-masing.</li>
+        <li><b>Tempat bingkai disimpan.</b> Bingkai disimpan sebagai gambar JPEG di folder proyek (di <code class="rounded bg-slate-100 px-1">video_frames</code>), tidak pernah di samping video Anda, jadi proyek dengan banyak video memakan lebih banyak ruang. Menghapus folder gambar dari proyek juga menghapus bingkai videonya.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ membaca video dengan perangkat lunak komputer Anda sendiri, jadi video mana yang dapat dibacanya bergantung pada komputernya:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> video <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code>, dan <code class="rounded bg-slate-100 px-1">.m4v</code> (H.264, HEVC, atau Motion JPEG). Untuk <code class="rounded bg-slate-100 px-1">.avi</code>, hanya Motion JPEG, yang direkam banyak kamera lama dan murah; ubah <code class="rounded bg-slate-100 px-1">.avi</code> lainnya ke <code class="rounded bg-slate-100 px-1">.mp4</code> dulu.</li>
+        <li><b>Linux:</b> apa pun yang dibaca ffmpeg, yaitu hampir semua video. apt memasang ffmpeg bersama WildObserve; jika belum ada, jalankan <code class="rounded bg-slate-100 px-1">sudo apt install ffmpeg</code>.</li>
+        <li><b>Windows:</b> video <code class="rounded bg-slate-100 px-1">.avi</code> Motion JPEG. Untuk video lain, pasang ffmpeg untuk saat ini: di PowerShell, jalankan <code class="rounded bg-slate-100 px-1">winget install Gyan.FFmpeg</code>, lalu buka WildObserve lagi.</li>
+      </ul>
+      <p class="mt-4">Video yang tidak dapat dibaca tercantum di <b>Gambar</b>, masing-masing dengan alasannya. Setelah memasang ffmpeg, misalnya, klik <b>Coba lagi</b> di sana, dan pemrosesan mengambil bingkainya.</p>
+
+      <!-- 4 -->
+      <h2 id="deployments" class="mt-12 text-2xl font-semibold text-slate-900">4. Pemasangan dan peristiwa tangkapan</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Pemasangan</h3>
+      <p class="mt-4">Pemasangan adalah sebuah kamera di satu tempat selama suatu waktu: biasanya satu folder gambar, atau satu kartu memori. Klik <b>Pemasangan</b> di header untuk melihatnya, dan untuk masing-masing:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Nama</b> dan <b>Tempat</b>: pemasangan di tempat yang sama, seperti kartu memori berturut-turut dari satu kamera, memakai nama tempat yang sama.</li>
+        <li><b>Lintang</b> dan <b>Bujur</b>, dalam derajat desimal. <b>Gunakan GPS gambar</b> mengisinya dari gambar, jika kamera mencatatnya. Sebagian ekspor membutuhkannya.</li>
+        <li><b>Jam kamera</b>: selisih dari UTC yang dipakai jam kamera. Jika kamera diatur ke waktu yang salah, klik jamnya untuk mengoreksi: WildObserve menampilkan apa yang tertera di gambar pertama, Anda memasukkan kapan gambar itu benar-benar diambil, dan semua gambar pemasangan itu bergeser sebesar selisihnya. <b>Jamnya benar</b> membatalkan koreksi.</li>
+        <li><b>Dipasang, dilepas</b> (opsional): kapan kamera dipasang dan diambil. <a href="#occupancy" class="text-emerald-700 underline">Okupansi</a> menghitung hari-hari kamera berjalan sebelum gambar pertamanya dan setelah gambar terakhirnya. Jika dibiarkan kosong, gambar pertama dan terakhir dipakai sebagai gantinya.</li>
+        <li><b>Area pandang</b> (opsional): seberapa jauh kamera mendeteksi hewan (m), sudut yang dilihatnya (derajat), dan luasnya (m²). Jika dibiarkan kosong, luasnya adalah sektor yang dibentuk jarak dan sudut itu. <b>Gunakan untuk semua</b> memberi setiap pemasangan area pandang yang sama. <a href="#exporting" class="text-emerald-700 underline">Ekspor untuk paket ct di R</a> membutuhkan area pandang untuk model kelimpahan ct, dan ekspor Camtrap DP menyertakannya.</li>
+        <li><b>Kamera</b>: model dan nomor seri kamera, dari gambar.</li>
+      </ul>
+
+      <h3 id="capture-events" class="mt-8 text-lg font-semibold text-slate-900">Peristiwa tangkapan</h3>
+      <p class="mt-4">Kamera biasanya mengambil beberapa gambar setiap kali terpicu. WildObserve™ mengelompokkan gambar sebuah pemasangan yang diambil berdekatan menjadi satu <b>peristiwa tangkapan</b>: secara bawaan, gambar yang berjarak tidak lebih dari 60 detik. Ubah jaraknya di bagian atas <b>Pemasangan</b>. Di peninjauan, <a href="#filmstrip" class="text-emerald-700 underline">filmstrip</a> menampilkan gambar setiap peristiwa, serta memisahkan atau menggabungkan peristiwa yang dikelompokkan dengan salah.</p>
+      <p class="mt-4">Waktu pengambilan berasal dari data EXIF gambar. Gambar tanpa data itu memakai tanggal berkasnya, yang dapat berubah karena menyalin, mengunduh, atau menyinkronkan berkas. Jika peristiwa tangkapan tampak terlalu besar, lihat <a href="#troubleshooting" class="text-emerald-700 underline">Pemecahan masalah</a>.</p>
+
+      <h3 id="events-from-file" class="mt-8 text-lg font-semibold text-slate-900">Peristiwa tangkapan dan waktu dari berkas</h3>
+      <p class="mt-4">Sebagian gambar tidak memiliki waktu pengambilan sendiri: bingkai yang diambil program lain dari video, misalnya, tidak menyimpan data EXIF. Gambar itu memakai tanggal berkasnya, yang sering hanya berselang beberapa detik, sehingga banyak video menyatu menjadi satu peristiwa tangkapan yang panjang. Jika Anda mengetahui peristiwa atau waktu setiap gambar, administrator dapat memberikannya dari berkas: di <b>Pemasangan</b>, di bawah <b>Peristiwa tangkapan dan waktu dari berkas</b>, klik <b>Pilih berkas…</b> dan pilih berkas CSV.</p>
+      <p class="mt-4">Baris pertama berkas menamai kolomnya: satu yang menyebut gambar (<code class="rounded bg-slate-100 px-1">file</code>, <code class="rounded bg-slate-100 px-1">filename</code>, atau <code class="rounded bg-slate-100 px-1">path</code>), dan <code class="rounded bg-slate-100 px-1">event</code> (atau <code class="rounded bg-slate-100 px-1">video</code>, untuk bingkai dari video), <code class="rounded bg-slate-100 px-1">time</code>, atau keduanya (atau <code class="rounded bg-slate-100 px-1">date</code> dan <code class="rounded bg-slate-100 px-1">time</code>). <b>Selengkapnya tentang berkas</b>, di bawah bantuan bagian itu, mencantumkan isi setiap kolom dan semua nama lain yang dikenali; kolom lain diabaikan. Sebut setiap gambar dengan nama berkasnya atau, jika beberapa gambar memiliki nama yang sama (<code class="rounded bg-slate-100 px-1">IMG_0001.JPG</code> setiap kamera), dengan path-nya di folder gambar, misalnya <code class="rounded bg-slate-100 px-1">cam1/IMG_0001.JPG</code>. Path dari folder di atas folder gambar juga dapat dipakai, begitu pula path lengkap di komputer ini. Waktu dibaca seperti yang tertulis, menurut jam kamera; <code class="rounded bg-slate-100 px-1">2024-06-01 13:22:05</code> adalah yang terbaik. Tanggal dengan garis miring dibaca dengan hari lebih dulu atau bulan lebih dulu, sesuai yang ditunjukkan kolomnya, dan berkas ditolak jika tidak ada yang menunjukkan yang mana.</p>
+      <p class="mt-4">Untuk memulai dari daftar milik proyek, klik <b>Simpan daftar gambar…</b> (di browser, <b>Unduh daftar gambar</b>): berkas CSV dengan satu baris untuk setiap gambar, path-nya di folder gambar, serta peristiwa dari berkas dan waktu pengambilannya jika ada. Isi kolom <code class="rounded bg-slate-100 px-1">event</code> atau <code class="rounded bg-slate-100 px-1">time</code>, di spreadsheet atau dengan menggabungkan tabel Anda sendiri dengannya menurut berkas (di R, misalnya), lalu pilih berkas itu. Waktu yang sudah dimiliki gambar tidak dihitung sebagai perubahan, jadi daftar yang dipilih apa adanya tidak mengubah apa pun.</p>
+      <p class="mt-4">WildObserve™ lebih dulu menyebutkan apa yang akan dilakukan berkas: kolom mana yang dibacanya, berapa gambar masuk ke berapa peristiwa, berapa yang mendapat waktu, dan baris mana yang tidak dapat dipakai (tidak ditemukan, menyebut berkas yang dimiliki lebih dari satu gambar, atau dengan waktu yang tidak dapat dibaca). Tidak ada yang berubah sampai Anda mengklik <b>Gunakan berkas ini</b>. Setiap peristiwa yang disebut berkas menjadi satu peristiwa di setiap pemasangan tempat gambarnya berada, dan tetap seperti itu ketika sisanya dikelompokkan menurut waktu lagi; gambar yang tidak disebut berkas dikelompokkan menurut waktu seperti biasa. Waktu menggantikan waktu gambar sendiri, sehingga peristiwa, <a href="#independent-records" class="text-emerald-700 underline">catatan independen</a>, okupansi, dan ekspor semuanya memakainya, dan koreksi jam kamera tetap berlaku. Di peninjauan, bilah peristiwa menampilkan nama dan berkas peristiwa, dan ekspor CSV menambahkan kolom <code class="rounded bg-slate-100 px-1">event_name</code> dan <code class="rounded bg-slate-100 px-1">taken_at_source</code>.</p>
+      <p class="mt-4">Berkas berikutnya memindahkan gambar yang disebutnya ke peristiwanya sendiri. Untuk membatalkan, <b>Kelompokkan menurut waktu lagi</b> melepaskan peristiwa dari semua berkas (peristiwa yang Anda pisah atau gabungkan sendiri tetap ada), dan <b>Gunakan waktu gambar sendiri</b> membaca lagi waktu setiap gambar sendiri.</p>
+
+      <h3 id="independent-records" class="mt-8 text-lg font-semibold text-slate-900">Catatan independen</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/independent_records.jpg" aria-label="Video: independent records, and exporting them">
+        <source src="../images/videos/independent_records.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Studi kelimpahan relatif dan pola aktivitas menghitung <b>catatan independen</b>, bukan gambar, agar hewan yang tetap berada di depan kamera, atau terus kembali ke sana, dihitung sekali. WildObserve™ mengelompokkan penampakan suatu spesies di sebuah pemasangan menjadi satu catatan selama jaraknya tidak lebih dari 30 menit, secara bawaan. Setiap penampakan dibandingkan dengan penampakan spesies itu sebelumnya di pemasangan tersebut (aturan yang disebut camtrapR "lastRecord"), sehingga sebuah catatan berlangsung selama spesies itu terus terlihat, dan catatan baru dimulai setelah 30 menit berlalu tanpanya. Ubah intervalnya di bagian atas <b>Pemasangan</b>, di bawah jarak peristiwa.</p>
+      <p class="mt-4">Catatan berasal dari gambar yang sudah ditinjau. <a href="#dashboard" class="text-emerald-700 underline">Dasbor</a> menghitung catatan setiap spesies, dan <a href="#exporting" class="text-emerald-700 underline">ekspor CSV</a> memberi setiap kotak nomor catatannya. Catatan tidak disimpan, jadi interval baru langsung mengubahnya.</p>
+
+      <!-- 5 -->
+      <h2 id="reviewing" class="mt-12 text-2xl font-semibold text-slate-900">5. Meninjau gambar</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/reviewing.jpg" aria-label="Video: reviewing images while your Project Model learns">
+        <source src="../images/videos/reviewing.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Layar peninjauan memiliki <b>panel filter</b> di kiri (menu daftar <b>Tampilkan</b>, filter, dan gambar di daftar), gambar di tengah dengan kotak dan spesiesnya, serta bilah dan filmstrip peristiwa tangkapan di bawahnya. Untuk memberi gambar lebih banyak ruang, sembunyikan panel filter dengan <b>‹</b> di kanan atasnya (<b>›</b> memunculkannya lagi), dan panel peristiwa tangkapan dengan <b>^</b> di ujung kanannya.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Daftar</h3>
+      <p class="mt-4">Setiap daftar menampilkan sekumpulan gambar. Daftar-daftar itu ada di menu <b>Tampilkan</b> di bagian atas panel filter; tombolnya menyebut daftar yang aktif, atau <b>Semua gambar</b> jika tidak ada yang aktif. Klik tombol itu, lalu centang daftar untuk mengaktifkannya, atau hapus centangnya untuk menonaktifkan. Setiap daftar menjelaskan isinya dalam beberapa kata; arahkan penunjuk ke atasnya untuk keterangan lebih lanjut. Menu mengelompokkannya di bawah <b>Perlu ditinjau</b> dan <b>Sudah ditinjau</b>, dengan <b>Tidak pasti</b>, <b>Berlabel di berkasnya</b>, <b>Diimpor</b>, <b>Sumber berbeda</b>, dan <b>Duplikat</b> di akhir (semuanya kecuali <b>Tidak pasti</b> hanya jika ada isinya). Jika beberapa aktif, Anda melihat gambar yang ada di semuanya: <b>Sudah ditinjau</b> dengan <b>Tidak pasti</b> menampilkan gambar yang sudah ditinjau dan ditandai tidak pasti. Daftar yang tidak dapat digabung dengan yang aktif (misalnya <b>Perlu ditinjau</b> dan <b>Sudah ditinjau</b>) diredupkan, dan mencentangnya menonaktifkan yang lain. <b>Semua gambar</b> menghapus centang setiap daftar, sehingga Anda melihat setiap gambar.</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-300 text-slate-900">
+            <tr><th class="py-2 pr-4 font-semibold">Daftar</th><th class="py-2 font-semibold">Isinya</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 align-top">
+            <tr><td class="py-2 pr-4 font-medium">Perlu ditinjau</td><td class="py-2">Setiap gambar yang belum ditinjau.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Ada deteksi</td><td class="py-2">Gambar yang perlu ditinjau dengan kotak pada ambang.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Mungkin kosong</td><td class="py-2">Gambar yang perlu ditinjau tanpa kotak pada ambang. Anda dapat <a href="#mark-empty" class="text-emerald-700 underline">menandainya kosong sekaligus</a>.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Orang &amp; kendaraan</td><td class="py-2">Gambar yang perlu ditinjau dengan orang atau kendaraan.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Kasus batas</td><td class="py-2">Gambar yang saran spesiesnya paling tidak yakin, kasus paling tipis lebih dulu.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Spesies baru?</td><td class="py-2">Gambar di mana SpeciesNet menyebut hewan yang belum dilabeli di proyek ini.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Untuk okupansi</td><td class="py-2">Gambar yang perlu ditinjau untuk survei okupansi, satu peristiwa tangkapan sekaligus, dalam urutan yang mengonfirmasi deteksi terbanyak dengan peninjauan paling sedikit (<a href="#for-occupancy" class="text-emerald-700 underline">Gambar mana yang ditinjau</a>).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Ditandai</td><td class="py-2">Gambar yang ditandai aturan produksi, masing-masing dengan alasannya (<a href="#rules" class="text-emerald-700 underline">Aturan</a>, di Lab dan Organization).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Diimpor: menunggu</td><td class="py-2">Gambar yang label impornya tidak dapat disimpan sendiri, masing-masing dengan label berkas dan alasan ia menunggu (<a href="#import-labels" class="text-emerald-700 underline">Mengimpor label</a>), hanya ditampilkan jika ada.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Sudah ditinjau</td><td class="py-2">Gambar yang sudah ditinjau.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Disimpan oleh aturan</td><td class="py-2">Gambar yang disimpan sendiri oleh aturan produksi (Lab dan Organization).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Tidak pasti</td><td class="py-2">Gambar yang ditandai tidak pasti oleh peninjau.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Lebih dari satu spesies</td><td class="py-2">Gambar dengan kotak dari dua spesies atau lebih: pada gambar yang sudah ditinjau, menurut kotak yang disimpan; pada gambar yang perlu ditinjau, menurut saran teratas untuk setiap kotak hewan pada ambang, tanpa kotak yang tidak disepakati SpeciesNet dan Model Proyek Anda.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Berlabel di berkasnya</td><td class="py-2">Gambar yang berkasnya membawa label spesies dari perangkat lunak lain (<a href="#file-labels" class="text-emerald-700 underline">Label yang sudah ada di berkas</a>), hanya ditampilkan jika ada.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Diimpor</td><td class="py-2">Gambar yang diberi label oleh impor dari alat lain, sudah disimpan atau menunggu, hanya ditampilkan jika ada.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Sumber berbeda</td><td class="py-2">Gambar yang dilabeli berbeda oleh berkas yang Anda impor dibandingkan label yang sudah ada, dengan isi berkasnya, hanya ditampilkan jika ada.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Duplikat</td><td class="py-2">Salinan gambar lain di proyek (hanya ditampilkan jika ada).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4">Di bawah tombol <b>Tampilkan</b>, <b>filter</b> mempersempit daftar mana pun ke satu tempat atau kamera, ke rentang tanggal (<b>Dari</b> dan <b>Hingga</b>, menurut jam kamera yang sudah dikoreksi), atau ke satu spesies. Jika spesies dipilih, <b>Dan spesies miripnya</b> menambahkan spesies yang mirip dengannya menurut label Anda (<a href="#look-alikes" class="text-emerald-700 underline">Label yang dibutuhkan setiap spesies</a>), karena kesalahan model yang yakin kebanyakan terjadi di antara spesies mirip. <b>Tampilkan kotak berskor ≥ …%</b> mengatur ambang: kotak yang kurang diyakini detektor daripada itu disembunyikan (50% di awal).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Kotak</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Pilih kotak</b> dengan mengkliknya, atau labelnya: kotak yang terlalu kecil untuk diklik dipilih lewat labelnya. Gambar dengan satu kotak hewan terbuka dengan kotak itu sudah terpilih.</li>
+        <li><b>Gambar kotak</b> dengan menyeret di atas gambar. Kotak itu mendapat kelas yang dipilih dengan tombol <b>1 · hewan</b>, <b>2 · orang</b>, dan <b>3 · kendaraan</b> (tombol <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>). Jika ada kotak terpilih, tombol-tombol itu mengubah kelasnya.</li>
+        <li><b>Pindahkan kotak</b> dengan menyeretnya, dan <b>ubah ukurannya</b> dengan menyeret sudut kotak yang terpilih. Sudut kotak kecil berada di luarnya, berjauhan, sehingga masing-masing dapat dipegang.</li>
+        <li><b>Hapus kotak</b> (<kbd>Delete</kbd>) menghapus kotak yang terpilih. <b>Hapus semua kotak</b> (<kbd>B</kbd> atau <kbd>0</kbd>) membuat gambar kosong.</li>
+        <li><b>Urungkan</b> (<kbd>⌘Z</kbd> di Mac, <kbd>Ctrl+Z</kbd> di Windows dan Linux) membatalkan perubahan terakhir, satu per satu. Jika tidak ada perubahan tersisa, ia membatalkan simpanan terakhir Anda, dan kembali ke gambar itu. <kbd>Esc</kbd> membatalkan semua perubahan gambar sekaligus. (Jika ada kotak terpilih, <kbd>Esc</kbd> pertama hanya membatalkan pilihannya.)</li>
+        <li><b>Perbesar</b> dengan tombol zoom, <kbd>+</kbd> dan <kbd>-</kbd>, dengan menggulir (roda mouse, atau dua jari di trackpad), atau dengan mencubit. Pembesaran terjadi di posisi penunjuk. Saat diperbesar, tahan spasi lalu seret, atau seret dengan roda mouse ditekan, untuk berpindah. <b>Paskan</b> menampilkan seluruh gambar.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Spesies</h3>
+      <p class="mt-4">Pilih kotak hewan untuk melihat <b>saran spesies</b> di bawah gambar, masing-masing dengan skor. Klik salah satu untuk memakainya. Sebuah tag menyebut asalnya:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>tanpa tag: <b>SpeciesNet</b>, model umum yang mengenal sekitar 2.500 spesies dan kelompok spesies;</li>
+        <li><b>proyek</b>: <a href="#models" class="text-emerald-700 underline">Model Proyek</a> Anda, yang mempelajari spesies proyek ini dari label Anda;</li>
+        <li><b>produksi</b>: <a href="#models" class="text-emerald-700 underline">model produksi</a> proyek ini, jika ada (Lab dan Organization).</li>
+      </ul>
+      <p class="mt-4">Jika model-model yakin, WildObserve™ mengisi spesiesnya untuk Anda, untuk dikonfirmasi atau diubah. Jika Model Proyek Anda dan SpeciesNet tidak sepakat, WildObserve tidak mengisi apa pun dan meminta Anda memilih. Anda juga dapat mengetik spesies di field spesies: field itu menawarkan nama-nama di <a href="#species-list" class="text-emerald-700 underline">Daftar spesies</a> proyek saat Anda mengetik, dan nama baru masuk ke daftar setelah disimpan. <b>Terapkan ke semua hewan</b> memberi setiap hewan di gambar spesies kotak yang terpilih, misalnya untuk sekawanan hewan.</p>
+      <p class="mt-4">Jika ada kotak terpilih, Anda juga dapat mencatat <b>jumlah</b> (satu kotak dapat mewakili satu kelompok), <b>jenis kelamin</b>, <b>tahap hidup</b>, dan <b>perilaku</b>-nya. <b>Catatan</b> berlaku untuk seluruh gambar. Semuanya diekspor.</p>
+
+      <h3 id="filmstrip" class="mt-8 text-lg font-semibold text-slate-900">Filmstrip</h3>
+      <p class="mt-4">Di bawah gambar yang sedang Anda tinjau, bilah <a href="#capture-events" class="text-emerald-700 underline">peristiwa tangkapan</a> menyebutkan peristiwa yang mana dan apa yang terlihat di dalamnya, dan <b>filmstrip</b> menampilkan gambar-gambarnya, dengan kotaknya. Klik sebuah bingkai, atau tekan <kbd>[</kbd> dan <kbd>]</kbd>, untuk membuka bingkai di sebelahnya. Bingkai yang tidak ada di daftar yang sedang Anda kerjakan juga terbuka; <kbd>←</kbd> kembali ke daftar. Jika WildObserve salah mengelompokkan gambar, <b>Pisah di sini</b> memulai peristiwa baru di gambar ini, dan <b>Gabung dengan sebelumnya</b> menggabungkan peristiwa ini dengan peristiwa sebelumnya. Di daftar gambar, garis yang lebih tebal menandai awal setiap peristiwa tangkapan, kecuali di <b>Kasus batas</b> dan <b>Spesies baru?</b>, yang berjalan gambar demi gambar.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Menyimpan</h3>
+      <p class="mt-4"><b>Simpan &amp; berikutnya</b> (<kbd>Enter</kbd>) menyimpan gambar sebagai sudah ditinjau dan membuka gambar berikutnya. Pada gambar yang sudah ditinjau, tombolnya adalah <b>Konfirmasi &amp; berikutnya</b>. <kbd>←</kbd> dan <kbd>→</kbd> berpindah antar gambar. Jika Anda mengubah gambar, berpindah akan menyimpannya, seperti Simpan &amp; berikutnya; jika tidak, gambar tetap seperti semula. Centang <b>Tidak pasti</b> (<kbd>U</kbd>) jika Anda tidak yakin: gambar disimpan, dicantumkan di Tidak pasti, dan tidak dipakai untuk melatih Model Proyek Anda.</p>
+
+      <!-- 6 -->
+      <h2 id="faster" class="mt-12 text-2xl font-semibold text-slate-900">6. Meninjau lebih cepat</h2>
+
+      <h3 id="species-list" class="mt-8 text-lg font-semibold text-slate-900">Daftar spesies dan tombol spesies</h3>
+      <p class="mt-4">Klik <b>Daftar spesies</b> di header untuk spesies yang ditawarkan saat Anda melabeli kotak. Setiap spesies yang disimpan pada sebuah kotak masuk ke daftar ini. Untuk menambahkan spesies lebih awal, ketik satu di <b>Tambah spesies</b> di bagian atas lalu klik <b>Tambah</b>, atau di bawah <b>Impor daftar</b>, pilih berkas CSV dengan satu spesies per baris: namanya, lalu jika mau nama ilmiah dan tombolnya, misalnya <code class="rounded bg-slate-100 px-1">Raccoon,Procyon lotor,R</code>.</p>
+      <p class="mt-4">Beri tombol untuk spesies yang umum: di peninjauan, menekannya menamai kotak yang terpilih, atau jika tidak ada yang terpilih, setiap kotak hewan di gambar. Tombol-tombol itu ditampilkan di bawah gambar sebagai pengingat.</p>
+
+      <h3 id="mark-empty" class="mt-8 text-lg font-semibold text-slate-900">Menandai gambar kosong sekaligus</h3>
+      <p class="mt-4">Di menu <b>Tampilkan</b>, centang <b>Mungkin kosong</b>, lalu klik <b>Tandai … sebagai kosong…</b>. WildObserve™ menyebutkan apa yang akan disimpan, dan seberapa yakin ia: berapa gambar yang tidak berisi temuan apa pun dari detektor, dan skor tertinggi di antara sisanya. Klik <b>Tandai kosong</b>. Jika <b>Lewati rentetan yang berkotak</b> dicentang, gambar dalam peristiwa tangkapan yang gambar lainnya memiliki kotak dibiarkan untuk Anda periksa, karena hewannya mungkin juga ada di sana, terlewat. <b>Urungkan</b> mengembalikan gambar-gambar itu ke peninjauan.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Menamai seluruh peristiwa tangkapan</h3>
+      <p class="mt-4">Jika Anda dapat melihat bahwa serangkaian gambar menunjukkan satu spesies, centang gambarnya di daftar (Shift-klik mencentang serangkaian). Field <b>Spesies</b> muncul di bawah daftar: ketik spesiesnya di sana, lalu klik <b>Namai peristiwanya…</b>. Seluruh peristiwa tangkapan dari setiap gambar yang dicentang dinamai, jadi satu gambar dari setiap peristiwa sudah cukup. WildObserve™ menyebutkan apa yang akan dilakukannya: berapa kotak hewan yang akan dinamai, di berapa gambar dan peristiwa tangkapan. WildObserve tidak mengubah gambar tanpa kotak hewan (untuk ditinjau satu per satu, karena hewannya mungkin ada di sana, terlewat) dan gambar yang sudah ditinjau, serta mencantumkan spesies yang lebih disukai saran sebagai gantinya. Konfirmasi, dan gambar-gambar itu disimpan sebagai sudah ditinjau. <b>Urungkan</b> mengembalikannya.</p>
+
+      <!-- 7 -->
+      <h2 id="fixed-objects" class="mt-12 text-2xl font-semibold text-slate-900">7. Objek tetap</h2>
+      <p class="mt-4">Batu, tunggul, atau dahan dapat tampak seperti hewan bagi detektor, gambar demi gambar. WildObserve™ menemukan tempat-tempat di mana detektor terus menemukan kotak di satu kamera, dalam 5 peristiwa tangkapan atau lebih pada 2 hari atau lebih, dan menanyakannya kepada Anda di <b>Pemasangan &gt; Objek tetap…</b>. Sebutkan mana yang objek tetap: kotaknya lalu disembunyikan, di gambar yang perlu ditinjau dan di gambar yang masih akan datang dari kamera itu, sehingga gambar-gambar itu dapat ditandai kosong. Tidak ada yang disembunyikan sampai seseorang menyatakannya, karena hewan yang beristirahat di satu tempat dapat tampak sama.</p>
+      <p class="mt-4">Untuk menandainya sendiri, pilih kotaknya di sebuah gambar lalu klik <b>Objek tetap</b>. Catatan di bawah gambar menyebutkan berapa kotak di tempat itu yang disembunyikan, dengan <b>Urungkan</b>. Gambar dengan kotak tersembunyi menyatakannya di atas gambar; klik untuk melihatnya. Ubah keputusan Anda kapan saja di <b>Objek tetap…</b>.</p>
+      <p class="mt-4">Cahaya dan bayangan menggeser kotak detektor di batu atau tunggul, sehingga sebagian kotak berikutnya di sana dapat meleset dari objek tetap dan tetap tampil. Di <b>Objek tetap…</b>, <b>Sembunyikan kotak yang tumpang tindih dengan objek tetap sebesar … atau lebih</b> mengatur seberapa besar sebuah kotak harus tumpang tindih dengan objek tetap agar disembunyikan: biasanya 80%, dapat dari 50% hingga 95%. Pengaturan yang lebih rendah menyembunyikan lebih banyak kotak, tetapi juga dapat menyembunyikan hewan yang berdiri di dekat objek itu.</p>
+
+      <!-- 8 -->
+      <h2 id="models" class="mt-12 text-2xl font-semibold text-slate-900">8. Model AI</h2>
+      <p class="mt-4">WildObserve™ memakai tiga jenis model untuk menyarankan spesies, ditambah MegaDetector untuk menemukan hewan, orang, dan kendaraan sejak awal.</p>
+
+      <h3 id="trust" class="mt-8 text-lg font-semibold text-slate-900">Seberapa jauh memercayai model</h3>
+      <p class="mt-4">Model membuat kesalahan. Model dapat salah menyebut spesies, dan MegaDetector dapat sama sekali melewatkan hewan, orang, atau kendaraan, sehingga gambar tampak kosong padahal tidak. Skor model menyatakan seberapa yakin ia, bukan bahwa ia benar. Meninjau sendiri setiap gambar adalah satu-satunya cara untuk memastikan data Anda.</p>
+      <p class="mt-4">Apa pun yang menyimpan atau menghitung gambar yang belum dilihat siapa pun menukar sebagian kepastian itu dengan waktu: menandai gambar <a href="#mark-empty" class="text-emerald-700 underline">Mungkin kosong</a> sebagai kosong, menamai seluruh peristiwa tangkapan, simpanan <a href="#rules" class="text-emerald-700 underline">aturan produksi</a>, dan <a href="#occupancy" class="text-emerald-700 underline">menghitung spesies sebagai terlihat pada gambar yang belum ditinjau</a>. Pakailah dengan menyadari hal itu, dan periksa sampel dari apa yang disimpannya. <a href="#how-the-models-did" class="text-emerald-700 underline">Kinerja model</a> menunjukkan seberapa sering peninjau mengoreksi model di proyek Anda.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">SpeciesNet</h3>
+      <p class="mt-4">Model spesies umum dari Google, sama untuk semua orang, di setiap paket. Sarannya tidak memiliki tag.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Model Proyek Anda</h3>
+      <p class="mt-4">Model milik setiap proyek, dilatih di komputer Anda dari kotak yang Anda labeli di proyek itu. Model ini mulai setelah Anda melabeli beberapa contoh dari masing-masing dua spesies, dan berlatih ulang sendiri saat Anda meninjau, sehingga terus mempelajari spesies, kamera, dan tempat Anda. Sarannya diberi tag <b>proyek</b>. Gambar yang ditandai tidak pasti, dan simpanan aturan produksi, tidak dipakai untuk melatihnya. Baca <a href="../blog_posts/202611_project_model.html" class="text-emerald-700 underline">cara Model Proyek belajar, dan seberapa baik kinerjanya</a>.</p>
+      <p class="mt-4">Di <b>Proyek &gt; Model…</b>, <b>Model Proyek Anda</b> menunjukkan apa yang diketahuinya. <b>Tingkatkan sekarang</b> langsung melatihnya ulang. <b>Versi…</b> mencantumkan setiap versi yang dilatihnya, dengan kinerja masing-masing pada label yang disisihkan dari pelatihannya, spesies mana yang ditemukannya, dan mana yang tertukar. <b>Gunakan versi ini</b> kembali ke versi sebelumnya, dan <b>Gunakan yang terbaru</b> kembali membiarkannya diperbarui. <b>Ekspor Model Proyek Anda</b> menyimpannya sebagai paket model.</p>
+      <p class="mt-4">Paket gratis Community mencakup Model Proyek di 10 proyek pertama yang melatihnya, dan paket berbayar mencakup berapa pun jumlahnya. Proyek lain tetap mendapat saran SpeciesNet, tetapi tidak memakai atau melatih modelnya sendiri. Untuk memberi ruang, buka <b>Proyek</b> dan klik <b>Hapus dari daftar</b> di samping salah satu dari 10 proyek itu. Foldernya, dan semua isinya, tetap ada. Saat lisensi berbayar berakhir, proyek di luar 10 proyek pertama tetap menyimpan model dan versinya, dan memakainya lagi dengan lisensi.</p>
+
+      <h3 id="look-alikes" class="mt-8 text-lg font-semibold text-slate-900">Label yang dibutuhkan setiap spesies</h3>
+      <p class="mt-4">Sebagian spesies tampak seperti spesies lain bagi model: dalam pandangan SpeciesNet, gambarnya berada di antara gambar spesies lain. Spesies mirip seperti itu membutuhkan lebih banyak label sebelum Model Proyek Anda mendekati kemampuan terbaiknya, dan kesalahan model yang yakin kebanyakan terjadi di antara spesies mirip. Dalam pengujian kami pada 28 proyek kamera jebak, spesies mirip membutuhkan sekitar 20 peristiwa tangkapan berlabel, sementara kebanyakan spesies lain mendekati kemampuan terbaiknya dalam 5.</p>
+      <p class="mt-4">Di <b>Proyek &gt; Model…</b>, <b>Label yang dibutuhkan setiap spesies</b> mencantumkan spesies yang sudah Anda labeli: peristiwa tangkapan dan tempat berlabel masing-masing, berapa banyak kecocokan terdekatnya di tempat lain yang merupakan spesies lain (<b>Tumpang tindih</b>), spesies apa yang <b>Mirip dengan</b>-nya, dan apa yang masih dibutuhkan labelnya, misalnya <b>Sekitar 12 lagi, di tempat lain</b>, atau <b>Cukup</b>. Sebuah spesies dinilai setelah memiliki 5 peristiwa tangkapan berlabel di 3 tempat atau lebih. Spesies itu dianggap mirip jika 40% atau lebih kecocokan terdekatnya adalah spesies lain, seperti dalam pengujian kami; agar lebih hati-hati, administrator dapat menurunkannya, hingga 10%. Fitur ini ada di setiap paket.</p>
+      <p class="mt-4">Spesies mirip muncul di dua tempat lain: <b>Dan spesies miripnya</b> pada filter spesies mencantumkan gambarnya bersama gambar spesies yang dipilih, dan <a href="#rules" class="text-emerald-700 underline">aturan produksi</a> membiarkan spesies yakin dari spesies mirip untuk ditinjau seseorang.</p>
+
+      <h3 id="how-the-models-did" class="mt-8 text-lg font-semibold text-slate-900">Kinerja model</h3>
+      <p class="mt-4">Di <b>Proyek &gt; Model…</b>, <b>Kinerja model</b> membandingkan model dengan apa yang disimpan peninjau Anda. Yang dihitung hanya gambar yang disimpan seseorang satu per satu: bukan yang ditandai Tidak pasti, dan bukan yang disimpan oleh aturan produksi, impor, label di berkasnya, atau penandaan atau penamaan massal. Jadi bagian ini menunjukkan seberapa banyak peninjau mengoreksi model, bukan seberapa akurat model: peninjau melihat kotak detektor lebih dulu dan hanya menambahkan hewan yang mereka perhatikan. Fitur ini ada di setiap paket.</p>
+      <p class="mt-4"><b>Detektor.</b> Pilih skor, dari 20% hingga 95% (dimulai dari ambang peninjauan). Untuk kotak MegaDetector dengan skor itu atau lebih, bagian ini menyebutkan berapa yang ditemukannya (dipertahankan seperti digambarnya, atau diubah ukurannya), berapa yang terlewat, dan berapa yang positif palsu, yaitu kotak yang tidak dipertahankan siapa pun, dengan presisi dan recall-nya. Kotak yang digambar seseorang di atas salah satu kotak detektor yang skornya terlalu rendah untuk ditampilkan dihitung sebagai kotak itu, sehingga skor yang lebih rendah menunjukkan apakah ambang yang lebih rendah akan menemukannya. <b>Terlewat, menurut spesies</b> menunjukkan hewan spesies mana yang paling sering terlewat.</p>
+      <p class="mt-4"><b>Saran spesies.</b> Untuk SpeciesNet, serta untuk Model Proyek Anda dan model produksi setelah sarannya tercatat, sebuah tabel mencantumkan kotak setiap spesies dan berapa yang disebut model dengan benar, benar tetapi kurang spesifik (keluarga tupai untuk tupai merah, yang bukan koreksi), atau dikoreksi, skornya saat benar dan saat dikoreksi, dan apa yang <b>Disebut sebagai</b> pada kotak yang dikoreksi peninjau. Tabel kedua menghitung hal yang sama menurut skor model, sehingga Anda dapat melihat seberapa sering sarannya yang berskor 90% atau lebih dikoreksi. Peninjauan baru mencatat saran Model Proyek dan model produksi sejak bagian ini ditambahkan, jadi kotak yang disimpan sebelumnya hanya dihitung untuk SpeciesNet. Nama yang tidak dapat dibandingkan, seperti nama buatan Anda sendiri yang tidak dikenal taksonomi SpeciesNet, hanya dihitung di <b>Kotak</b>.</p>
+      <p class="mt-4"><b>Validasi silang Model Proyek Anda.</b> Model Proyek belajar dari tinjauan yang sama ini, jadi menilainya dari tinjauan itu akan membuatnya tampak lebih baik. Sebagai gantinya, versi saat ini dinilai pada kotak yang tidak dipelajarinya, satu peristiwa tangkapan sekaligus: bagian kotak setiap spesies yang disebutnya dengan benar, seberapa sering ia benar saat menyebut spesies itu, dan spesies mana yang tertukar.</p>
+      <p class="mt-4"><b>Simpan sebagai CSV…</b> (<b>Unduh sebagai CSV</b> di browser) menyimpan setiap kotak dari gambar-gambar itu, satu baris per kotak: apa yang ditemukan detektor dan skornya, apa yang disimpan dan siapa yang menyimpannya, seberapa besar keduanya tumpang tindih, dan bagaimana hasil setiap saran spesies. Berkas ini tidak bergantung pada ambang: pilih ambang Anda sendiri dengan kolom <code class="rounded bg-slate-100 px-1">detector_confidence</code>.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Model produksi <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab dan Organization</span></h3>
+      <p class="mt-4">Model produksi adalah model yang diandalkan proyek saat tidak ada yang meninjau: <a href="#rules" class="text-emerald-700 underline">aturan produksi</a>, notifikasi, dan peringatan email mengikutinya. Tidak seperti Model Proyek Anda, model ini hanya berubah ketika administrator memilih model lain. Sarannya diberi tag <b>produksi</b>.</p>
+      <p class="mt-4">Model ini dapat berupa Model Proyek milik proyek itu sendiri, atau model yang diimpor sebagai paket model. Kami dapat melatih model untuk Anda dari seluruh kumpulan gambar berlabel Anda, diuji pada kamera yang belum pernah dilihatnya dan dikalibrasi agar skornya berarti seperti yang dinyatakannya (lihat <a href="plans.html" class="text-emerald-700 underline">Paket</a>). Untuk memakainya:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Di <b>Proyek &gt; Model…</b>, di bawah <b>Gudang model</b>, klik <b>Impor paket model…</b> dan pilih paketnya (berkas zip). WildObserve™ memeriksanya sebelum menambahkannya. Model yang diimpor tersedia untuk setiap proyek di komputer itu.</li>
+        <li>Di bawah <b>Model produksi proyek ini</b>, pilih model itu, sebutkan alasannya, lalu klik <b>Gunakan</b>. Setiap perubahan dicatat beserta siapa yang membuatnya dan alasannya.</li>
+      </ol>
+      <p class="mt-4">Saat model produksi berubah, WildObserve™ menilai gambar yang sudah diproses dengan model baru, dan aturan memeriksa lagi gambar yang masih perlu ditinjau. Gambar yang disimpan aturan dengan model produksi sebelumnya tetap memakai spesiesnya: <b>Kirim kembali untuk diperiksa lagi…</b> mengembalikannya ke peninjauan, agar diperiksa aturan dengan model saat ini.</p>
+
+      <!-- 9 -->
+      <h2 id="animals" class="mt-12 text-2xl font-semibold text-slate-900">9. Individu, tanda yang diwarnai, dan cabang ranggah</h2>
+      <p class="mt-4">Selain spesiesnya, seekor hewan dapat memiliki catatan lain: individu mana dia, tanda seperti lesi yang diwarnai di tubuhnya, dan cabang ranggahnya. Masing-masing nonaktif sampai Anda mengaktifkannya untuk suatu spesies di <b>Daftar spesies</b>, dan masing-masing ada di setiap paket.</p>
+
+      <h3 id="individuals" class="mt-8 text-lg font-semibold text-slate-900">Individu, untuk tangkap–tangkap ulang</h3>
+      <p class="mt-4">Menyatakan individu mana yang ditunjukkan setiap kotak memungkinkan survei memperkirakan berapa banyak hewan yang ada, dan kepadatannya. Ini berlaku untuk hewan yang dapat dibedakan orang dari tanda alaminya (bintik, belang, atau bekas luka), dan untuk hewan dengan penanda atau kalung, jika sebagian tidak bertanda (tanda–lihat ulang). Di Daftar spesies, pilih cara individu suatu spesies dibedakan, di bawah <b>Individu</b>: <b>Menurut tanda alami</b> atau <b>Menurut penanda</b>.</p>
+      <p class="mt-4">Di peninjauan, setelah seekor hewan diberi spesies itu, ia mendapat baris <b>Individu</b>. Pilih individu mana dari daftar, atau klik <b>Baru</b> untuk individu yang belum pernah terlihat: ia mendapat kode berikutnya (misalnya L03), yang dapat Anda ubah. <b>Bandingkan…</b> menempatkan hewan itu di samping foto setiap individu, sisi yang sama lebih dulu. <kbd>↑</kbd> dan <kbd>↓</kbd> menelusuri individu dan <kbd>←</kbd> dan <kbd>→</kbd> menelusuri foto satu individu. <b>Hewan yang sama</b> (<kbd>Enter</kbd>) memilih yang ditampilkan, dan <b>Individu baru</b> (<kbd>N</kbd>) menambahkan satu.</p>
+      <p class="mt-4">Sebutkan juga sisi hewan yang terlihat (kiri atau kanannya sendiri, depannya, atau belakangnya), karena kedua sisi banyak hewan tampak berbeda. Centang <b>Foto terbaik</b> untuk gambar terbaiknya, yang ditampilkan lebih dulu oleh Bandingkan dan daftar Individu. <b>Tidak dapat dipastikan</b> untuk hewan yang sisi pembedanya tidak terlihat, atau yang buram atau terlalu jauh. Untuk spesies yang dibedakan menurut penanda, <b>Tidak bertanda</b> untuk hewan tanpa penanda atau kalung. Kotak dengan individu memuat satu hewan, dan satu individu tidak dapat berada di dua kotak dalam satu gambar.</p>
+      <p class="mt-4"><b>Individu</b>, di header di samping Daftar spesies, mencantumkan individu setiap spesies, dengan foto terbaik, penampakan, dan tempatnya, serta kapan masing-masing pertama dan terakhir terlihat. Klik salah satu untuk mengubah kode, jenis kelamin, atau catatannya, untuk menghapusnya jika tidak ada kotak yang menunjukkannya, atau untuk menggabungkannya dengan individu lain yang ternyata hewan yang sama (<b>Hewan yang sama dengan…</b>).</p>
+      <p class="mt-4">Dua ekspor memakainya: <b>Riwayat tangkapan</b>, untuk secr di R, dan <b>Untuk Wildbook</b>, untuk mencocokkan individu di Wildbook (lihat <a href="#exporting" class="text-emerald-700 underline">Mengekspor data Anda</a>). Ekspor CSV memberikan individu setiap kotak, dan Camtrap DP <code class="rounded bg-slate-100 px-1">individualID</code>-nya.</p>
+
+      <h3 id="painted-marks" class="mt-8 text-lg font-semibold text-slate-900">Tanda yang diwarnai</h3>
+      <p class="mt-4">Untuk tanda yang Anda cari pada hewan, seperti lesi atau luka. Di Daftar spesies, tambahkan setiap tanda di bawah <b>Tanda untuk diwarnai</b>, dengan nama dan warna, lalu centang <b>Warnai tanda</b> di samping spesiesnya. Di peninjauan, hewannya mendapat baris <b>Tanda</b>. Pilih satu, klik <b>Warnai</b>, pilih tanda (tombol <kbd>1</kbd> hingga <kbd>9</kbd>, sesuai urutan daftar), lalu seret di atas hewan untuk mewarnainya. Warna tetap berada di dalam kotak hewan, dan mewarnai satu tanda di atas tanda lain menggantikannya. <b>Penghapus</b> (<kbd>E</kbd>) menghapus warna, dan <kbd>,</kbd> serta <kbd>.</kbd> memperkecil dan memperbesar kuas (perbesar gambar untuk mewarnai lebih halus). Hapus centang <b>Tampilkan warna</b> (<kbd>H</kbd>) untuk melihat apa yang ada di bawahnya. <b>Urungkan goresan</b> (<kbd>Backspace</kbd>) membatalkan goresan terakhir.</p>
+      <p class="mt-4">Mewarnai menyatakan bahwa hewan itu sudah diperiksa. Untuk hewan tanpa satu pun tanda, klik <b>Tidak ada</b> (<kbd>N</kbd>). Untuk hewan yang tidak dapat diperiksa (membelakangi, buram, atau terpotong), klik <b>Tidak dapat dipastikan</b> (<kbd>C</kbd>): tanda yang dapat Anda lihat tetap dihitung jika diwarnai. <kbd>Tab</kbd> pindah ke hewan berikutnya untuk diwarnai, dan <kbd>Esc</kbd> berhenti mewarnai.</p>
+      <p class="mt-4">Ekspor CSV menyebutkan apakah setiap hewan memiliki setiap tanda dan berapa piksel yang ditutupinya, dan ekspor COCO membawa warnanya sebagai mask. Ekspor <b>Tanda yang diwarnai</b> memuat setiap hewan yang sudah diperiksa, dipotong dari gambarnya dalam ukuran penuh, dengan mask warnanya, untuk melatih model menemukan tanda-tanda itu.</p>
+
+      <h3 id="antler-points" class="mt-8 text-lg font-semibold text-slate-900">Cabang ranggah</h3>
+      <p class="mt-4">Centang <b>Cabang ranggah</b> di samping suatu spesies, seperti karibu, di Daftar spesies. Di peninjauan, hewannya mendapat baris <b>Ranggah</b>. Pilih satu, klik <b>Hitung cabang</b>, lalu klik ujung setiap cabang di gambar, satu ranggah sekaligus: <b>Kiri</b> (<kbd>L</kbd>) dan <b>Kanan</b> (<kbd>R</kbd>) adalah kiri dan kanan hewan itu sendiri. Klik sebuah cabang lagi untuk menghapusnya, atau tekan <kbd>Backspace</kbd> untuk menghapus yang terakhir. Tandai sebuah sisi <b>Tersembunyi</b> jika tidak dapat dihitung sepenuhnya (membelakangi, di luar gambar, atau terlalu buram): cabang yang Anda klik di sisi itu dihitung sebagai jumlah minimum. <b>Tidak ada</b> berarti tidak ada ranggah di sisi itu, dan <b>Beludru</b> berarti ranggahnya masih tumbuh. Baris itu menjumlahkan cabangnya. <kbd>Tab</kbd> pindah ke hewan berikutnya untuk dihitung, dan <kbd>Esc</kbd> berhenti menghitung.</p>
+      <p class="mt-4">Ekspor CSV memberikan cabang setiap hewan, kiri, kanan, dan totalnya. Ekspor <b>Cabang ranggah</b> memuat setiap hewan yang dipotong dari gambarnya dalam ukuran penuh, dengan cabangnya, untuk melatih model menghitungnya atau membandingkan hitungan dua orang.</p>
+
+      <!-- 10 -->
+      <h2 id="dashboard" class="mt-12 text-2xl font-semibold text-slate-900">10. Dasbor dan sesi berwaktu</h2>
+      <p class="mt-4">Klik <b>Dasbor</b> di header untuk kemajuan proyek: isi gambar, spesies yang ditemukan di gambar yang sudah ditinjau (dengan gambar, kotak, peristiwa tangkapan, <a href="#independent-records" class="text-emerald-700 underline">catatan independen</a>, dan pemasangannya), dan kemajuan setiap pemasangan. Klik sebuah spesies untuk mencantumkan gambarnya. <b>Okupansi</b> membuka <a href="#occupancy" class="text-emerald-700 underline">okupansi dan kelimpahan</a>.</p>
+      <p class="mt-4">Untuk mengukur waktu peninjauan Anda, klik <b>Mulai sesi berwaktu</b>, tinjau seperti biasa, lalu hentikan setelah selesai. Jam sesi ada di header, dengan <b>Jeda</b>, <b>Lanjutkan</b>, dan <b>Hentikan</b>. Dasbor mencantumkan setiap sesi dengan berapa peristiwa tangkapan yang Anda tinjau, dan berapa banyak per jam.</p>
+
+      <!-- 11 -->
+      <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">11. Okupansi dan kelimpahan</h2>
+      <p class="mt-4">Dari gambar yang sudah ditinjau, WildObserve™ memperkirakan <b>okupansi</b> setiap spesies: bagian lokasi yang dipakainya, dengan memperhitungkan saat-saat ia ada di sana tetapi tidak terlihat kamera (MacKenzie et al. 2002). WildObserve juga memperkirakan <b>kelimpahan</b> dengan model Royle–Nichols (Royle &amp; Nichols 2003): rata-rata jumlah hewan per lokasi yang dapat terlihat, indeks relatif yang bertumpu pada asumsi model. Model disesuaikan di komputer Anda, dengan cara paket unmarked di R menyesuaikannya (Fiske &amp; Chandler 2011). Klik <b>Dasbor</b>, lalu <b>Okupansi</b>. Fitur ini ada di setiap paket.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Yang dibutuhkan</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Waktu pengambilan</b>, dari gambar, agar setiap deteksi masuk ke minggu yang benar.</li>
+        <li><b>Banyak tempat.</b> Okupansi membandingkan lokasi, jadi idealnya membutuhkan puluhan lokasi. Panel memberi peringatan jika jumlahnya sedikit.</li>
+        <li><b>Kunjungan berulang.</b> Hari-hari setiap lokasi dibagi menjadi periode, masing-masing satu minggu secara bawaan. Spesies yang terlewat di satu minggu dan terlihat di minggu lain memberi tahu model seberapa sering ia terlewat.</li>
+        <li><b>Kapan kamera berjalan.</b> Berikan waktu pasang dan lepas setiap kamera di <a href="#deployments" class="text-emerald-700 underline">Pemasangan</a>, jika Anda mengetahuinya. Jika tidak, gambar pertama dan terakhirnya dipakai sebagai gantinya.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Pengaturan</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Lokasi</b>: tempat (pemasangan yang memakai nama tempat yang sama digabungkan), atau pemasangan tunggal.</li>
+        <li><b>Hari per periode</b>, dan apakah <b>periode dimulai pada</b> hari pertama setiap lokasi atau hari pertama survei.</li>
+        <li><b>Juga gambar yang belum ditinjau</b>: spesies dihitung terlihat pada gambar yang belum ditinjau siapa pun jika menjadi saran teratas, dengan skor setidaknya angka yang Anda berikan. Saran dapat salah, jadi dua perkiraan lain disertakan sebagai pembanding: okupansi dari gambar yang <b>hanya sudah ditinjau</b>, dan okupansi <b>dengan memperhitungkan positif palsu</b> (Miller et al. 2011), yang mengikuti apa yang dikonfirmasi tinjauan Anda.</li>
+        <li><b>Hanya spesies di Daftar spesies</b>, aktif secara bawaan saat saran dihitung. Nama-nama SpeciesNet mencakup kelompok yang lebih luas (Canine family), manusia (Human), dan spesies dari tempat lain, dan masing-masing akan dihitung sebagai spesies tersendiri. Jika ini aktif, saran hanya dihitung jika menyebut spesies di <a href="#species-list" class="text-emerald-700 underline">Daftar spesies</a> Anda, dan sebuah peringatan mencantumkan nama yang tidak disertakan. Untuk menyertakannya, tambahkan ke Daftar spesies, dengan ejaan yang sama seperti saran.</li>
+        <li><b>Sertakan gambar yang ditandai tidak pasti</b>.</li>
+      </ul>
+
+      <h3 id="for-occupancy" class="mt-8 text-lg font-semibold text-slate-900">Gambar mana yang ditinjau: daftar Untuk okupansi</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/for_occupancy.jpg" aria-label="Video: reviewing for occupancy estimation">
+        <source src="../images/videos/for_occupancy.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+      <p class="mt-4">Anda tidak perlu meninjau setiap gambar untuk memperkirakan okupansi. Model memakai apakah setiap spesies terlihat di setiap lokasi dalam setiap periode, bukan berapa banyak gambar yang menunjukkannya. Dengan periode satu minggu, itulah <b>spesies-lokasi-minggu</b> (aplikasi menyebutnya spesies-lokasi-periode untuk panjang lain). Daftar <b>Untuk okupansi</b> menawarkan peristiwa tangkapan untuk ditinjau dalam urutan yang mengonfirmasi spesies-lokasi-minggu terbanyak dengan peninjauan paling sedikit. Dalam pengujian pada empat survei, meninjau dari daftar ini sampai ia menyarankan berhenti memakan 15–27% gambar, dan okupansi dari gambar yang ditinjau rata-rata berbeda tidak lebih dari 0,04 dari hasil peninjauan penuh (<a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline">Tabak 2026</a>). Fitur ini ada di setiap paket.</p>
+      <p class="mt-4">Di layar peninjauan, buka menu <b>Tampilkan</b> dan centang <b>Untuk okupansi</b>. Daftar ini berjalan dalam dua langkah, dan panel di bawahnya menyebutkan langkah yang sedang berjalan dan apa yang tersisa:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Dua peristiwa tangkapan berisi hewan dari setiap lokasi</b>, satu lokasi demi satu lokasi, agar Model Proyek Anda mempelajari spesies umum dari setiap lokasi. Peristiwa tangkapan yang sudah ditinjau, dari daftar mana pun, ikut dihitung.</li>
+        <li><b>Untuk setiap spesies-lokasi-minggu yang ditunjukkan saran tetapi belum dikonfirmasi tinjauan, peristiwa tangkapan dengan saran paling yakin.</b> Saran dihitung seperti di panel Okupansi: saran teratas untuk seekor hewan (dari Model Proyek Anda setelah dilatih, dari SpeciesNet sebelum itu), dengan skor setidaknya angka yang diberikan untuk <b>Juga gambar yang belum ditinjau</b> (0,9 kecuali Anda mengubahnya), dan menyebut spesies di Daftar spesies Anda kecuali panel menghitung setiap nama. Jika sebuah peristiwa tangkapan tidak menunjukkan spesiesnya, peristiwa berikutnya yang paling yakin untuk spesies-lokasi-minggu itu muncul.</li>
+      </ol>
+      <p class="mt-4">Daftar ini dibuat ulang setiap kali dimuat, dan saat Anda mencapai akhirnya, sehingga mengikuti tinjauan terbaru Anda dan Model Proyek Anda sebagaimana terakhir dilatih ulang. <b>Buat ulang</b> membuatnya ulang sekarang. <b>Pengaturan…</b> membuka panel Okupansi, yang lokasi, periode, dan pengaturan sarannya dipakai daftar ini.</p>
+      <p class="mt-4"><b>Kapan berhenti.</b> Panel menunjukkan berapa banyak peristiwa tangkapan yang Anda tinjau dari daftar (50 terakhir, setelah jumlahnya mencapai itu) yang mengonfirmasi spesies-lokasi-minggu baru. Setelah Anda meninjau 50 dan kurang dari 1 dari 5 di antara 50 terakhir yang begitu, panel menyatakan Anda dapat berhenti. Panel juga menyatakan <b>Selesai</b> saat tinjauan Anda mengonfirmasi setiap spesies-lokasi-minggu yang ditunjukkan saran. Lalu perkirakan okupansi dari gambar yang sudah ditinjau, dengan <b>Juga gambar yang belum ditinjau</b> nonaktif, seperti dalam pengujian.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Kovariat lokasi</h3>
+      <p class="mt-4">Okupansi dan deteksi dapat bergantung pada apa yang Anda ketahui tentang setiap tempat: habitat, ketinggian, atau jarak ke air, atau apakah kamera menghadap jalur. Klik <b>Kovariat lokasi…</b>, lalu <b>Simpan sebagai CSV…</b> untuk berkas yang mencantumkan setiap tempat. Tambahkan kolom untuk setiap kovariat di Excel atau Numbers, simpan sebagai CSV, lalu klik <b>Impor berkas CSV…</b>. Kolom berisi angka bersifat numerik; kolom lain adalah kategori. Lalu centang kovariat yang memengaruhi okupansi dan deteksi. Setiap spesies mendapat efek untuk masing-masing, dengan intervalnya, pada skala logit: per simpangan baku untuk angka, dan dibandingkan dengan tingkat pertama untuk kategori. Dengan sedikit lokasi, pakai sedikit kovariat: dengan banyak sekaligus, efek kebetulan dapat tampak nyata.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Hasil</h3>
+      <p class="mt-4">Di bawah <b>Tabel</b>, satu baris per spesies: lokasi tempat ia terlihat, <b>Okupansi</b>-nya, peluang melihatnya dalam satu periode di lokasi yang dipakainya (<b>Terlihat dalam 7 hari</b>, untuk periode satu minggu), dan <b>Hewan per lokasi</b>. Masing-masing disertai interval 95%-nya (bawah dan atas). Kolom <b>Catatan</b> menyebutkan kapan perlu berhati-hati: spesies yang terlihat di sangat sedikit lokasi, model yang tidak mencapai hasil yang mantap, atau perkiraan yang berada di batasnya. Peringatan di atas tabel berlaku untuk seluruh survei. Di bawah <b>Grafik</b>, pilih salah satu dari enam:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Okupansi menurut spesies</b>: setiap perkiraan dengan intervalnya, di samping bagian lokasi tempat spesies itu terlihat. Selisih keduanya menunjukkan seberapa besar pengaruh deteksi yang terlewat.</li>
+        <li><b>Respons terhadap kovariat</b>: bagaimana okupansi suatu spesies, atau deteksinya, berubah menurut kovariat lokasi yang Anda pilih.</li>
+        <li><b>Efek kovariat</b>: efek setiap kovariat untuk satu spesies, atau efek satu kovariat pada berbagai spesies.</li>
+        <li><b>Upaya yang dibutuhkan</b>: berapa hari-kamera yang memberi peluang 95% untuk melihat suatu spesies setidaknya sekali di tempat ia berada. Berguna untuk merencanakan musim berikutnya.</li>
+        <li><b>Operasi kamera</b>: kapan setiap kamera berjalan, dan hari-hari suatu spesies terlihat.</li>
+        <li><b>Peluang setiap lokasi ditempati</b>, untuk setiap spesies dan lokasi, berdasarkan apa yang terlihat di sana.</li>
+      </ul>
+      <p class="mt-4">Arahkan penunjuk ke atas grafik untuk melihat angkanya. <b>Simpan sebagai SVG…</b> dan <b>Simpan sebagai PNG…</b> menyimpannya, untuk laporan atau makalah.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Menyimpan hasil</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Simpan perkiraan sebagai CSV…</b>: tabel spesies, satu baris per spesies, dengan satu kolom untuk setiap perkiraan dan interval.</li>
+        <li><b>Ekspor Tabel Perkiraan (zip)…</b>: tabel yang sama, tabel deteksi di baliknya (lokasi, periode, hari-kamera, deteksi, dan hitungan), dan skrip yang menyesuaikan model yang sama di R dengan paket unmarked. Ini juga ada di <b>Ekspor</b>, sebagai <b>Tabel okupansi (zip)</b>.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Referensi</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6 text-sm">
+        <li>MacKenzie, D. I., Nichols, J. D., Lachman, G. B., Droege, S., Royle, J. A., &amp; Langtimm, C. A. (2002). Estimating site occupancy rates when detection probabilities are less than one. <i>Ecology</i>, 83(8), 2248–2255. <a href="https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2</a></li>
+        <li>Royle, J. A., &amp; Nichols, J. D. (2003). Estimating abundance from repeated presence–absence data or point counts. <i>Ecology</i>, 84(3), 777–790. <a href="https://doi.org/10.1890/0012-9658(2003)084[0777:EAFRPA]2.0.CO;2" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/0012-9658(2003)084[0777:EAFRPA]2.0.CO;2</a></li>
+        <li>Miller, D. A., Nichols, J. D., McClintock, B. T., Grant, E. H. C., Bailey, L. L., &amp; Weir, L. A. (2011). Improving occupancy estimation when two types of observational error occur: non-detection and species misidentification. <i>Ecology</i>, 92(7), 1422–1428. <a href="https://doi.org/10.1890/10-1396.1" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/10-1396.1</a></li>
+        <li>Tabak, M. (2026). Which camera-trap images to review? Estimating occupancy from a small part of a survey. <i>EcoEvoRxiv</i>. <a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.32942/X20M63</a></li>
+        <li>Fiske, I., &amp; Chandler, R. (2011). unmarked: An R package for fitting hierarchical models of wildlife occurrence and abundance. <i>Journal of Statistical Software</i>, 43(10). <a href="https://doi.org/10.18637/jss.v043.i10" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.18637/jss.v043.i10</a></li>
+      </ul>
+
+      <!-- 12 -->
+      <h2 id="exporting" class="mt-12 text-2xl font-semibold text-slate-900">12. Mengekspor data Anda</h2>
+      <p class="mt-4">Klik <b>Ekspor</b> di header. Ekspor memuat setiap gambar yang sudah ditinjau: kotak dan spesiesnya, siapa yang meninjaunya, dan apakah setiap kotak berasal dari detektor atau dari manusia. Anda juga dapat menyertakan gambar yang belum ditinjau, hanya dengan prediksi model, dan gambar yang ditandai tidak pasti. Formatnya:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Spreadsheet CSV</b>: satu baris per kotak, untuk Excel, R, atau Python. Kolom-kolom terakhirnya memberikan pemasangan setiap gambar dan kapan gambar itu diambil, <a href="#independent-records" class="text-emerald-700 underline">catatan independen</a> setiap kotak (nomor yang sama untuk setiap kotak dalam satu catatan), dan interval independensi yang membentuknya. Dialog Ekspor menampilkan interval itu, dengan <b>Ubah interval…</b>. Setelah sebuah berkas memberi gambar <a href="#events-from-file" class="text-emerald-700 underline">peristiwa tangkapan atau waktunya</a>, dua kolom lagi memberikan nama setiap peristiwa dari berkas dan asal setiap waktu (dari gambar itu sendiri, dari videonya, dari tanggal berkasnya, atau dari berkas). Setelah proyek mencatatnya, kolom lain memberikan <a href="#animals" class="text-emerald-700 underline">individu, tanda yang diwarnai, dan cabang ranggah</a> setiap hewan.</li>
+        <li><b>COCO Camera Traps (JSON)</b>: format yang dipakai LILA BC dan alat-alat MegaDetector.</li>
+        <li><b>COCO (JSON)</b>: COCO standar, untuk melatih dan mengevaluasi detektor.</li>
+        <li><b>Hasil MegaDetector (JSON)</b>: format yang dibuka Timelapse dan AddaxAI.</li>
+        <li><b>Label YOLO (zip)</b>: untuk melatih detektor YOLO.</li>
+        <li><b>Camtrap DP (zip)</b>: standar data kamera jebak yang dibaca GBIF dan platform lain, dengan pengamatan setiap peristiwa tangkapan serta setiap kotak. Format ini membutuhkan lokasi setiap kamera.</li>
+        <li><b>R dengan paket ct (zip)</b>: paket Camtrap DP, dengan skrip R dan laporan R Markdown untuk paket ct di R (Gandaho &amp; Palencia 2026): catatan independen dan laju tangkapan, aktivitas dan tumpang tindihnya, keanekaragaman, dan kelimpahan setelah kamera memiliki <a href="#deployments" class="text-emerald-700 underline">area pandang</a>. RStudio merajut laporan itu menjadi halaman web, dan pengaturannya dapat diubah saat dirajut. Format ini membutuhkan lokasi setiap kamera.</li>
+        <li><b>Unggahan massal Wildlife Insights (zip)</b>: berkas CSV yang diterima unggahan massal Wildlife Insights. Format ini membutuhkan lokasi setiap kamera.</li>
+        <li><b>Tabel okupansi (zip)</b>: tabel dan skrip untuk R dari <a href="#occupancy" class="text-emerald-700 underline">Okupansi dan kelimpahan</a>.</li>
+        <li><b>Riwayat tangkapan (zip)</b>: untuk tangkap–tangkap ulang dengan secr di R, dari <a href="#individuals" class="text-emerald-700 underline">individu</a> yang Anda namai: individu mana yang terlihat di tempat mana dalam periode mana, lokasi setiap tempat, dan berapa hari kamera berjalan di masing-masing, dengan skrip R yang memperkirakan kepadatan. Pilih detektornya (tempat atau pemasangan), hari per periode, dan sisi hewan mana yang dihitung. Untuk spesies yang dibedakan menurut penanda, ekspor ini juga menghitung hewan yang tidak bertanda, untuk tanda–lihat ulang. Format ini membutuhkan lokasi setiap tempat.</li>
+        <li><b>Untuk Wildbook (zip)</b>: setiap hewan dari spesies yang individunya dibedakan, dipotong dari gambarnya, dalam spreadsheet untuk impor massal Wildbook, untuk mencocokkan individu di Wildbook, tempat HotSpotter dan algoritma Wild Me lainnya berjalan. Hewan yang Anda namai membawa kodenya.</li>
+        <li><b>Cabang ranggah (zip)</b> dan <b>Tanda yang diwarnai (zip)</b>: setiap hewan dipotong dalam ukuran penuh dengan <a href="#antler-points" class="text-emerald-700 underline">cabangnya</a> atau mask <a href="#painted-marks" class="text-emerald-700 underline">warnanya</a>, untuk melatih model.</li>
+        <li><b>JSON dengan asal-usul lengkap</b>: bagaimana setiap catatan terbentuk, untuk bagian metode, audit, atau analisis ulang di kemudian hari: apa yang dikatakan model di samping apa yang disimpan peninjau, dan setiap simpanan.</li>
+      </ul>
+      <p class="mt-4">Untuk bingkai yang diambil dari <a href="#videos" class="text-emerald-700 underline">video</a>, ekspor menyebut video setiap bingkai dan waktunya di video itu.</p>
+      <p class="mt-4">Format yang membutuhkan lokasi menawarkan <b>Ubah pemasangan…</b> untuk mengisinya. Ekspor dengan skrip R mencantumkan makalah yang perlu dikutip bersamanya. Ekspor adalah berkas di komputer Anda; ke mana berkas itu dikirim selanjutnya terserah Anda.</p>
+
+      <!-- 13 -->
+      <h2 id="background" class="mt-12 text-2xl font-semibold text-slate-900">13. Folder pantauan, aturan, dan peringatan <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab dan Organization</span></h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Folder pantauan</h3>
+      <p class="mt-4">Di <b>Gambar</b>, centang <b>Pantau gambar baru</b> di bawah sebuah folder, misalnya folder tempat gambar kamera Anda disinkronkan atau disalin. Gambar barunya lalu ditambahkan dan diproses saat tiba, dan folder itu menampilkan kapan WildObserve™ terakhir memeriksanya. Proyek dengan folder pantauan tetap memantau saat proyek lain terbuka.</p>
+      <p class="mt-4">Di Mac, menutup jendela saat ada folder yang dipantau, atau saat gambar sedang ditambahkan atau diproses, membuat WildObserve™ tetap bekerja di latar belakang, dengan ikon di bilah menu. Menunya menyebutkan apa yang sedang dikerjakan WildObserve, membuka jendela lagi, atau keluar. Setelah pekerjaan selesai dan tidak ada yang dipantau, WildObserve keluar sendiri. Agar tetap memantau setelah Mac dinyalakan ulang, aktifkan <b>Buka WildObserve saat Anda masuk</b> di Tentang.</p>
+      <p class="mt-4">Di Windows dan Linux, folder dipantau selama WildObserve™ terbuka. Menutup jendela akan keluar dari aplikasi; saat Anda membukanya lagi, WildObserve menambahkan apa pun yang tiba sementara itu.</p>
+
+      <h3 id="drives" class="mt-8 text-lg font-semibold text-slate-900">Menyalin dari drive</h3>
+      <p class="mt-4">Sebutkan nama sebuah drive, seperti kartu kamera atau disk tempat Anda menyimpan gambar, dan setiap kali drive itu terpasang ke komputer, WildObserve™ menyalin gambar di dalamnya yang belum pernah disalin ke salah satu folder gambar proyek, tempat gambar itu ditambahkan dan diproses seperti gambar lain. Di <b>Gambar</b>, di bawah <b>Menyalin dari drive</b>, administrator mengklik <b>Salin dari drive…</b>:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Nama drive</b>: ketik, atau pilih dari <b>Terpasang sekarang</b>. Setiap drive dengan nama ini akan disalin, jadi beri kartu atau drive itu nama sendiri (di Mac, di Finder atau Disk Utility; di Windows, di File Explorer): kartu yang diformat kamera sering kali semuanya bernama NO NAME atau UNTITLED. Huruf besar tidak berpengaruh.</li>
+        <li><b>Salin gambar ke</b>: folder gambar pertama proyek, kecuali Anda memilih yang lain (<b>Pilih…</b> terbuka di sana). Folder di dalam folder gambar dipantau sebagai bagian darinya, tidak ditambahkan lagi. Jika belum ada folder gambar, tujuannya adalah folder baru yang dinamai menurut drive itu, di folder proyek.</li>
+        <li>Centang <b>Salin dari drive setiap kali terpasang, mulai sekarang jika sudah terpasang</b>, lalu klik <b>Simpan</b>.</li>
+      </ol>
+      <p class="mt-4">Nama setiap salinan diakhiri dengan hari penyalinannya, misalnya <code class="rounded bg-slate-100 px-1">IMG_0001_imported_20261203.JPG</code>. Gambar dibedakan menurut waktu dan ukurannya, bukan hanya namanya, jadi kartu yang dikosongkan kamera dan dinomori lagi dari 1 akan disalin seluruhnya, dan penyalinan yang terhenti karena drive dicabut akan berlanjut saat drive itu kembali. Folder milik drive dipertahankan, tetapi tidak dengan folder DCIM yang dibuat kamera, sehingga gambar kartu langsung masuk ke folder gambar, sebagai satu pemasangan. Tidak ada yang diubah atau dihapus di drive. Di Mac, sebuah notifikasi memberi tahu saat penyalinan selesai dan drive dapat dikeluarkan.</p>
+      <p class="mt-4">WildObserve™ mencari drive itu selama proyek terbuka, atau di Mac, selama proyek dipantau di latar belakang. <b>Salin sekarang</b> menyalin lagi apa yang baru di drive yang terpasang, misalnya setelah penyalinan terhenti. <b>Hentikan</b> dan <b>Mulai</b> menonaktifkan dan mengaktifkan penyalinan, <b>Ubah…</b> mengubah drive atau foldernya, dan <b>Hapus</b> melupakan drive itu; foldernya tetap ada, dipantau, dengan gambar yang sudah disalin ke dalamnya.</p>
+
+      <h3 id="rules" class="mt-8 text-lg font-semibold text-slate-900">Aturan produksi</h3>
+      <p class="mt-4">Klik <b>Aturan</b> di header untuk apa yang diputuskan sendiri oleh WildObserve™ setelah gambar diproses, termasuk saat gambar tiba di folder pantauan. Administrator mengaturnya untuk setiap proyek.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Simpan peninjauan secara otomatis</b>, nonaktif kecuali Anda mengaktifkannya: simpan gambar yang yakin kosong sebagai kosong (tanpa kotak di atas skor yang Anda pilih, kecuali gambar lain dalam peristiwa tangkapannya memiliki kotak), dan dengan model produksi, simpan spesies yang diyakininya, kecuali spesies yang mirip dengan spesies lain menurut label Anda (<a href="#look-alikes" class="text-emerald-700 underline">spesies mirip</a>), yang nama yakinnya paling sering salah, kecuali Anda menghapus centang itu. Simpanan ini tercantum di <b>Disimpan oleh aturan</b>, atas nama "production-rules", dan tidak dipakai untuk melatih Model Proyek Anda. Kembalikan ke peninjauan di sana, atau simpan salah satunya untuk menjadikannya milik Anda.</li>
+        <li><b>Tandai untuk dilihat seseorang</b>: orang di gambar, spesies yang tidak ada di daftar spesies proyek, hewan yang tidak ada spesies menonjol untuknya, dan <b>spesies prioritas</b>, yang Anda daftarkan. Gambar yang ditandai ada di daftar Ditandai, masing-masing dengan alasannya.</li>
+      </ul>
+      <p class="mt-4">Mengubah aturan, model produksi, atau ambang spesies mirip akan memeriksa lagi gambar yang masih perlu ditinjau, begitu pula versi baru Model Proyek Anda yang mengubah sarannya.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Notifikasi (Mac)</h3>
+      <p class="mt-4">Jika <b>Beri tahu saya saat ada yang muncul</b> dicentang di Aturan, spesies prioritas di gambar yang dibawa folder pantauan dalam sehari terakhir memunculkan notifikasi Mac, sekali per peristiwa tangkapan. Mengkliknya membuka WildObserve di gambar itu, beralih ke proyeknya jika proyek lain terbuka. Pertama kali, macOS menanyakan apakah WildObserve boleh mengirim notifikasi; Anda dapat mengubahnya nanti di System Settings &gt; Notifications. Notifikasi tidak pernah keluar dari komputer Anda.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Peringatan email</h3>
+      <p class="mt-4">Peringatan email memberi tahu orang yang jauh dari komputer saat spesies prioritas muncul di folder pantauan. Peringatan dikirim lewat server email Anda sendiri, tidak pernah lewat server kami. Siapkan di <b>Aturan &gt; Peringatan lewat email…</b>:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Server email</b>, diatur sekali untuk setiap proyek di komputer itu. <b>Isi untuk</b> mengatur server, port, dan keamanan untuk Gmail, iCloud Mail, Yahoo Mail, atau Fastmail. Masukkan nama pengguna (biasanya alamat emailnya) dan kata sandi <b>akun email</b> Anda. Kebanyakan akun email membutuhkan <b>kata sandi aplikasi</b> untuk ini, yang dibuat di pengaturan keamanan akun: di Gmail, aktifkan Verifikasi 2 Langkah, lalu buat satu di bawah Sandi aplikasi (<a href="https://support.google.com/mail/answer/185833" class="text-emerald-700 underline">bantuan Google</a>). Outlook.com tidak mengizinkannya, dan Microsoft 365 hanya jika bagian TI Anda mengaktifkan masuk SMTP; layanan pengiriman email seperti Amazon SES juga dapat dipakai. Klik <b>Simpan server email</b>. Kata sandi disimpan di Rantai Kunci Mac Anda, atau di Windows dan Linux dalam berkas yang hanya dapat dibaca akun pengguna Anda.</li>
+        <li><b>Proyek ini</b>: daftarkan alamat tujuan peringatan, lalu aktifkan <b>Kirim peringatan untuk proyek ini</b>. Jika mau, <b>Lampirkan gambar</b>: salinan yang lebih kecil dengan kotak di sekitar yang ditemukan, tanpa metadata aslinya. Anda juga dapat mengatur berapa lama menunggu sebelum peringatan lain tentang spesies yang sama di pemasangan yang sama.</li>
+        <li><b>Kirim uji coba</b> untuk memeriksa bahwa semuanya berfungsi.</li>
+      </ol>
+      <p class="mt-4">Peringatan dikirim untuk gambar yang dibawa folder pantauan setelah peringatan diaktifkan, sekali per peristiwa tangkapan. Menambahkan arsip, atau mengubah aturan, tidak pernah memicu peringatan tentang gambar lama. <b>Terbaru</b> mencantumkan peringatan yang dikirim, ditahan, atau tidak dikirim, beserta alasannya. Isi peringatan dijelaskan di <a href="privacy.html#email-alerts" class="text-emerald-700 underline">Kebijakan Privasi</a>.</p>
+
+      <!-- 14 -->
+      <h2 id="sharing" class="mt-12 text-2xl font-semibold text-slate-900">14. Proyek bersama <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab dan Organization</span></h2>
+      <p class="mt-4">Satu komputer, yaitu <b>host</b>, menyimpan sebuah proyek dan gambarnya, dan WildObserve™ di komputer Anda yang lain membukanya lewat jaringan Anda sendiri. Semua orang bekerja pada salinan di host, jadi tidak ada yang perlu digabungkan atau disalin kembali. Host membutuhkan lisensi Lab atau Organization, dan komputer yang dipasangkannya dihitung dalam jumlah komputer lisensi, termasuk host.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Di host</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Sebagai administrator, buka <b>Berbagi</b> di menu di bawah nama Anda, lalu centang <b>Bagikan proyek dari komputer ini</b>.</li>
+        <li>Di bawah <b>Proyek untuk dibagikan</b>, centang proyeknya, dan di bawah masing-masing, orang yang boleh membukanya dari komputer lain. Administrator selalu boleh. Orang masuk dengan akun mereka di host, jadi tambahkan mereka dulu di <a href="#people" class="text-emerald-700 underline">Pengguna</a> di sana.</li>
+        <li>Klik <b>Tambah komputer…</b>. Ini menampilkan alamat host dan sebuah kode, yang memasangkan satu komputer, dalam 20 menit.</li>
+      </ol>
+      <p class="mt-4"><b>Komputer</b> mencantumkan komputer yang dipasangkan; <b>Hapus</b> langsung memutus salah satunya. <b>Sedang bekerja di sini</b> menyebutkan siapa yang tersambung dari komputer mana, dan ke proyek mana. Selama berbagi aktif, host tetap menyala, dan di Mac, menutup jendela membuat WildObserve™ tetap berjalan dari bilah menu. Komputer lain menjangkau host di port 47380: ubah di bawah <b>Port</b> hanya jika program lain memakainya.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Di komputer lain</h3>
+      <p class="mt-4">Di <b>Proyek</b>, klik <b>Bergabung ke proyek bersama…</b>, lalu ketik alamat dan kode yang ditampilkan host. Kemudian masuk dengan akun Anda di host, dan pilih proyek. Bilah di bagian atas menyebutkan milik siapa proyek itu, dengan <b>Tinggalkan</b> untuk kembali ke proyek milik komputer ini. Lain kali WildObserve™ dibuka, ia kembali ke proyek bersama yang terakhir Anda buka. Host yang pernah Anda ikuti tercantum di bawah <b>Dibagikan oleh komputer lain</b> di Proyek, dengan <b>Buka</b>, dan <b>Lupakan</b> untuk menghapus salah satunya.</p>
+      <p class="mt-4">Anda dapat melakukan apa pun yang diizinkan akun Anda, seperti di host: meninjau, mengubah Daftar spesies, melatih, memproses, mengekspor, dan mengubah pengaturan proyek. Pekerjaan berat berjalan di host. Menambahkan gambar dan memilih folder gambar membutuhkan disk milik host, jadi dilakukan di host. Ekspor disimpan di komputer Anda sendiri. Lisensi dan pembaruan milik setiap komputer, jadi tidak ditawarkan selama Anda tersambung.</p>
+      <p class="mt-4">Di komputer lain, masuklah dengan kata sandi, bukan dengan Google. Jika akun Anda di host disiapkan dengan Google, atur kata sandi di sana dulu: <b>Atur kata sandi</b>, di menu di bawah nama Anda.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Dua orang sekaligus</h3>
+      <p class="mt-4">Daftar melewati peristiwa tangkapan yang sedang dibuka orang lain, dan membuka peristiwa yang sedang dibuka orang lain akan melompat ke berikutnya, dengan catatan. Jika orang lain menyimpan gambar setelah Anda membukanya, simpanan Anda ditolak, dengan catatan yang menyebutkan siapa yang menyimpannya dan kapan.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Saat host mati</h3>
+      <p class="mt-4">Komputer lain tidak dapat mengerjakan proyeknya, karena tidak ada yang disalin ke komputer itu. WildObserve™ memberi tahu bahwa host tidak dapat dijangkau dan mempertahankan apa yang belum Anda simpan di layar, untuk disimpan setelah host menjawab lagi. <b>Coba lagi</b> mencoba lagi, dan <b>Gunakan proyek milik komputer ini</b> keluar.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Jaringan dan firewall</h3>
+      <p class="mt-4">Berbagi berfungsi di jaringan Anda sendiri. Untuk berbagi dengan komputer di tempat lain, sambungkan lewat VPN yang memberinya alamat privat, seperti VPN organisasi Anda: host menolak sambungan langsung dari internet. Data proyek berpindah antar komputer Anda, terenkripsi, dan tidak pernah lewat kami.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> jika firewall aktif, macOS menanyakan apakah WildObserve boleh menerima sambungan masuk: izinkan di host. Bergabung meminta izin untuk menemukan perangkat di jaringan lokal Anda: izinkan juga.</li>
+        <li><b>Windows:</b> izinkan WildObserve melewati firewall Windows saat diminta, dan atur jaringan sebagai Private, di Settings &gt; Network &amp; internet.</li>
+        <li><b>Linux:</b> jika ufw aktif, buka port-nya di host: <code class="rounded bg-slate-100 px-1">sudo ufw allow 47380/tcp</code>.</li>
+      </ul>
+
+      <!-- 15 -->
+      <h2 id="people" class="mt-12 text-2xl font-semibold text-slate-900">15. Pengguna, lisensi, dan pengaturan</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1242" controls preload="metadata" playsinline poster="../images/videos/license_key_add_people.jpg" aria-label="Video: adding a license key and people">
+        <source src="../images/videos/license_key_add_people.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video dalam bahasa Inggris.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Pengguna</h3>
+      <p class="mt-4">Klik nama Anda di kanan atas untuk akun Anda: <b>Ubah kata sandi</b> dan <b>Keluar</b>. Administrator juga menemukan <b>Pengguna</b> di sana, dan <a href="#sharing" class="text-emerald-700 underline">Berbagi</a>. <b>Pengguna</b> adalah semua orang yang memakai WildObserve™ di komputer ini. <b>Tambah pengguna</b> dengan alamat email, nama, dan kata sandinya, sebagai peninjau atau administrator. Peninjau meninjau gambar; administrator juga dapat mengelola pengguna, aturan, peringatan, dan model yang dipakai proyek. Akun yang dinonaktifkan tidak dapat masuk, dan tinjauannya tetap memakai namanya.</p>
+
+      <h3 id="licenses" class="mt-8 text-lg font-semibold text-slate-900">Lisensi</h3>
+      <p class="mt-4">Paket gratis Community tidak membutuhkan lisensi. Untuk paket berbayar, pilih <b>WildObserve &gt; Lisensi…</b> di bilah menu (di Windows dan Linux, <b>Lisensi</b> di menu di bawah nama Anda) dan masukkan kunci lisensi Anda di bawah <b>Aktifkan dengan kunci lisensi</b>. Di komputer yang tidak dapat daring, pilih berkas lisensi yang Anda terima (<b>Pilih berkas lisensi…</b>; namanya berakhiran <code class="rounded bg-slate-100 px-1">.wolicense</code>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Tentang</h3>
+      <p class="mt-4"><b>WildObserve &gt; Tentang WildObserve</b> (di Windows dan Linux, <b>Tentang</b> di kanan atas) memuat:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Pembaruan</b>: apakah ada versi yang lebih baru. Hapus centang <b>Online untuk memeriksa pembaruan dan mengaktifkan lisensi</b> agar WildObserve™ tetap luring; peringatan email juga berhenti, dan model <a href="#ask" class="text-emerald-700 underline">Tanya</a> tidak dapat diunduh. Selebihnya berfungsi luring.</li>
+        <li><b>Bekerja di latar belakang</b> (Mac): <b>Buka WildObserve saat Anda masuk</b>.</li>
+        <li><b>Laporan diagnostik</b>: <b>Simpan laporan diagnostik</b> menyimpan zip berisi log WildObserve dan deskripsi komputer serta pengaturan Anda, tanpa gambar, spesies, atau tinjauan. WildObserve tidak mengirimnya ke mana pun; kirimkan kepada kami lewat email bersama pertanyaan Anda.</li>
+        <li>Model AI dan perangkat lunak sumber terbuka yang dipakai untuk membangun WildObserve™, beserta lisensinya.</li>
+      </ul>
+
+      <!-- 16 -->
+      <h2 id="shortcuts" class="mt-12 text-2xl font-semibold text-slate-900">16. Pintasan keyboard</h2>
+      <p class="mt-4">Di peninjauan, saat Anda tidak sedang mengetik di sebuah field:</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-300 text-slate-900">
+            <tr><th class="py-2 pr-4 font-semibold">Tombol</th><th class="py-2 font-semibold">Fungsinya</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 align-top">
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Enter</kbd></td><td class="py-2">Simpan &amp; berikutnya</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>←</kbd> <kbd>→</kbd></td><td class="py-2">Gambar sebelumnya dan berikutnya</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>[</kbd> <kbd>]</kbd></td><td class="py-2">Bingkai sebelumnya dan berikutnya dari peristiwa tangkapan</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td class="py-2">Hewan, orang, atau kendaraan: kelas kotak yang terpilih, atau kotak berikutnya yang Anda gambar</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap">Tombol spesies</td><td class="py-2">Menamai kotak yang terpilih, atau setiap kotak hewan, dengan spesies itu (diatur di Daftar spesies)</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>B</kbd> atau <kbd>0</kbd></td><td class="py-2">Kosong: menghapus semua kotak</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Delete</kbd></td><td class="py-2">Menghapus kotak yang terpilih</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>U</kbd></td><td class="py-2">Tidak pasti, aktif atau nonaktif</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>⌘Z</kbd> (Mac), <kbd>Ctrl+Z</kbd></td><td class="py-2">Membatalkan perubahan terakhir, atau jika tidak ada lagi, simpanan terakhir</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Esc</kbd></td><td class="py-2">Membatalkan pilihan kotak; jika tidak ada yang terpilih, membatalkan semua perubahan gambar</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>+</kbd> <kbd>-</kbd></td><td class="py-2">Memperbesar dan memperkecil (juga dengan menggulir, atau mencubit)</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Space</kbd> + seret</td><td class="py-2">Berpindah di gambar yang diperbesar (atau seret dengan roda mouse ditekan)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4"><b>Menghitung cabang ranggah:</b> <kbd>L</kbd> dan <kbd>R</kbd> memilih ranggahnya, <kbd>Backspace</kbd> menghapus cabang terakhirnya, <kbd>Tab</kbd> pindah ke hewan berikutnya untuk dihitung, dan <kbd>Esc</kbd> berhenti. Tombol spesies nonaktif selama itu.</p>
+      <p class="mt-4"><b>Mewarnai tanda:</b> <kbd>1</kbd> hingga <kbd>9</kbd> memilih tanda, <kbd>E</kbd> penghapus, <kbd>,</kbd> dan <kbd>.</kbd> ukuran kuas, <kbd>H</kbd> menampilkan atau menyembunyikan warna, <kbd>N</kbd> adalah Tidak ada dan <kbd>C</kbd> Tidak dapat dipastikan, <kbd>Backspace</kbd> membatalkan goresan terakhir, <kbd>Tab</kbd> pindah ke hewan berikutnya untuk diwarnai, dan <kbd>Esc</kbd> berhenti. Tombol spesies nonaktif selama itu.</p>
+      <p class="mt-4"><b>Membandingkan individu:</b> <kbd>↑</kbd> dan <kbd>↓</kbd> menelusuri individu, <kbd>←</kbd> dan <kbd>→</kbd> menelusuri foto satu individu, <kbd>Enter</kbd> memilih yang ditampilkan, <kbd>N</kbd> menambahkan individu baru, dan <kbd>Esc</kbd> menutup.</p>
+
+      <!-- 17 -->
+      <h2 id="ask" class="mt-12 text-2xl font-semibold text-slate-900">17. Tanya</h2>
+      <p class="mt-4">Klik <b>Tanya</b> di header, dan sebuah kolom terbuka di samping peninjauan tempat Anda dapat bertanya tentang proyek Anda, atau tentang cara memakai WildObserve™, dengan kata-kata Anda sendiri. Tanya ada di setiap paket. Ketik pertanyaan lalu tekan <kbd>Enter</kbd> (<kbd>Shift+Enter</kbd> memulai baris baru), atau klik salah satu contoh pertanyaan.</p>
+
+      <h3 id="ask-how" class="mt-8 text-lg font-semibold text-slate-900">Cara melakukan sesuatu</h3>
+      <p class="mt-4">Pertanyaan tentang cara memakai WildObserve™ dijawab dari panduan pengguna ini, yang disertakan dengan aplikasi, jadi tidak perlu mengunduh apa pun. Tanya menampilkan bagian yang paling tepat menjawab, dengan tautan ke bagian lain yang mungkin membantu. Tanyakan arti sebuah kata, misalnya <i>Apa itu hari-kamera?</i>, dan Tanya menjelaskannya. Tanyakan tentang makalah di balik WildObserve™, atau cara mengutipnya, dan Tanya memberikan tautannya.</p>
+
+      <h3 id="ask-data" class="mt-8 text-lg font-semibold text-slate-900">Pertanyaan tentang data Anda</h3>
+      <p class="mt-4">Untuk bertanya tentang data proyek Anda, unduh model Tanya sekali: di Tanya, klik <b>Unduh model (2,7 GB)</b>. Ini adalah model bahasa kecil yang berjalan di komputer Anda, bukan chatbot daring. Model ini membaca pertanyaan Anda, dan WildObserve™ menghitung jawabannya dari proyek Anda, seperti yang dilakukan panel-panelnya sendiri. Tidak ada apa pun dari proyek Anda yang keluar dari komputer. Unduhan membutuhkan internet; <b>Hentikan</b> menyimpan apa yang sudah terunduh, untuk lain kali. Baca <a href="../blog_posts/202612_ask.html" class="text-emerald-700 underline">bagaimana Tanya menjawab dari data Anda, dan mengapa modelnya bisa kecil</a>.</p>
+      <p class="mt-4">Dengan model itu, Tanya menjawab pertanyaan seperti berikut, tentang spesies, tempat, dan tanggal proyek Anda:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Di mana dan kapan:</b> spesies yang terlihat di suatu tempat; di mana suatu spesies terlihat, dan kapan terakhir terlihat; tempat yang sama-sama dihuni dua spesies; seberapa sering dua spesies terlihat di tempat yang sama dalam waktu berdekatan; dan kelompok terbesar suatu spesies.</li>
+        <li><b>Seberapa sering:</b> <a href="#independent-records" class="text-emerald-700 underline">catatan independen</a> suatu spesies, menurut tempat, bulan, tahun, atau jam, dan per 100 hari-kamera; hari-kamera seluruhnya dan di setiap tempat, serta kapan setiap kamera tidak berjalan; hewan menurut jenis kelamin dan tahap hidup; serta orang dan kendaraan.</li>
+        <li><b>Okupansi dan kelimpahan:</b> okupansi suatu spesies, peluangnya menempati setiap tempat, kelimpahan Royle–Nichols-nya, bagaimana kovariat lokasi memengaruhinya, probabilitas deteksi dan riwayat deteksinya, dan spesies mana yang memiliki cukup catatan untuk model. Ini memakai pengaturan yang disimpan di <a href="#occupancy" class="text-emerald-700 underline">Okupansi</a>.</li>
+        <li><b>Individu:</b> <a href="#individuals" class="text-emerald-700 underline">individu</a> yang teridentifikasi dari suatu spesies, dan di mana masing-masing terlihat. Untuk kepadatan, Tanya mengarahkan Anda ke ekspor untuk R.</li>
+        <li><b>Peninjauan:</b> berapa gambar yang sudah ditinjau dan yang masih perlu ditinjau, dan berapa yang ditinjau setiap orang (milik semua orang untuk administrator; milik Anda sendiri untuk peninjau); gambar yang tanggalnya hilang, atau tanggalnya di luar pemasangannya; gambar yang paling tidak diyakini AI; spesies mana yang membutuhkan lebih banyak label; seberapa akurat saran AI; dan apa yang ditemukan AI di gambar yang terbuka di Peninjauan.</li>
+      </ul>
+      <p class="mt-4">Setiap jawaban diakhiri dengan baris abu-abu yang menyebutkan bagaimana WildObserve™ membaca pertanyaan: spesies, tempat, dan tanggalnya, serta apa yang dihitung. Jika pertanyaannya salah dibaca, baris itu menunjukkannya; tanyakan lagi dengan kata-kata lain. Jawaban hanya menghitung gambar yang sudah ditinjau, dan menyebutkan berapa gambar yang belum ditinjau siapa pun. Tanggal seperti 6/1 dibaca sesuai cara wilayah komputer Anda menuliskannya.</p>
+      <p class="mt-4"><b>Tampilkan gambarnya di Peninjauan</b> di bawah sebuah jawaban membuka gambar yang dihitungnya. <b>Simpan sebagai CSV…</b> menyimpan tabel jawaban, dengan berkas README di sampingnya yang memuat pertanyaan, jawaban, dan apa yang dihitung. Tanya mengingat beberapa pertanyaan terakhir Anda, jadi pertanyaan lanjutan seperti <i>Dan pada 2025?</i> melanjutkan dari situ.</p>
+
+      <h3 id="ask-model" class="mt-8 text-lg font-semibold text-slate-900">Model di komputer Anda</h3>
+      <p class="mt-4">Pertanyaan pertama sebuah proyek memakan waktu lebih lama, sementara model membaca daftar spesies dan tempat proyek; pertanyaan berikutnya hanya beberapa detik. Di Windows dan Linux, model berjalan di prosesor, jadi di komputer yang lebih lambat pertanyaan pertama sebuah proyek dapat memakan beberapa menit. Di sana, model membutuhkan prosesor dengan AVX2, yang dimiliki kebanyakan prosesor buatan sejak sekitar 2015, meskipun sebagian prosesor Celeron dan Pentium murah tidak memilikinya. Tanpa itu, panduan pengguna yang menjawab pertanyaan.</p>
+      <p class="mt-4">Model memakan 2,7 GB di komputer, dipakai bersama oleh semua orang yang memakai WildObserve™ di sana. Administrator dapat menghapusnya dengan <b>Hapus model Tanya</b>, di bagian bawah Tanya, dan siapa pun dapat mengunduhnya lagi. Jika WildObserve™ dibuat tetap luring (di <a href="#people" class="text-emerald-700 underline">Tentang</a>), model tidak dapat diunduh, dan panduan pengguna yang menjawab pertanyaan.</p>
+
+      <!-- 18 -->
+      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">18. Pemecahan masalah</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">macOS mengatakan WildObserve sedang dipakai saat saya mencoba mengganti atau menghapusnya</h3>
+      <p class="mt-4">WildObserve masih berjalan, mungkin di latar belakang untuk folder pantauan. Klik ikon WildObserve di bilah menu dan pilih <b>Keluar</b>, atau tekan ⌘Q dengan jendelanya di depan. Lalu ganti aplikasinya. Jika beberapa image disk WildObserve terbuka, keluarkan yang lama dulu, agar Anda menyeret versi yang baru.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Sebuah folder bertuliskan "Tidak ditemukan"</h3>
+      <p class="mt-4">Drive-nya tidak tersambung, atau folder itu dipindahkan atau diganti namanya. Sambungkan drive itu, atau di <b>Gambar</b>, klik <b>Dipindahkan?</b> dan <b>Temukan…</b> untuk mengarahkan WildObserve™ ke tempat folder itu sekarang berada. Tinjauan Anda tetap tersimpan. Jika gambarnya disusun ulang saat dipindahkan, klik <b>Cari di …</b> saat ditawarkan, atau tambahkan folder tempat gambar itu sekarang berada dengan <b>Tambah folder…</b>: setiap gambar ditemukan dari isinya, beserta tinjauannya. Folder lama lalu kosong, dan <b>Hapus…</b> mengeluarkannya dari proyek.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Memindahkan proyek ke komputer lain</h3>
+      <p class="mt-4">Salin folder proyek, dan folder gambar Anda, ke komputer lain. Di sana, pilih <b>Proyek &gt; Proyek… &gt; Buka folder proyek…</b> (di Windows dan Linux, <b>Proyek</b> di kiri atas) lalu buka salinannya. Kemudian di <b>Gambar</b>, pakai <b>Dipindahkan?</b> untuk mengarahkan setiap folder gambar ke tempat barunya.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Impor label tidak menemukan satu pun gambar saya</h3>
+      <p class="mt-4">Gambarnya harus sudah ada di proyek: tambahkan foldernya di <b>Gambar</b>, lalu pilih berkasnya lagi. WildObserve™ menemukan setiap gambar berlabel menurut folder yang disebut berkas dan nama berkasnya, atau, jika foldernya berbeda, menurut nama berkas dan waktu pengambilannya sekaligus; pratinjau memberi contoh gambar yang tidak dapat ditemukannya. Unduhan Wildlife Insights tidak memuat gambar, hanya tautan untuk melihatnya secara daring, jadi hanya cocok dengan gambar yang ada di komputer ini.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Peristiwa tangkapan terlalu besar</h3>
+      <p class="mt-4">Gambar tanpa waktu pengambilan di data EXIF-nya memakai tanggal berkasnya, dan menyalin, mengunduh, atau menyinkronkan berkas sering memberi banyak berkas tanggal yang sama, sehingga semuanya bersambung menjadi satu peristiwa yang sangat besar. WildObserve™ memberi peringatan tentang hal ini saat Anda menamai peristiwa tangkapan. Periksa <b>Pemasangan</b>: jarak peristiwa, dan jam setiap kamera. Jika Anda mengetahui peristiwa atau waktu gambar, seperti untuk bingkai yang diambil dari video, berikan dari berkas (<a href="#events-from-file" class="text-emerald-700 underline">Peristiwa tangkapan dan waktu dari berkas</a>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Email uji coba gagal</h3>
+      <p class="mt-4">Nama pengguna dan kata sandi adalah milik akun email Anda, bukan milik WildObserve, dan kebanyakan akun membutuhkan kata sandi aplikasi, bukan kata sandi biasa Anda (lihat <a href="#background" class="text-emerald-700 underline">Peringatan email</a>). Jika server mengatakan tidak menerimanya, buat kata sandi aplikasi baru lalu coba lagi. Periksa juga port dan keamanannya: 465 dengan SSL/TLS, atau 587 dengan STARTTLS.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Notifikasi tidak muncul (Mac)</h3>
+      <p class="mt-4">Di System Settings &gt; Notifications &gt; WildObserve, izinkan notifikasi. Notifikasi hanya muncul untuk spesies prioritas di gambar yang dibawa folder pantauan dalam sehari terakhir, sekali per peristiwa tangkapan.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Tidak ada administrator yang dapat masuk</h3>
+      <p class="mt-4">Coba dulu <b>Lupa kata sandi?</b> di layar masuk. Jika tidak berhasil, keluar dari WildObserve, buka Terminal, lalu jalankan perintah di bawah dengan alamat email administrator. Perintah itu meminta kata sandi baru.</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>/Applications/WildObserve.app/Contents/MacOS/WildObserve --reset-password you@example.org</code></pre>
+      <p class="mt-4">Di Linux, tutup WildObserve lalu jalankan ini di terminal:</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>wildobserve --reset-password you@example.org</code></pre>
+      <p class="mt-4">Di Windows, tutup WildObserve lalu buka <b>Atur Ulang Kata Sandi WildObserve</b> dari menu Start. Program itu meminta alamat email akun dan kata sandi baru.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Mendapatkan bantuan</h3>
+      <p class="mt-4">Di <b>WildObserve &gt; Tentang WildObserve</b> (di Windows dan Linux, <b>Tentang</b>), klik <b>Simpan laporan diagnostik</b>, lalu kirimkan lewat email ke <a href="mailto:info@qsc.earth" class="font-semibold text-emerald-700 underline">info@qsc.earth</a> dengan deskripsi masalahnya.</p>
+
+      <h2 id="privacy" class="mt-12 text-2xl font-semibold text-slate-900">Privasi Anda</h2>
+      <p class="mt-4">WildObserve™ berjalan di komputer Anda. Gambar Anda, metadatanya, dan anotasi Anda tetap di sana, dan kami tidak pernah menerimanya. WildObserve hanya daring untuk memeriksa pembaruan, mengaktifkan lisensi, membuat Anda masuk dengan Google jika Anda memilihnya, mengirim peringatan email jika Anda mengaktifkannya, dan mengunduh model Tanya jika Anda memintanya. Proyek bersama hanya mengalirkan data proyek di antara komputer Anda sendiri: di jaringan Anda sendiri, atau lewat VPN, jika Anda menyiapkannya untuk berbagi dengan komputer di tempat lain. <a href="privacy.html" class="text-emerald-700 underline">Kebijakan Privasi</a> memuat rinciannya.</p>
+
+      <p class="mt-10 text-sm text-slate-500">Lihat juga <a href="plans.html" class="text-emerald-700 underline">Paket</a>, <a href="terms.html" class="text-emerald-700 underline">Ketentuan Layanan</a>, dan <a href="privacy.html" class="text-emerald-700 underline">Kebijakan Privasi</a>.</p>
+    </article>
+  </main>
+
+  <footer class="bg-slate-900 px-6 py-9 text-sm text-slate-300">
+    <div class="mx-auto flex max-w-6xl flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="font-bold text-white">Quantitative Science Consulting</p>
+        <p class="mt-1">Science-grounded AI for sustainable impact.</p>
+      </div>
+      <div class="sm:text-right">
+        <p><a href="user_guide.id.html" class="hover:text-white hover:underline">Panduan pengguna</a> · <a href="./#faq" class="hover:text-white hover:underline">FAQ</a> · <a href="compare.html" class="hover:text-white hover:underline">Compare</a> · <a href="privacy.html" class="hover:text-white hover:underline">Privacy</a> · <a href="terms.html" class="hover:text-white hover:underline">Terms</a> · <a href="security.html" class="hover:text-white hover:underline">Security</a></p>
+        <p class="mt-1">&copy; <script>document.write(new Date().getFullYear())</script> QSC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+</body>
+</html>

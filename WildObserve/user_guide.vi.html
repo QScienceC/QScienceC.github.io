@@ -1,0 +1,920 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SLH2Y342RP"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-SLH2Y342RP');
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hướng dẫn sử dụng | WildObserve™</title>
+  <meta name="description" content="Cách dùng WildObserve™: cài đặt, tạo dự án, xử lý ảnh bẫy ảnh, duyệt và gắn nhãn ảnh với gợi ý của AI, và xuất dữ liệu của bạn." />
+  <meta property="og:title" content="Hướng dẫn sử dụng | WildObserve™" />
+  <meta property="og:description" content="Cài đặt WildObserve™, tạo dự án, xử lý và duyệt ảnh bẫy ảnh, và xuất dữ liệu của bạn." />
+  <meta property="og:url" content="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
+  <meta property="og:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Hướng dẫn sử dụng | WildObserve™" />
+  <meta name="twitter:description" content="Cài đặt WildObserve™, tạo dự án, xử lý và duyệt ảnh bẫy ảnh, và xuất dữ liệu của bạn." />
+  <meta name="twitter:image" content="https://www.qsc.earth/images/wildobserve_social.jpg" />
+  <link rel="canonical" href="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
+  <!-- guide hreflang -->
+  <link rel="alternate" hreflang="en" href="https://www.qsc.earth/WildObserve/user_guide.html" />
+  <link rel="alternate" hreflang="es" href="https://www.qsc.earth/WildObserve/user_guide.es.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://www.qsc.earth/WildObserve/user_guide.pt-BR.html" />
+  <link rel="alternate" hreflang="de" href="https://www.qsc.earth/WildObserve/user_guide.de.html" />
+  <link rel="alternate" hreflang="fr" href="https://www.qsc.earth/WildObserve/user_guide.fr.html" />
+  <link rel="alternate" hreflang="id" href="https://www.qsc.earth/WildObserve/user_guide.id.html" />
+  <link rel="alternate" hreflang="vi" href="https://www.qsc.earth/WildObserve/user_guide.vi.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.qsc.earth/WildObserve/user_guide.html" />
+  <!-- /guide hreflang -->
+  <link rel="icon" href="../images/logo.webp" />
+  <!-- Structured data for search engines. Each <video> in this guide has a matching VideoObject below: add, change, or remove them together. See CLAUDE.md. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.qsc.earth/WildObserve/user_guide.vi.html#article",
+        "headline": "Hướng dẫn sử dụng WildObserve",
+        "description": "Cách dùng WildObserve™: cài đặt, tạo dự án, xử lý ảnh bẫy ảnh, duyệt và gắn nhãn ảnh với gợi ý của AI, và xuất dữ liệu của bạn.",
+        "url": "https://www.qsc.earth/WildObserve/user_guide.vi.html",
+        "inLanguage": "vi",
+        "datePublished": "2026-10-06",
+        "about": {
+          "@type": "SoftwareApplication",
+          "@id": "https://www.qsc.earth/WildObserve/#software",
+          "name": "WildObserve",
+          "url": "https://www.qsc.earth/WildObserve/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.qsc.earth/#organization",
+          "name": "Quantitative Science Consulting",
+          "url": "https://www.qsc.earth/",
+          "logo": "https://www.qsc.earth/images/logo.webp"
+        },
+        "video": [
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Setting up your first project and processing its images",
+            "description": "Set up WildObserve for the first time: create the administrator account, make a project from a folder of camera-trap images, and process them. WildObserve finds the animals, people, and vehicles in every image and suggests each animal's species, on your own computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/your_first_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/your_first_project.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT1M54S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=xvz4CtQrvNU"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Try the sample project",
+            "description": "Try WildObserve before using your own images. The sample project comes with it: 247 camera-trap photos from 10 of Snapshot Safari's cameras in South Africa, with people's labels for about half of them. WildObserve processes the photos and your Project Model learns from the labels, all on your own computer. Then review a few with its suggestions.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/sample_project.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/sample_project.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M9S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=gd8Z3H0T4-c"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Bring in your labels from another tool",
+            "description": "Bring in the labels you gave your camera-trap images in another tool, so that work isn't done again. This example imports a Timelapse database and a Wildlife Insights download, reviews the images whose labels wait for a person, and settles the two images the files label differently. WildObserve also reads Camtrap DP and COCO Camera Traps files.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/import_labels.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/import_labels.mp4",
+            "uploadDate": "2026-12-14T17:05:10-05:00",
+            "duration": "PT2M34S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=MK803eRnK2E"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "Independent records in WildObserve: count visits, not pictures",
+            "description": "How WildObserve counts each animal visit once as an independent record: where to find the counts, how to change the interval, and how to export the records for R or a spreadsheet.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/independent_records.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/independent_records.mp4",
+            "uploadDate": "2026-10-20T10:14:15-04:00",
+            "duration": "PT2M28S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=bSOkG5aZHLU"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Reviewing camera-trap images while your Project Model learns",
+            "description": "Review camera-trap images in WildObserve while your Project Model trains in the background, on your own computer. It learns your species, your cameras, and the names you use, and its suggestions get better as you go.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/reviewing.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/reviewing.mp4",
+            "uploadDate": "2026-12-14T09:25:08-05:00",
+            "duration": "PT2M20S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=ChFSqNVrgq4"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Reviewing for occupancy estimation",
+            "description": "You don't need to review every camera-trap image to estimate species occupancy. WildObserve's For occupancy list puts the capture events in the order that confirms the most detections for the least review, and tells you when you can stop. In this survey of 60 cameras and about 15,000 images, that took 18% of the images.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/for_occupancy.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/for_occupancy.mp4",
+            "uploadDate": "2026-12-17T07:33:35-05:00",
+            "duration": "PT2M19S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=Pk_iilFy4Cc"
+          },
+          {
+            "@type": "VideoObject",
+            "name": "WildObserve: Add a license key and the people who review",
+            "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/license_key_add_people.mp4",
+            "uploadDate": "2026-10-16T16:05:27-04:00",
+            "duration": "PT1M14S",
+            "inLanguage": "en",
+            "sameAs": "https://www.youtube.com/watch?v=q-a_CpSfUdw"
+          }
+        ],
+        "translationOfWork": {
+          "@id": "https://www.qsc.earth/WildObserve/user_guide.html#article"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "QSC",
+            "item": "https://www.qsc.earth/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WildObserve",
+            "item": "https://www.qsc.earth/WildObserve/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hướng dẫn sử dụng",
+            "item": "https://www.qsc.earth/WildObserve/user_guide.vi.html"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    h2[id], h3[id] { scroll-margin-top: 5.5rem; }
+    kbd { display: inline-block; min-width: 1.6em; padding: 0.05rem 0.4rem; border: 1px solid #cbd5e1; border-bottom-width: 2px; border-radius: 0.35rem; background: #fff; font: 600 0.8rem/1.4 ui-monospace, SFMono-Regular, Menlo, monospace; text-align: center; color: #0f172a; }
+  </style>
+</head>
+<body class="bg-stone-50 font-sans text-slate-800 antialiased">
+  <header class="sticky top-0 z-50 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3 sm:px-6">
+      <a href="../index.html" class="flex items-center gap-3">
+        <img src="../images/logo.webp" alt="QSC logo" class="h-10 w-10" />
+        <span class="text-base font-bold tracking-tight text-slate-800 sm:text-xl">Quantitative Science Consulting</span>
+      </a>
+      <button id="menu-toggle" class="rounded p-2 text-slate-700 md:hidden" aria-label="Open navigation" aria-expanded="false">
+        <svg class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+      <nav class="hidden items-center gap-4 lg:gap-6 text-sm font-semibold md:flex" aria-label="Main navigation">
+        <a href="../index.html" class="hover:text-emerald-700">Home</a>
+        <a href="../about.html" class="hover:text-emerald-700">About</a>
+        <a href="../services.html" class="hover:text-emerald-700">Services</a>
+        <a href="./" class="hover:text-emerald-700">WildObserve</a>
+        <a href="../mission.html" class="hover:text-emerald-700">Mission</a>
+        <a href="../blog.html" class="hover:text-emerald-700">Blog</a>
+        <a href="../contact.html" class="hover:text-emerald-700">Contact</a>
+      </nav>
+    </div>
+    <nav id="mobile-menu" class="hidden border-t border-slate-100 px-6 py-4 text-sm font-semibold md:hidden" aria-label="Mobile navigation">
+      <div class="flex flex-col gap-3">
+        <a href="../index.html" class="hover:text-emerald-700">Home</a>
+        <a href="../about.html" class="hover:text-emerald-700">About</a>
+        <a href="../services.html" class="hover:text-emerald-700">Services</a>
+        <a href="./" class="hover:text-emerald-700">WildObserve</a>
+        <a href="../mission.html" class="hover:text-emerald-700">Mission</a>
+        <a href="../blog.html" class="hover:text-emerald-700">Blog</a>
+        <a href="../contact.html" class="hover:text-emerald-700">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bg-gradient-to-br from-green-100 to-blue-100 px-6 py-14 text-center">
+      <div class="mx-auto max-w-3xl">
+        <p class="mb-3 text-sm font-semibold text-green-700"><a href="./" class="hover:underline">WildObserve™</a></p>
+        <h1 class="text-4xl font-bold leading-tight text-gray-900 md:text-5xl">Hướng dẫn sử dụng</h1>
+        <!-- guide languages -->
+        <nav class="mt-5 flex flex-wrap justify-center gap-x-3 gap-y-1 text-sm" aria-label="Ngôn ngữ">
+          <a href="user_guide.html" hreflang="en" lang="en" class="text-emerald-700 hover:underline" data-guide-language>English</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.es.html" hreflang="es" lang="es" class="text-emerald-700 hover:underline" data-guide-language>Español</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.pt-BR.html" hreflang="pt-BR" lang="pt-BR" class="text-emerald-700 hover:underline" data-guide-language>Português (Brasil)</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.de.html" hreflang="de" lang="de" class="text-emerald-700 hover:underline" data-guide-language>Deutsch</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.fr.html" hreflang="fr" lang="fr" class="text-emerald-700 hover:underline" data-guide-language>Français</a>
+          <span aria-hidden="true">·</span>
+          <a href="user_guide.id.html" hreflang="id" lang="id" class="text-emerald-700 hover:underline" data-guide-language>Bahasa Indonesia</a>
+          <span aria-hidden="true">·</span>
+          <span class="font-semibold text-gray-900" aria-current="page">Tiếng Việt</span>
+        </nav>
+        <script>
+          // Keep the place in the guide when switching languages: the anchors are the same.
+          document.querySelectorAll('[data-guide-language]').forEach((a) =>
+            a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }));
+        </script>
+        <!-- /guide languages -->
+      </div>
+    </section>
+
+    <article class="mx-auto max-w-3xl px-6 py-14 leading-7 text-slate-700">
+      <aside class="rounded-2xl border border-sky-100 bg-sky-50 px-6 py-5">
+        <h2 class="text-lg font-semibold text-sky-950">Bắt đầu nhanh</h2>
+        <ol class="mt-3 list-decimal space-y-1 pl-6 text-sky-950/80">
+          <li><a href="#install" class="underline">Cài đặt WildObserve™</a> và tạo tài khoản của bạn.</li>
+          <li><a href="#projects" class="underline">Tạo một dự án</a> và thêm các thư mục chứa ảnh bẫy ảnh của bạn.</li>
+          <li>Nhấp <b>Xử lý</b>, và AI sẽ <a href="#processing" class="underline">tìm động vật, người và phương tiện</a>, rồi gợi ý loài.</li>
+          <li><a href="#reviewing" class="underline">Duyệt từng ảnh</a>: xác nhận hoặc sửa các khung và loài, rồi <b>Lưu &amp; tiếp</b>.</li>
+          <li><a href="#exporting" class="underline">Xuất dữ liệu</a> đã duyệt để phân tích hoặc chia sẻ.</li>
+        </ol>
+        <p class="mt-3 text-sky-950/80">Chưa có ảnh trong tay? Hãy thử <a href="#sample" class="underline">dự án mẫu</a> trước. Đã gắn nhãn ảnh trong một công cụ khác? Hãy <a href="#import-labels" class="underline">nhập các nhãn đó</a>.</p>
+        <p class="mt-3 text-sky-950/80">Mọi thứ diễn ra trên máy tính của bạn. Ảnh, siêu dữ liệu của ảnh và chú thích của bạn đều ở lại đó. Gặp khó khăn? Nhấp <a href="#ask" class="underline">Hỏi</a> trên thanh tiêu đề, và hỏi bằng lời của chính bạn.</p>
+      </aside>
+
+      <nav class="mt-8 rounded-2xl border border-slate-200 bg-white px-6 py-5" aria-label="Mục lục">
+        <h2 class="text-lg font-semibold text-slate-900">Mục lục</h2>
+        <ol class="mt-3 list-decimal gap-x-8 space-y-1 pl-6 text-sm sm:columns-2">
+          <li><a href="#install" class="text-emerald-700 hover:underline">Cài đặt và đăng nhập</a></li>
+          <li><a href="#projects" class="text-emerald-700 hover:underline">Dự án và thư mục ảnh</a></li>
+          <li><a href="#processing" class="text-emerald-700 hover:underline">Xử lý ảnh</a></li>
+          <li><a href="#deployments" class="text-emerald-700 hover:underline">Đợt đặt máy và sự kiện chụp</a></li>
+          <li><a href="#reviewing" class="text-emerald-700 hover:underline">Duyệt ảnh</a></li>
+          <li><a href="#faster" class="text-emerald-700 hover:underline">Duyệt nhanh hơn</a></li>
+          <li><a href="#fixed-objects" class="text-emerald-700 hover:underline">Vật cố định</a></li>
+          <li><a href="#models" class="text-emerald-700 hover:underline">Các mô hình AI</a></li>
+          <li><a href="#animals" class="text-emerald-700 hover:underline">Cá thể, dấu được tô và nhánh gạc</a></li>
+          <li><a href="#dashboard" class="text-emerald-700 hover:underline">Tổng quan và phiên tính giờ</a></li>
+          <li><a href="#occupancy" class="text-emerald-700 hover:underline">Chiếm cứ và độ phong phú</a></li>
+          <li><a href="#exporting" class="text-emerald-700 hover:underline">Xuất dữ liệu</a></li>
+          <li><a href="#background" class="text-emerald-700 hover:underline">Thư mục được theo dõi, quy tắc và cảnh báo</a></li>
+          <li><a href="#sharing" class="text-emerald-700 hover:underline">Dự án chia sẻ</a></li>
+          <li><a href="#people" class="text-emerald-700 hover:underline">Người dùng, giấy phép và cài đặt</a></li>
+          <li><a href="#shortcuts" class="text-emerald-700 hover:underline">Phím tắt</a></li>
+          <li><a href="#ask" class="text-emerald-700 hover:underline">Hỏi</a></li>
+          <li><a href="#troubleshooting" class="text-emerald-700 hover:underline">Khắc phục sự cố</a></li>
+        </ol>
+        <p class="mt-3 text-sm"><a href="#privacy" class="text-emerald-700 hover:underline">Quyền riêng tư của bạn</a></p>
+      </nav>
+
+      <p class="mt-8">Một số tính năng có trong gói trả phí, và được đánh dấu ở đây kèm các gói có chúng. Mọi thứ khác đều có trong gói miễn phí Community. Xem <a href="plans.html" class="font-semibold text-emerald-700 underline">Các gói</a> để biết mỗi gói gồm những gì. Để dùng một gói trả phí, hãy nhập khóa giấy phép của nó (<a href="#licenses" class="text-emerald-700 underline">Giấy phép</a>).</p>
+      <p class="mt-4">Các video ngắn về những bước chính cũng có trên YouTube, trong danh sách phát <a href="https://www.youtube.com/playlist?list=PLSHbm1lb9jpg" class="font-semibold text-emerald-700 underline">WildObserve Instructions</a>.</p>
+      <p class="mt-4">Hướng dẫn này gọi tên các menu trên Mac. Trên Windows và Linux, các mục tương tự nằm trong cửa sổ: <b>Dự án</b> ở trên cùng bên trái, <b>Mô hình</b> cùng các nút trên thanh tiêu đề, <b>Giới thiệu</b> ở trên cùng bên phải, và <b>Giấy phép</b> trong menu dưới tên của bạn.</p>
+
+      <!-- 1 -->
+      <h2 id="install" class="mt-12 text-2xl font-semibold text-slate-900">1. Cài đặt và đăng nhập</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Bạn cần gì</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> Apple silicon (M1 trở lên) và macOS 14 trở lên.</li>
+        <li><b>Windows:</b> Windows 10 trở lên, trên bộ xử lý Intel hoặc AMD 64-bit, từ Microsoft Store. WildObserve™ xử lý ảnh bằng bộ xử lý.</li>
+        <li><b>Linux:</b> Ubuntu 22.04 trở lên, trên bộ xử lý Intel hoặc AMD 64-bit (x86_64). WildObserve™ dùng card đồ họa NVIDIA nếu máy tính có và đã được <a href="#nvidia" class="text-emerald-700 underline">thiết lập</a>, nếu không thì dùng bộ xử lý, chậm hơn.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ xử lý bất kỳ số lượng ảnh nào ở mọi gói; tốc độ tùy thuộc vào máy tính của bạn.</p>
+      <p class="mt-4">Khi tải về, cài đặt hoặc sử dụng WildObserve™, bạn đồng ý với <a href="terms.html" class="text-emerald-700 underline">Điều khoản dịch vụ</a> và <a href="privacy.html" class="text-emerald-700 underline">Chính sách quyền riêng tư</a>.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Cài đặt trên Mac</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Tải WildObserve™ từ <a href="./" class="text-emerald-700 underline">trang WildObserve™</a> (<b>Download for Mac</b>).</li>
+        <li>Mở tệp <code class="rounded bg-slate-100 px-1">WildObserve.dmg</code> đã tải về, và kéo WildObserve vào thư mục Applications.</li>
+        <li>Mở WildObserve từ Applications. Lần mở đầu tiên lâu hơn vì nó chuẩn bị các mô hình AI cho máy Mac của bạn.</li>
+      </ol>
+      <p class="mt-4">Để cập nhật, WildObserve™ sẽ báo cho bạn khi có phiên bản mới (trong Giới thiệu). Hãy tải về theo cách tương tự, và kéo vào Applications để thay bản cũ. Tài khoản và dự án của bạn được giữ nguyên. Nếu macOS báo WildObserve đang được dùng, hãy thoát nó trước: xem <a href="#troubleshooting" class="text-emerald-700 underline">Khắc phục sự cố</a>.</p>
+
+      <h3 id="windows" class="mt-8 text-lg font-semibold text-slate-900">Cài đặt trên Windows</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Cài đặt WildObserve™ từ <a href="https://apps.microsoft.com/detail/9nlwg3wvnzbk?hl=en-US&amp;gl=US" class="text-emerald-700 underline">Microsoft Store</a>.</li>
+        <li>Mở WildObserve từ menu Start.</li>
+      </ol>
+      <p class="mt-4">Microsoft Store giữ cho WildObserve™ luôn được cập nhật. Tài khoản, giấy phép và danh sách dự án của bạn được lưu trong thư mục <code class="rounded bg-slate-100 px-1">WildObserve</code> thuộc thư mục người dùng của bạn, nên chúng vẫn còn ngay cả khi bạn gỡ cài đặt ứng dụng.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Cài đặt trên Linux</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Tải WildObserve™ từ <a href="./" class="text-emerald-700 underline">trang WildObserve™</a> (<b>Download for Linux</b>). Bạn nhận được <code class="rounded bg-slate-100 px-1">WildObserve-amd64.deb</code>.</li>
+        <li>Mở một terminal trong thư mục bạn đã tải về (thường là Downloads), và cài đặt bằng lệnh bên dưới. apt cũng cài những gì WildObserve cần, như GTK và WebKitGTK.
+          <pre class="mt-3 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>sudo apt install ./WildObserve-amd64.deb</code></pre>
+        </li>
+        <li>Mở WildObserve từ menu ứng dụng, hoặc chạy <code class="rounded bg-slate-100 px-1">wildobserve</code> trong terminal.</li>
+      </ol>
+      <p class="mt-4">Để cập nhật, WildObserve™ sẽ báo cho bạn khi có phiên bản mới (trong Giới thiệu). Đóng WildObserve, tải phiên bản mới về, và cài đặt bằng cùng lệnh đó; nó sẽ thay bản cũ. Để gỡ WildObserve, chạy <code class="rounded bg-slate-100 px-1">sudo apt remove wildobserve</code>. Trong cả hai trường hợp, tài khoản và dự án của bạn được giữ nguyên.</p>
+
+      <h3 id="nvidia" class="mt-8 text-lg font-semibold text-slate-900">Dùng card đồ họa NVIDIA trên Linux</h3>
+      <p class="mt-4">Với card đồ họa NVIDIA, WildObserve™ xử lý ảnh nhanh hơn nhiều lần so với chỉ dùng bộ xử lý. Nó cần trình điều khiển NVIDIA phiên bản 580 trở lên, cùng các thư viện CUDA 13 và cuDNN 9 của NVIDIA (khoảng 2 GB), không đi kèm WildObserve. Trên Ubuntu 22.04, các lệnh sau cài những thư viện này từ kho apt của NVIDIA, mà không đụng đến trình điều khiển của bạn:</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>wget https://developer.download.nvidia.com/compute/cuda/repos/ubuntu2204/x86_64/cuda-keyring_1.1-1_all.deb
+sudo dpkg -i cuda-keyring_1.1-1_all.deb
+# Take only these libraries from NVIDIA's repository, never its drivers:
+printf 'Package: *\nPin: origin developer.download.nvidia.com\nPin-Priority: 100\n' \
+  | sudo tee /etc/apt/preferences.d/nvidia-cuda-libraries-only
+sudo apt update
+sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 libcudnn9-cuda-13</code></pre>
+      <p class="mt-4">Trên Ubuntu 24.04, hãy viết <code class="rounded bg-slate-100 px-1">ubuntu2404</code> thay cho <code class="rounded bg-slate-100 px-1">ubuntu2204</code> ở dòng đầu tiên. Khởi động lại nếu trình điều khiển của bạn đã được cập nhật. Trong khi ảnh được xử lý, thanh tiêu đề cho biết chúng được xử lý bằng gì: <b>CUDA</b> là card đồ họa, còn <b>CPU</b> là bộ xử lý. Nếu nó ghi CPU, nhật ký của WildObserve cho biết lý do (<code class="rounded bg-slate-100 px-1">~/.local/state/WildObserve/logs/wildobserve.log</code>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Tài khoản của bạn</h3>
+      <p class="mt-4">Lần đầu mở WildObserve™, bạn tạo tài khoản quản trị viên: tên, địa chỉ email và mật khẩu của bạn, rồi <b>Tạo tài khoản và đăng nhập</b>. Hoặc chọn <b>Thiết lập với Google</b> để dùng tài khoản Google của bạn. Sau đó quản trị viên có thể thêm những người khác dùng WildObserve™ trên máy tính đó (<a href="#people" class="text-emerald-700 underline">Người dùng</a>).</p>
+      <p class="mt-4">Từ đó trở đi, hãy đăng nhập bằng địa chỉ email và mật khẩu, hoặc bằng <b>Đăng nhập với Google</b>. Đánh dấu <b>Duy trì đăng nhập trên máy tính này</b> để lần sau khỏi phải đăng nhập. Nếu quên mật khẩu, hãy nhấp <b>Quên mật khẩu?</b> trên màn hình đăng nhập.</p>
+
+      <!-- 2 -->
+      <h2 id="projects" class="mt-12 text-2xl font-semibold text-slate-900">2. Dự án và thư mục ảnh</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/your_first_project.jpg" aria-label="Video: setting up your first project and processing its images">
+        <source src="../images/videos/your_first_project.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Một dự án là một thư mục lưu các lượt duyệt, kết quả và cài đặt cho một tập ảnh bẫy ảnh, chẳng hạn một cuộc khảo sát hay một nghiên cứu. Ảnh của bạn ở nguyên chỗ cũ: WildObserve™ đọc chúng tại chỗ, và không bao giờ sao chép, di chuyển hay thay đổi chúng.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Tạo một dự án</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Trên thanh menu, chọn <b>Dự án &gt; Dự án…</b> (trên Windows và Linux, nhấp <b>Dự án</b> ở trên cùng bên trái), rồi <b>Dự án mới…</b> (lần đầu tiên, WildObserve™ bắt đầu ở đây, và cũng đề xuất <a href="#sample" class="text-emerald-700 underline">dự án mẫu</a>).</li>
+        <li>Đặt tên cho nó, và chọn nơi lưu (<b>Lưu trong</b>).</li>
+        <li>Trong <b>Thư mục ảnh</b>, nhấp <b>Thêm thư mục…</b> và chọn một thư mục ảnh. Các thư mục con cũng được tính, và mỗi thư mục ảnh trở thành một <a href="#deployments" class="text-emerald-700 underline">đợt đặt máy</a>. Bạn có thể thêm thư mục khác sau.</li>
+        <li>Nhấp <b>Tạo dự án</b>. WildObserve™ tìm các ảnh, đọc thời gian chụp và thông tin camera, rồi nhóm chúng thành các sự kiện chụp.</li>
+      </ol>
+      <p class="mt-4">Thanh tiêu đề của cửa sổ hiển thị tên dự án và số ảnh của nó, bao nhiêu ảnh đã xử lý, và bao nhiêu ảnh đã duyệt.</p>
+
+      <h3 id="sample" class="mt-8 text-lg font-semibold text-slate-900">Dự án mẫu</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/sample_project.jpg" aria-label="Video: trying the sample project">
+        <source src="../images/videos/sample_project.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Để thử WildObserve™ trước khi dùng ảnh của chính bạn, hãy nhấp <b>Thử dự án mẫu</b>: <b>Dự án mới…</b> đề xuất nó lần đầu tiên, và sau đó nó là nút <b>Dự án mẫu</b> trong <b>Dự án &gt; Dự án…</b>. Nút này tạo một dự án gồm 247 ảnh từ 10 camera của Snapshot Safari ở Nam Phi, với nhãn do người gắn cho khoảng một nửa số ảnh, được đưa vào giống như nhãn từ một công cụ khác (<a href="#import-labels" class="text-emerald-700 underline">Nhập nhãn</a>). Việc xử lý tự bắt đầu, và không cần internet. Trong quá trình đó, các ảnh trống và các ảnh có nhãn rõ ràng được lưu là đã duyệt, ghi công cho <b>imported</b>; phần còn lại để bạn duyệt, như ảnh của chính bạn.</p>
+      <p class="mt-4">Nhấp <b>Dự án mẫu</b> lần nữa sẽ mở cùng dự án đó. Nó không được tính vào mười dự án có <a href="#models" class="text-emerald-700 underline">Mô hình Dự án</a> của Community, miễn là nó chỉ chứa ảnh của riêng nó. Xóa nó (<b>Xóa…</b> trong <b>Dự án</b>) cũng xóa các ảnh của nó, vì chúng đi kèm WildObserve™; hãy nhấp <b>Dự án mẫu</b> để có một dự án mới. Ảnh và nhãn thuộc về Snapshot Safari (Pardo et al. 2021), theo giấy phép CDLA-Permissive-1.0; <b>Giới thiệu</b> ghi nguồn của chúng.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Chuyển dự án</h3>
+      <p class="mt-4"><b>Dự án &gt; Dự án…</b> liệt kê các dự án của bạn. Nhấp <b>Mở</b> để chuyển sang một dự án. <b>Mở một thư mục dự án…</b> mở một dự án không có trong danh sách, chẳng hạn một dự án được chép từ máy tính khác. <b>Bỏ khỏi danh sách</b> đưa một dự án ra khỏi danh sách; thư mục của nó, cùng mọi thứ bên trong, vẫn được giữ nguyên.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Thư mục ảnh</h3>
+      <p class="mt-4">Nhấp <b>Ảnh</b> trên thanh tiêu đề để quản lý các thư mục của dự án:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Thêm thư mục…</b> thêm một thư mục ảnh khác. Một thư mục nằm bên trong một thư mục ảnh của dự án sẽ không được thêm lần nữa: thay vào đó, WildObserve™ tìm ảnh mới trong thư mục ảnh chứa nó.</li>
+        <li><b>Tìm ảnh mới</b> thêm những ảnh được đặt vào thư mục từ khi thư mục được thêm. (Ở gói Lab và Organization, có thể <a href="#background" class="text-emerald-700 underline">theo dõi</a> một thư mục, để ảnh mới tự được thêm vào.)</li>
+        <li><b>Sao chép từ ổ đĩa</b> (Lab và Organization): đặt tên cho thẻ nhớ của camera hoặc một ổ đĩa, và mỗi khi nó được gắn vào, ảnh mới trên đó được sao chép vào một thư mục ảnh và được xử lý. Xem <a href="#drives" class="text-emerald-700 underline">Sao chép từ ổ đĩa</a>.</li>
+        <li><b>Đợt đặt máy…</b> bên cạnh một thư mục có thư mục con (khác với nút <b>Đợt đặt máy</b> trên thanh tiêu đề, nơi sửa thông tin của từng đợt đặt máy) cho biết các thư mục con được sắp xếp thế nào: cấp nào chứa thời gian của một camera tại một địa điểm, và cấp nào ghi tên địa điểm và camera. Các thẻ nhớ trong thư mục bên dưới một đợt đặt máy sẽ gộp vào đợt đó. Nhấp <b>Áp dụng</b>.</li>
+        <li><b>Đã di chuyển?</b> xuất hiện khi không tìm thấy một thư mục, vì nó đã bị di chuyển hoặc ổ đĩa chứa nó chưa được kết nối. Hãy kết nối ổ đĩa, hoặc nhấp <b>Tìm lại…</b> và chỉ đến nơi thư mục hiện nằm. Nếu ảnh của nó bị sắp xếp lại khi di chuyển (chẳng hạn vào các thư mục con khác), WildObserve sẽ báo chúng không còn như trước và đề xuất <b>Tìm chúng trong …</b>: nó thêm thư mục đó và tìm từng ảnh đã di chuyển ở bất kỳ đâu bên trong theo nội dung của ảnh, cùng với các lượt duyệt. Thêm thư mục chứa chúng hiện nay bằng <b>Thêm thư mục…</b> cũng cho kết quả tương tự.</li>
+        <li><b>Xóa…</b> đưa một thư mục ra khỏi dự án, cùng các ảnh của nó và khung cũng như gợi ý của chúng, khi không ảnh nào trong đó có lượt duyệt: chẳng hạn một thư mục được thêm nhầm, hoặc một thư mục đã trống vì ảnh của nó được tìm thấy ở nơi khác. Các tệp vẫn ở nguyên chỗ. Thư mục có ảnh đã duyệt được giữ lại, để các lượt duyệt không bị mất.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ đọc ảnh <code class="rounded bg-slate-100 px-1">.jpg</code>, <code class="rounded bg-slate-100 px-1">.jpeg</code> và <code class="rounded bg-slate-100 px-1">.png</code>, cùng <a href="#videos" class="text-emerald-700 underline">video</a> <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code>, <code class="rounded bg-slate-100 px-1">.m4v</code> và <code class="rounded bg-slate-100 px-1">.avi</code>. <b>Ảnh</b> cho biết một thư mục có bao nhiêu tệp mỗi loại.</p>
+      <p class="mt-4">Nếu một thư mục nằm trong iCloud Drive hoặc dịch vụ đám mây khác, hãy đặt nó sẵn dùng ngoại tuyến trước: những ảnh chỉ có trực tuyến sẽ được tải về khi WildObserve đọc chúng, rất chậm.</p>
+      <p class="mt-4"><b>Bản sao của một ảnh</b> (cùng một tệp ở hai thư mục) được nhận ra và chỉ được xử lý, duyệt và xuất một lần. Bản sao là ảnh được thêm sau, hoặc ảnh có tên cho biết nó là bản sao (<code class="rounded bg-slate-100 px-1">IMG_0001 2.JPG</code> hoặc <code class="rounded bg-slate-100 px-1">IMG_0001 copy.JPG</code> bên cạnh <code class="rounded bg-slate-100 px-1">IMG_0001.JPG</code>). Một bản sao được duyệt trước khi WildObserve biết nó là bản sao sẽ chuyển lượt duyệt của nó cho bản gốc, nếu bản gốc chưa có. Các bản sao nằm trong danh sách <b>Trùng lặp</b>, trong menu <b>Hiển thị</b>. Với những ảnh được xử lý trước khi WildObserve kiểm tra bản sao, hãy nhấp <b>Tìm ảnh trùng lặp trong … ảnh đã xử lý trước đó</b> trong <b>Ảnh</b>.</p>
+      <p id="file-labels" class="mt-4"><b>Nhãn đã có sẵn trong tệp.</b> Nếu thẻ loài được ghi vào tệp ảnh của bạn (chẳng hạn <code class="rounded bg-slate-100 px-1">Species|Deer</code>), như digiKam, Lightroom và gói ct của R ghi và camtrapR đọc, WildObserve™ sẽ đọc các thẻ đó khi thêm ảnh. Khi một nhãn rõ ràng (một loài, và bộ phát hiện đã tìm thấy động vật, hoặc trống, và nó không tìm thấy gì), ảnh được lưu là đã duyệt với nhãn đó, và Mô hình Dự án của bạn học từ nó như từ nhãn của chính bạn. Phần còn lại chờ bạn, với nội dung của tệp (<b>Trong tệp: …</b>) phía trên ảnh. Tất cả đều nằm trong danh sách <b>Có nhãn trong tệp</b>. Ảnh được thêm trước phiên bản 0.13.4 sẽ không được đọc lại.</p>
+
+      <h3 id="import-labels" class="mt-8 text-lg font-semibold text-slate-900">Nhập nhãn từ một công cụ khác</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/import_labels.jpg" aria-label="Video: bringing in labels from Timelapse and Wildlife Insights">
+        <source src="../images/videos/import_labels.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Nếu đã có người gắn nhãn những ảnh này trong một công cụ khác, hãy nhập các nhãn đó, để công việc đó không phải làm lại. WildObserve™ đọc:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Timelapse</b>: cơ sở dữ liệu của nó, <code class="rounded bg-slate-100 px-1">TimelapseData.ddb</code> trong thư mục chứa ảnh của bạn, hoặc bản xuất CSV của nó.</li>
+        <li><b>Camtrap DP</b>: tệp zip của gói, hoặc <code class="rounded bg-slate-100 px-1">datapackage.json</code>, <code class="rounded bg-slate-100 px-1">media.csv</code> và <code class="rounded bg-slate-100 px-1">observations.csv</code> cùng lúc.</li>
+        <li><b>Wildlife Insights</b>: tệp zip của một bản tải về dự án, hoặc <code class="rounded bg-slate-100 px-1">images.csv</code> của nó. Bản tải về chứa nhãn, không chứa ảnh, nên ảnh phải có sẵn trên máy tính của bạn.</li>
+        <li><b>COCO Camera Traps</b>: tệp <code class="rounded bg-slate-100 px-1">.json</code> của nó.</li>
+        <li><b>MegaDetector</b>: tệp kết quả <code class="rounded bg-slate-100 px-1">.json</code> của nó, từ chính MegaDetector, AddaxAI hoặc EcoAssist. Các khung của nó được đưa vào như khung của bộ phát hiện, để bạn duyệt (xem <a href="#import-megadetector" class="text-emerald-700 underline">Nhập kết quả của MegaDetector</a>).</li>
+      </ul>
+      <p class="mt-4">Ngoài các khung của MegaDetector, chỉ những nhãn do người gắn mới được nhập. Nhãn do mô hình gắn (chẳng hạn thị giác máy tính của Wildlife Insights) bị bỏ ra, và ảnh không ai gắn nhãn cũng vậy.</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Thêm ảnh vào dự án trước (<b>Ảnh</b>, <b>Thêm thư mục…</b>).</li>
+        <li>Trong <b>Ảnh</b>, nhấp <b>Nhập nhãn…</b> (chỉ quản trị viên), rồi <b>Chọn tệp…</b>.</li>
+        <li>WildObserve™ tìm từng ảnh có nhãn trong số ảnh của dự án theo thư mục và tên tệp, và theo thời gian chụp, rồi cho biết những gì sẽ được nhập: tệp có bao nhiêu ảnh có nhãn và bao nhiêu trong số đó thuộc dự án này, ảnh nào được lưu ngay, các loài (đánh dấu những loài mới với danh sách loài của bạn), và những gì bị bỏ ra. Với một tệp Timelapse, nó còn cho biết những trường nào trong mẫu của bạn được lấy cho loài, số lượng, ảnh trống và người; nếu nó đoán sai, hãy thay đổi chúng và nhấp <b>Đọc lại</b>.</li>
+        <li>Nhấp <b>Nhập nhãn cho … ảnh</b>.</li>
+      </ol>
+      <p class="mt-4">Các khung được vẽ trong công cụ kia, và các ảnh trống, được lưu là đã duyệt ngay lập tức, ghi công cho <b>imported</b>. Nhãn cho cả ảnh, không có khung, như trong phần lớn các tệp Timelapse và Wildlife Insights, sẽ chờ việc xử lý, mà việc nhập tự bắt đầu (nếu việc xử lý đang tạm dừng, hãy tiếp tục để lưu chúng). Khi bộ phát hiện tìm thấy động vật, mỗi khung nhận loài và số lượng từ tệp, khi rõ ràng là khung nào. Khi không rõ (hai loài trong một ảnh, không tìm thấy động vật nào ở ngưỡng, hoặc số lượng không khớp với các khung), ảnh sẽ chờ bạn trong <b>Hiển thị &gt; Đã nhập: chờ bạn</b>, kèm nhãn của tệp và lý do nó đang chờ. Người hoặc phương tiện được tìm thấy bên cạnh động vật, chẳng hạn ai đó dắt chó đi dạo, được lưu là người hoặc phương tiện. Mô hình Dự án của bạn học từ nhãn được nhập như từ nhãn của chính bạn. Hãy đọc <a href="../blog_posts/202612_import_labels.html" class="text-emerald-700 underline">cách nhãn được nhập có thể huấn luyện một mô hình cho những ảnh tiếp theo của bạn</a>.</p>
+      <p class="mt-4">Những ảnh đã được duyệt ở đây vẫn giữ lượt duyệt của chúng. Nếu tệp gắn nhãn khác cho một ảnh (loài khác, hoặc có thứ gì đó trong khi bên kia ghi là không có gì), ảnh đó giữ nhãn của nó và được chuyển vào <b>Hiển thị &gt; Nguồn không khớp</b>, kèm nội dung của tệp. Hãy quyết định bên nào đúng, sửa các khung nếu cần, rồi lưu. Điều tương tự áp dụng cho ảnh mà hai lần nhập gắn nhãn khác nhau.</p>
+      <p class="mt-4"><b>Đã nhập trước đó</b>, trong cùng cửa sổ, liệt kê từng lần nhập. <b>Rút lại…</b> hoàn tác một lần nhập: các lần lưu của nó mà chưa ai thay đổi từ đó sẽ quay về trạng thái chờ duyệt, và các nhãn của nó còn đang chờ sẽ bị bỏ. Các lượt duyệt do người lưu vẫn giữ nguyên.</p>
+
+      <h3 id="import-megadetector" class="mt-8 text-lg font-semibold text-slate-900">Nhập kết quả của MegaDetector</h3>
+      <p class="mt-4">Nếu bạn đã chạy MegaDetector trên những ảnh này, tự chạy hoặc trong AddaxAI hay EcoAssist, hãy nhập tệp kết quả của nó để bộ phát hiện của WildObserve™ không phải xem lại chúng. Với một cuộc khảo sát lớn, việc này tiết kiệm nhiều ngày.</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Thêm ảnh vào dự án (<b>Ảnh</b>, <b>Thêm thư mục…</b>), và nhập kết quả của MegaDetector trước khi xử lý chúng: những ảnh đã xử lý vẫn giữ khung của chính WildObserve™.</li>
+        <li>Trong <b>Ảnh</b>, nhấp <b>Nhập nhãn…</b> (chỉ quản trị viên), rồi <b>Chọn tệp…</b>, và chọn tệp <code class="rounded bg-slate-100 px-1">.json</code> của MegaDetector.</li>
+        <li>WildObserve™ tìm từng ảnh mà tệp ghi trong số ảnh của dự án, ngay cả khi MegaDetector chạy trên máy tính khác, với các thư mục khác phía trên ảnh. Nó cho biết những gì sẽ được nhập: bao nhiêu ảnh nhận khung của MegaDetector, và bao nhiêu khung (những khung có điểm số từ 0,2 trở lên); những ảnh MegaDetector không tìm thấy gì; những ảnh có động vật chỉ đạt điểm dưới ngưỡng duyệt (hạ ngưỡng khi duyệt để thấy chúng); và bất kỳ ảnh nào MegaDetector không đọc được, mà bộ phát hiện của WildObserve™ sẽ xem khi xử lý.</li>
+        <li>Nhấp <b>Nhập khung cho … ảnh</b>.</li>
+      </ol>
+      <p class="mt-4">Các khung của MegaDetector trở thành phát hiện của ảnh, như thể WildObserve™ đã tìm ra chúng. Không có gì được lưu là đã duyệt, và việc xử lý không tự bắt đầu, nên ngay cả một dự án lớn cũng sẵn sàng để duyệt ngay: phần duyệt gợi ý loài cho từng ảnh khi bạn mở nó. Nhấp <b>Xử lý</b> ở phía trên cửa sổ khi bạn muốn có gợi ý cho mọi ảnh cùng lúc, điều mà các quy tắc vận hành, gợi ý của Tổng quan, và <b>Hiển thị &gt; Khó phân định</b>, <b>Loài mới?</b> và <b>Cho chiếm cứ</b> cần đến. Với nhiều ảnh, việc này mất khá lâu. Những ảnh mà tệp không bao gồm sẽ nhận khung từ bộ phát hiện của WildObserve™ khi bạn nhấp Xử lý. Vật cố định được tìm ngay trong số các khung được nhập. Các loài trong tệp (chẳng hạn từ SpeciesNet trong AddaxAI) không được đọc: WildObserve™ tự đưa ra gợi ý.</p>
+      <p class="mt-4">Khác với nhãn từ các công cụ khác, không thể rút lại các khung của MegaDetector sau khi đã nhập. Chừng nào chưa có ảnh nào trong một thư mục được duyệt, việc xóa thư mục trong <b>Ảnh</b> rồi thêm lại sẽ bắt đầu lại từ đầu.</p>
+
+      <!-- 3 -->
+      <h2 id="processing" class="mt-12 text-2xl font-semibold text-slate-900">3. Xử lý ảnh</h2>
+      <!-- Section 2's video, from where processing starts (#t=67), with a poster of its own: it shares section 2's VideoObject. See CLAUDE.md. -->
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/process_images.jpg" aria-label="Video: processing images, from the video on setting up your first project">
+        <source src="../images/videos/your_first_project.mp4#t=67" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Nhấp <b>Xử lý … ảnh</b> trên thanh tiêu đề. Với mỗi ảnh, WildObserve™:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>tìm động vật, người và phương tiện bằng <b>MegaDetector</b>, rồi vẽ một khung quanh từng đối tượng, kèm điểm số cho biết nó chắc chắn đến đâu;</li>
+        <li>gợi ý loài cho mỗi động vật bằng <b>SpeciesNet</b>, và bằng <a href="#models" class="text-emerald-700 underline">Mô hình Dự án</a> của bạn khi mô hình này đã học từ nhãn của bạn.</li>
+      </ul>
+      <p class="mt-4">Thanh tiêu đề hiển thị tiến độ và thời gian còn lại. <b>Tạm dừng</b> sẽ dừng sau ảnh hiện tại. Để tiếp tục từ chỗ đã dừng, nhấp <b>Tiếp tục</b>, hoặc sau khi mở lại WildObserve™, <b>Xử lý … ảnh</b>. Bạn có thể duyệt trong khi việc xử lý vẫn tiếp diễn.</p>
+      <p class="mt-4">Trong khi ảnh được xử lý, máy Mac không chuyển sang chế độ ngủ. Trên Windows và Linux, đóng cửa sổ sẽ thoát WildObserve và dừng xử lý cho đến khi bạn mở lại, và máy tính vẫn có thể ngủ. Với một lần chạy dài, hãy tắt chế độ ngủ: trong cài đặt nguồn điện của Windows, hoặc trên Linux, <b>Automatic Suspend</b> trong Settings &gt; Power.</p>
+      <p class="mt-4">Việc xử lý dùng phần cứng của chính máy tính bạn: phần cứng AI của máy Mac, bộ xử lý trên Windows, hoặc trên Linux là <a href="#nvidia" class="text-emerald-700 underline">card đồ họa NVIDIA</a> hay bộ xử lý. Không có gì được gửi đi đâu cả.</p>
+
+      <h3 id="videos" class="mt-8 text-lg font-semibold text-slate-900">Video</h3>
+      <p class="mt-4">Nhiều camera bẫy ảnh quay video, thay cho ảnh hoặc sau khi chụp ảnh. WildObserve™ tìm video trong các thư mục ảnh của bạn giống như tìm ảnh, ở mọi gói. Việc xử lý lấy một khung hình từ mỗi giây của video, ở giữa giây đó, nên không lấy khung hình đầu tối mà một số camera ghi lại. Một video dài hơn 5 phút cho 300 khung hình, rải đều trên toàn video. Khi đó mỗi khung hình là một ảnh của dự án: nó được xử lý, duyệt và xuất như mọi ảnh khác, và được tính trong Tổng quan, chiếm cứ, quy tắc và cảnh báo. Các thư mục được theo dõi và việc sao chép từ ổ đĩa cũng đưa video vào. Nút trên thanh tiêu đề cho biết bao nhiêu ảnh sẽ đến từ video, chẳng hạn <b>Xử lý 1.240 ảnh, 600 từ 20 video</b>.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Duyệt.</b> Một khung hình được đặt tên theo video và thời điểm của nó trong video, chẳng hạn <b>IMG_0001.MP4 · 0:03.5</b>. Nhấp <b>▶ Video</b> bên cạnh tên để phát video từ thời điểm đó. Cửa sổ của WildObserve không phát video <code class="rounded bg-slate-100 px-1">.avi</code>: hãy nhấp <b>Show in Finder</b> (trên Windows, <b>Show in File Explorer</b>; trên Linux, <b>Show in Files</b>) và mở nó bằng một trình phát video, như VLC.</li>
+        <li><b>Thời gian chụp.</b> Thời gian chụp của một khung hình là lúc video bắt đầu, theo đồng hồ camera, cộng với thời điểm của khung hình trong video, nên các khung hình của một video nằm trong một <a href="#capture-events" class="text-emerald-700 underline">sự kiện chụp</a>. Video mà camera không ghi ngày sẽ dùng ngày của tệp, như ảnh.</li>
+        <li><b>Bản sao.</b> Một video ở hai thư mục được nhận ra theo nội dung, và các khung hình của nó chỉ được lấy một lần.</li>
+        <li><b>Xuất dữ liệu.</b> Bản xuất CSV thêm các cột <b>video</b> và <b>video_time</b>, còn COCO và JSON nguồn gốc ghi video và thời điểm của mỗi khung hình. Trong Camtrap DP, mỗi video là một tệp phương tiện, và động vật trong các khung hình là các quan sát của nó, tại thời điểm của chúng.</li>
+        <li><b>Nơi lưu khung hình.</b> Khung hình được lưu dưới dạng ảnh JPEG trong thư mục dự án (trong <code class="rounded bg-slate-100 px-1">video_frames</code>), không bao giờ bên cạnh video của bạn, nên một dự án có nhiều video sẽ chiếm nhiều dung lượng hơn. Xóa một thư mục ảnh khỏi dự án cũng xóa các khung hình từ video của nó.</li>
+      </ul>
+      <p class="mt-4">WildObserve™ đọc video bằng phần mềm của chính máy tính bạn, nên những video nó đọc được tùy thuộc vào máy tính:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> video <code class="rounded bg-slate-100 px-1">.mp4</code>, <code class="rounded bg-slate-100 px-1">.mov</code> và <code class="rounded bg-slate-100 px-1">.m4v</code> (H.264, HEVC hoặc Motion JPEG). Với <code class="rounded bg-slate-100 px-1">.avi</code>, chỉ Motion JPEG, định dạng mà nhiều camera cũ và rẻ ghi; hãy chuyển mọi <code class="rounded bg-slate-100 px-1">.avi</code> khác sang <code class="rounded bg-slate-100 px-1">.mp4</code> trước.</li>
+        <li><b>Linux:</b> bất cứ thứ gì ffmpeg đọc được, tức gần như mọi video. apt cài ffmpeg cùng với WildObserve; nếu thiếu, hãy chạy <code class="rounded bg-slate-100 px-1">sudo apt install ffmpeg</code>.</li>
+        <li><b>Windows:</b> video <code class="rounded bg-slate-100 px-1">.avi</code> Motion JPEG. Với các video khác, hiện tại hãy cài ffmpeg: trong PowerShell, chạy <code class="rounded bg-slate-100 px-1">winget install Gyan.FFmpeg</code>, rồi mở lại WildObserve.</li>
+      </ul>
+      <p class="mt-4">Những video không đọc được được liệt kê trong <b>Ảnh</b>, mỗi video kèm lý do. Chẳng hạn, sau khi cài ffmpeg, hãy nhấp <b>Thử lại</b> ở đó, và việc xử lý sẽ lấy khung hình của chúng.</p>
+
+      <!-- 4 -->
+      <h2 id="deployments" class="mt-12 text-2xl font-semibold text-slate-900">4. Đợt đặt máy và sự kiện chụp</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Đợt đặt máy</h3>
+      <p class="mt-4">Một đợt đặt máy là một camera đặt tại một địa điểm trong một khoảng thời gian: thường là một thư mục ảnh, hoặc một thẻ nhớ. Nhấp <b>Đợt đặt máy</b> trên thanh tiêu đề để xem chúng, và với mỗi đợt:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Tên</b> và <b>Địa điểm</b>: các đợt đặt máy ở cùng một địa điểm, chẳng hạn các thẻ nhớ nối tiếp của một camera, dùng chung một tên địa điểm.</li>
+        <li><b>Vĩ độ</b> và <b>Kinh độ</b>, theo độ thập phân. <b>Dùng GPS của ảnh</b> điền chúng từ ảnh, nếu camera có ghi lại. Một số định dạng xuất cần chúng.</li>
+        <li><b>Đồng hồ camera</b>: chênh lệch so với UTC mà đồng hồ camera được đặt. Nếu một camera được đặt sai giờ, hãy nhấp vào đồng hồ của nó để chỉnh: WildObserve hiển thị thời gian ảnh đầu tiên ghi, bạn nhập thời điểm thật sự chụp ảnh đó, và mọi ảnh của đợt đặt máy sẽ dịch đi đúng khoảng chênh lệch. <b>Đồng hồ đúng</b> hoàn tác một lần chỉnh.</li>
+        <li><b>Lắp đặt, tháo</b> (tùy chọn): khi camera được đặt ra và được thu về. <a href="#occupancy" class="text-emerald-700 underline">Chiếm cứ</a> tính cả những ngày nó chạy trước ảnh đầu tiên và sau ảnh cuối cùng. Nếu để trống, ảnh đầu tiên và cuối cùng sẽ được dùng thay.</li>
+        <li><b>Vùng quan sát</b> (tùy chọn): camera phát hiện động vật xa đến đâu (m), góc nó nhìn thấy (độ), và diện tích (m²). Nếu để trống, diện tích là hình quạt tạo bởi khoảng cách và góc. <b>Dùng cho tất cả</b> cho mọi đợt đặt máy cùng một vùng quan sát. <a href="#exporting" class="text-emerald-700 underline">Bản xuất cho gói ct của R</a> cần vùng quan sát cho các mô hình độ phong phú của ct, và bản xuất Camtrap DP có kèm chúng.</li>
+        <li><b>Camera</b>: mẫu camera và số sê-ri, lấy từ ảnh.</li>
+      </ul>
+
+      <h3 id="capture-events" class="mt-8 text-lg font-semibold text-slate-900">Sự kiện chụp</h3>
+      <p class="mt-4">Mỗi lần được kích hoạt, camera thường chụp vài ảnh. WildObserve™ nhóm các ảnh của một đợt đặt máy được chụp gần nhau thành một <b>sự kiện chụp</b>: mặc định là những ảnh cách nhau không quá 60 giây. Thay đổi khoảng cách này ở phía trên <b>Đợt đặt máy</b>. Khi duyệt, <a href="#filmstrip" class="text-emerald-700 underline">dải ảnh</a> hiển thị các ảnh của từng sự kiện, và tách hoặc gộp các sự kiện bị nhóm sai.</p>
+      <p class="mt-4">Thời gian chụp lấy từ dữ liệu EXIF của ảnh. Những ảnh không có dữ liệu này sẽ dùng ngày của tệp, mà ngày này có thể thay đổi khi sao chép, tải về hoặc đồng bộ tệp. Nếu các sự kiện chụp trông quá lớn, hãy xem <a href="#troubleshooting" class="text-emerald-700 underline">Khắc phục sự cố</a>.</p>
+
+      <h3 id="events-from-file" class="mt-8 text-lg font-semibold text-slate-900">Sự kiện chụp và thời gian từ một tệp</h3>
+      <p class="mt-4">Một số ảnh không có thời gian chụp riêng: chẳng hạn các khung hình mà một chương trình khác lấy từ video không giữ dữ liệu EXIF. Chúng dùng ngày của tệp, thường chỉ cách nhau vài giây, nên nhiều video dồn thành một sự kiện chụp dài. Nếu bạn biết sự kiện hoặc thời gian của từng ảnh, quản trị viên có thể cung cấp chúng từ một tệp: trong <b>Đợt đặt máy</b>, mục <b>Sự kiện chụp và thời gian từ một tệp</b>, nhấp <b>Chọn một tệp…</b> và chọn một tệp CSV.</p>
+      <p class="mt-4">Dòng đầu tiên của tệp ghi tên các cột: một cột ghi ảnh (<code class="rounded bg-slate-100 px-1">file</code>, <code class="rounded bg-slate-100 px-1">filename</code> hoặc <code class="rounded bg-slate-100 px-1">path</code>), và <code class="rounded bg-slate-100 px-1">event</code> (hoặc <code class="rounded bg-slate-100 px-1">video</code>, cho khung hình từ video), <code class="rounded bg-slate-100 px-1">time</code>, hoặc cả hai (hoặc <code class="rounded bg-slate-100 px-1">date</code> và <code class="rounded bg-slate-100 px-1">time</code>). <b>Thêm về tệp</b>, bên dưới phần trợ giúp của mục này, liệt kê nội dung của từng cột và mọi tên khác mà nó nhận; các cột khác bị bỏ qua. Hãy ghi mỗi ảnh bằng tên tệp, hoặc khi nhiều ảnh có cùng tên (<code class="rounded bg-slate-100 px-1">IMG_0001.JPG</code> của mỗi camera), bằng đường dẫn của nó trong thư mục ảnh, chẳng hạn <code class="rounded bg-slate-100 px-1">cam1/IMG_0001.JPG</code>. Đường dẫn tính từ một thư mục phía trên thư mục ảnh cũng được, và đường dẫn đầy đủ trên máy tính này cũng vậy. Thời gian được đọc đúng như đã ghi, theo đồng hồ camera; <code class="rounded bg-slate-100 px-1">2024-06-01 13:22:05</code> là tốt nhất. Ngày có dấu gạch chéo được đọc theo ngày trước hoặc tháng trước, tùy theo cột cho thấy, và tệp sẽ bị từ chối khi không có gì cho biết là kiểu nào.</p>
+      <p class="mt-4">Để bắt đầu từ danh sách của chính dự án, hãy nhấp <b>Lưu danh sách ảnh…</b> (trong trình duyệt, <b>Tải xuống danh sách ảnh</b>): một tệp CSV có mỗi dòng cho một ảnh, đường dẫn của nó trong thư mục ảnh, cùng sự kiện từ tệp và thời gian chụp nếu có. Hãy điền cột <code class="rounded bg-slate-100 px-1">event</code> hoặc <code class="rounded bg-slate-100 px-1">time</code>, trong bảng tính hoặc bằng cách nối bảng của riêng bạn vào nó theo tệp (chẳng hạn trong R), rồi chọn tệp đó. Thời gian mà ảnh đã có không được tính là thay đổi, nên chọn nguyên danh sách như vậy sẽ không thay đổi gì.</p>
+      <p class="mt-4">Trước tiên, WildObserve™ cho biết tệp sẽ làm gì: nó đọc những cột nào, bao nhiêu ảnh vào bao nhiêu sự kiện, bao nhiêu ảnh nhận thời gian, và những dòng nào không dùng được (không tìm thấy, ghi một tên tệp mà nhiều ảnh cùng có, hoặc có thời gian không đọc được). Không có gì thay đổi cho đến khi bạn nhấp <b>Dùng tệp này</b>. Mỗi sự kiện mà tệp ghi trở thành một sự kiện ở mỗi đợt đặt máy có ảnh của nó, và được giữ nguyên khi phần còn lại được nhóm lại theo thời gian; những ảnh tệp không ghi sẽ được nhóm theo thời gian như thường lệ. Thời gian từ tệp thay cho thời gian của chính ảnh, nên sự kiện, <a href="#independent-records" class="text-emerald-700 underline">ghi nhận độc lập</a>, chiếm cứ và dữ liệu xuất đều dùng nó, và việc chỉnh đồng hồ camera vẫn được áp dụng. Khi duyệt, thanh sự kiện hiển thị tên và tệp của sự kiện, và bản xuất CSV thêm các cột <code class="rounded bg-slate-100 px-1">event_name</code> và <code class="rounded bg-slate-100 px-1">taken_at_source</code>.</p>
+      <p class="mt-4">Một tệp sau sẽ chuyển những ảnh nó ghi sang các sự kiện của riêng nó. Để hoàn tác, <b>Nhóm lại theo thời gian</b> bỏ các sự kiện của mọi tệp (những sự kiện bạn tự tách hoặc gộp vẫn giữ nguyên), và <b>Dùng thời gian của chính ảnh</b> đọc lại thời gian riêng của từng ảnh.</p>
+
+      <h3 id="independent-records" class="mt-8 text-lg font-semibold text-slate-900">Ghi nhận độc lập</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/independent_records.jpg" aria-label="Video: independent records, and exporting them">
+        <source src="../images/videos/independent_records.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Các nghiên cứu về độ phong phú tương đối và mô hình hoạt động đếm <b>ghi nhận độc lập</b>, không đếm ảnh, để một con vật đứng lại trước camera, hoặc cứ quay lại đó, chỉ được tính một lần. Mặc định, WildObserve™ nhóm các lần bắt gặp một loài tại một đợt đặt máy thành một ghi nhận chừng nào chúng cách nhau không quá 30 phút. Mỗi lần bắt gặp được so với lần bắt gặp trước đó của loài này tại đợt đặt máy đó (quy tắc mà camtrapR gọi là "lastRecord"), nên một ghi nhận kéo dài chừng nào loài đó vẫn còn được thấy, và một ghi nhận mới bắt đầu khi đã qua 30 phút không thấy nó. Thay đổi khoảng thời gian này ở phía trên <b>Đợt đặt máy</b>, bên dưới khoảng cách sự kiện.</p>
+      <p class="mt-4">Ghi nhận lấy từ các ảnh đã duyệt. <a href="#dashboard" class="text-emerald-700 underline">Tổng quan</a> đếm số ghi nhận của mỗi loài, và <a href="#exporting" class="text-emerald-700 underline">bản xuất CSV</a> cho mỗi khung số thứ tự ghi nhận của nó. Ghi nhận không được lưu lại, nên một khoảng thời gian mới sẽ thay đổi chúng ngay.</p>
+
+      <!-- 5 -->
+      <h2 id="reviewing" class="mt-12 text-2xl font-semibold text-slate-900">5. Duyệt ảnh</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/reviewing.jpg" aria-label="Video: reviewing images while your Project Model learns">
+        <source src="../images/videos/reviewing.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Màn hình duyệt có <b>bảng bộ lọc</b> ở bên trái (menu danh sách <b>Hiển thị</b>, các bộ lọc, và các ảnh trong danh sách), ảnh ở giữa với các khung và loài, cùng thanh sự kiện chụp và dải ảnh bên dưới. Để ảnh có thêm chỗ, hãy ẩn bảng bộ lọc bằng <b>‹</b> ở góc trên bên phải của nó (<b>›</b> đưa nó trở lại), và ẩn bảng sự kiện chụp bằng <b>^</b> ở đầu bên phải.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Danh sách</h3>
+      <p class="mt-4">Mỗi danh sách hiển thị một tập ảnh. Các danh sách nằm trong menu <b>Hiển thị</b> ở phía trên bảng bộ lọc; nút của nó ghi tên các danh sách đang bật, hoặc <b>Tất cả ảnh</b> khi không danh sách nào bật. Nhấp vào nút, rồi đánh dấu một danh sách để bật, hoặc bỏ dấu để tắt. Mỗi danh sách mô tả ngắn gọn những gì nó chứa; di chuột lên để xem thêm. Menu nhóm chúng dưới <b>Cần duyệt</b> và <b>Đã duyệt</b>, với <b>Chưa chắc</b>, <b>Có nhãn trong tệp</b>, <b>Đã nhập</b>, <b>Nguồn không khớp</b> và <b>Trùng lặp</b> ở cuối (tất cả trừ <b>Chưa chắc</b> chỉ xuất hiện khi có ảnh). Khi bật nhiều danh sách, bạn thấy những ảnh nằm trong tất cả các danh sách đó: <b>Đã duyệt</b> cùng <b>Chưa chắc</b> hiển thị các ảnh đã duyệt được đánh dấu chưa chắc. Một danh sách không thể đi cùng các danh sách đang bật (chẳng hạn <b>Cần duyệt</b> và <b>Đã duyệt</b>) sẽ bị làm mờ, và đánh dấu nó sẽ tắt các danh sách kia. <b>Tất cả ảnh</b> bỏ dấu mọi danh sách, để bạn thấy mọi ảnh.</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-300 text-slate-900">
+            <tr><th class="py-2 pr-4 font-semibold">Danh sách</th><th class="py-2 font-semibold">Chứa gì</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 align-top">
+            <tr><td class="py-2 pr-4 font-medium">Cần duyệt</td><td class="py-2">Mọi ảnh chưa duyệt.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Có phát hiện</td><td class="py-2">Ảnh cần duyệt có khung đạt ngưỡng.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Có thể trống</td><td class="py-2">Ảnh cần duyệt không có khung đạt ngưỡng. Bạn có thể <a href="#mark-empty" class="text-emerald-700 underline">đánh dấu chúng là trống cùng lúc</a>.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Người &amp; phương tiện</td><td class="py-2">Ảnh cần duyệt có người hoặc phương tiện.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Khó phân định</td><td class="py-2">Ảnh có gợi ý loài kém chắc chắn nhất, ca khó nhất trước.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Loài mới?</td><td class="py-2">Ảnh mà SpeciesNet gọi tên một động vật chưa được gắn nhãn trong dự án này.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Cho chiếm cứ</td><td class="py-2">Ảnh cần duyệt cho một khảo sát chiếm cứ, từng sự kiện chụp một, theo thứ tự xác nhận được nhiều phát hiện nhất với ít công duyệt nhất (<a href="#for-occupancy" class="text-emerald-700 underline">Nên duyệt những ảnh nào</a>).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Đã gắn cờ</td><td class="py-2">Ảnh bị quy tắc vận hành gắn cờ, mỗi ảnh kèm lý do (<a href="#rules" class="text-emerald-700 underline">Quy tắc</a>, trong Lab và Organization).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Đã nhập: chờ bạn</td><td class="py-2">Ảnh có nhãn được nhập mà không thể tự lưu, mỗi ảnh kèm nhãn của tệp và lý do nó đang chờ (<a href="#import-labels" class="text-emerald-700 underline">Nhập nhãn</a>), chỉ hiển thị khi có.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Đã duyệt</td><td class="py-2">Ảnh đã duyệt rồi.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Lưu theo quy tắc</td><td class="py-2">Ảnh được quy tắc vận hành tự lưu (Lab và Organization).</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Chưa chắc</td><td class="py-2">Ảnh người duyệt đã đánh dấu chưa chắc.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Nhiều hơn một loài</td><td class="py-2">Ảnh có khung của hai loài trở lên: với ảnh đã duyệt, theo các khung đã lưu; với ảnh cần duyệt, theo gợi ý đầu tiên cho mỗi khung động vật đạt ngưỡng, bỏ qua các khung mà SpeciesNet và Mô hình Dự án của bạn không thống nhất.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Có nhãn trong tệp</td><td class="py-2">Ảnh mà tệp có sẵn nhãn loài từ phần mềm khác (<a href="#file-labels" class="text-emerald-700 underline">Nhãn đã có sẵn trong tệp</a>), chỉ hiển thị khi có.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Đã nhập</td><td class="py-2">Ảnh được gắn nhãn qua việc nhập từ một công cụ khác, đã lưu hoặc đang chờ, chỉ hiển thị khi có.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Nguồn không khớp</td><td class="py-2">Ảnh mà một tệp bạn đã nhập gắn nhãn khác với nhãn đã có, kèm nội dung của tệp, chỉ hiển thị khi có.</td></tr>
+            <tr><td class="py-2 pr-4 font-medium">Trùng lặp</td><td class="py-2">Bản sao của các ảnh khác trong dự án (chỉ hiển thị khi có).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4">Bên dưới nút <b>Hiển thị</b>, các <b>bộ lọc</b> thu hẹp bất kỳ danh sách nào về một địa điểm hoặc camera, một khoảng ngày (<b>Từ</b> và <b>Đến</b>, theo đồng hồ đã chỉnh của camera), hoặc một loài. Khi đã chọn một loài, <b>Và các loài dễ nhầm</b> thêm những loài trông giống nó theo nhãn của bạn (<a href="#look-alikes" class="text-emerald-700 underline">Số nhãn mỗi loài cần</a>), vì những lỗi tự tin của mô hình chủ yếu xảy ra giữa các loài dễ nhầm. <b>Hiển thị khung có điểm số ≥ …%</b> đặt ngưỡng: những khung mà bộ phát hiện kém chắc chắn hơn mức đó sẽ bị ẩn (ban đầu là 50%).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Khung</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Chọn một khung</b> bằng cách nhấp vào nó, hoặc vào nhãn của nó: một khung quá nhỏ để nhấp sẽ được chọn qua nhãn. Một ảnh có một khung động vật sẽ mở ra với khung đó được chọn sẵn.</li>
+        <li><b>Vẽ một khung</b> bằng cách kéo trên ảnh. Khung nhận lớp được chọn bằng các nút <b>1 · động vật</b>, <b>2 · người</b> và <b>3 · phương tiện</b> (phím <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd>). Khi một khung đang được chọn, các nút đó đổi lớp của nó.</li>
+        <li><b>Di chuyển một khung</b> bằng cách kéo nó, và <b>đổi kích thước</b> bằng cách kéo một góc của khung đang chọn. Các góc của một khung nhỏ nằm bên ngoài, cách xa nhau, để có thể nắm từng góc.</li>
+        <li><b>Xóa khung</b> (<kbd>Delete</kbd>) xóa khung đang chọn. <b>Xóa mọi khung</b> (<kbd>B</kbd> hoặc <kbd>0</kbd>) để ảnh trống.</li>
+        <li><b>Hoàn tác</b> (<kbd>⌘Z</kbd> trên Mac, <kbd>Ctrl+Z</kbd> trên Windows và Linux) rút lại thay đổi gần nhất, từng cái một. Khi không còn thay đổi nào, nó rút lại lần lưu gần nhất của bạn, và quay về ảnh đó. <kbd>Esc</kbd> hoàn tác mọi thay đổi của ảnh cùng lúc. (Khi một khung đang được chọn, lần <kbd>Esc</kbd> đầu tiên chỉ bỏ chọn nó.)</li>
+        <li><b>Phóng to</b> bằng các nút thu phóng, <kbd>+</kbd> và <kbd>-</kbd>, bằng cách cuộn (con lăn chuột, hoặc hai ngón tay trên bàn di chuột), hoặc bằng cách chụm ngón tay. Ảnh được phóng to tại vị trí con trỏ. Khi đã phóng to, giữ phím cách và kéo, hoặc kéo trong khi nhấn con lăn chuột, để di chuyển. <b>Vừa khung</b> hiển thị toàn bộ ảnh.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Loài</h3>
+      <p class="mt-4">Chọn một khung động vật để xem <b>gợi ý loài</b> bên dưới ảnh, mỗi gợi ý kèm điểm số. Nhấp vào một gợi ý để dùng nó. Một thẻ cho biết nó đến từ đâu:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li>không có thẻ: <b>SpeciesNet</b>, một mô hình tổng quát biết khoảng 2.500 loài và nhóm loài;</li>
+        <li><b>dự án</b>: <a href="#models" class="text-emerald-700 underline">Mô hình Dự án</a> của bạn, mô hình học các loài của dự án này từ nhãn của bạn;</li>
+        <li><b>vận hành</b>: <a href="#models" class="text-emerald-700 underline">mô hình vận hành</a> của dự án này, nếu có (Lab và Organization).</li>
+      </ul>
+      <p class="mt-4">Khi các mô hình chắc chắn, WildObserve™ điền sẵn loài cho bạn, để xác nhận hoặc sửa. Khi Mô hình Dự án của bạn và SpeciesNet không thống nhất, nó không điền gì và yêu cầu bạn chọn. Bạn cũng có thể gõ tên loài vào ô loài: ô này đề xuất các tên trong <a href="#species-list" class="text-emerald-700 underline">Danh sách loài</a> của dự án khi bạn gõ, và một tên mới sẽ vào danh sách sau khi được lưu. <b>Áp dụng cho mọi động vật</b> cho mọi động vật trong ảnh loài của khung đang chọn, chẳng hạn với một đàn.</p>
+      <p class="mt-4">Khi một khung đang được chọn, bạn còn có thể ghi <b>số lượng</b> (một khung có thể đại diện cho một nhóm), <b>giới tính</b>, <b>giai đoạn sống</b> và <b>tập tính</b> của nó. <b>Ghi chú</b> dành cho cả ảnh. Tất cả đều được xuất.</p>
+
+      <h3 id="filmstrip" class="mt-8 text-lg font-semibold text-slate-900">Dải ảnh</h3>
+      <p class="mt-4">Bên dưới ảnh bạn đang duyệt, thanh <a href="#capture-events" class="text-emerald-700 underline">sự kiện chụp</a> cho biết đó là sự kiện nào và đã thấy gì trong đó, và <b>dải ảnh</b> hiển thị các ảnh của sự kiện, kèm khung của chúng. Nhấp vào một khung hình, hoặc nhấn <kbd>[</kbd> và <kbd>]</kbd>, để mở khung hình bên cạnh. Một khung hình không có trong danh sách bạn đang duyệt cũng sẽ mở; <kbd>←</kbd> quay về danh sách. Nếu WildObserve nhóm ảnh sai, <b>Tách tại đây</b> bắt đầu một sự kiện mới tại ảnh này, và <b>Gộp với sự kiện trước</b> gộp sự kiện này với sự kiện trước đó. Trong danh sách ảnh, một đường kẻ đậm hơn đánh dấu nơi mỗi sự kiện chụp bắt đầu, trừ trong <b>Khó phân định</b> và <b>Loài mới?</b>, là những danh sách đi theo từng ảnh.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Lưu</h3>
+      <p class="mt-4"><b>Lưu &amp; tiếp</b> (<kbd>Enter</kbd>) lưu ảnh là đã duyệt và mở ảnh tiếp theo. Với một ảnh đã duyệt, nút này là <b>Xác nhận &amp; tiếp</b>. <kbd>←</kbd> và <kbd>→</kbd> chuyển giữa các ảnh. Nếu bạn đã sửa ảnh, chuyển đi sẽ lưu nó, như Lưu &amp; tiếp; nếu không, ảnh vẫn giữ nguyên. Đánh dấu <b>Chưa chắc</b> (<kbd>U</kbd>) khi bạn không chắc: ảnh được lưu, được liệt kê trong Chưa chắc, và không được dùng để huấn luyện Mô hình Dự án của bạn.</p>
+
+      <!-- 6 -->
+      <h2 id="faster" class="mt-12 text-2xl font-semibold text-slate-900">6. Duyệt nhanh hơn</h2>
+
+      <h3 id="species-list" class="mt-8 text-lg font-semibold text-slate-900">Danh sách loài và phím loài</h3>
+      <p class="mt-4">Nhấp <b>Danh sách loài</b> trên thanh tiêu đề để xem các loài được đề xuất khi bạn gắn nhãn khung. Mọi loài được lưu trên một khung đều vào danh sách này. Để thêm loài trước, hãy gõ một loài vào <b>Thêm loài</b> ở phía trên và nhấp <b>Thêm</b>, hoặc trong <b>Nhập danh sách</b>, chọn một tệp CSV mỗi dòng một loài: tên của nó, rồi nếu muốn thì tên khoa học và phím, chẳng hạn <code class="rounded bg-slate-100 px-1">Raccoon,Procyon lotor,R</code>.</p>
+      <p class="mt-4">Hãy gán phím cho các loài phổ biến: khi duyệt, nhấn phím đó sẽ gọi tên khung đang chọn, hoặc khi không có khung nào được chọn, mọi khung động vật trong ảnh. Các phím hiển thị bên dưới ảnh để nhắc bạn.</p>
+
+      <h3 id="mark-empty" class="mt-8 text-lg font-semibold text-slate-900">Đánh dấu các ảnh trống cùng lúc</h3>
+      <p class="mt-4">Trong menu <b>Hiển thị</b>, đánh dấu <b>Có thể trống</b>, rồi nhấp <b>Đánh dấu … là trống…</b>. WildObserve™ cho biết nó sẽ lưu gì, và chắc chắn đến đâu: bộ phát hiện không tìm thấy gì trong bao nhiêu ảnh, và điểm số cao nhất trong số còn lại. Nhấp <b>Đánh dấu là trống</b>. Khi <b>Bỏ qua loạt ảnh có khung</b> được đánh dấu, những ảnh thuộc một sự kiện chụp mà một ảnh khác có khung sẽ được để lại cho bạn kiểm tra, vì con vật có thể cũng ở trong đó mà bị bỏ sót. <b>Hoàn tác</b> đưa các ảnh trở lại chờ duyệt.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Gọi tên cả sự kiện chụp</h3>
+      <p class="mt-4">Khi bạn thấy một loạt ảnh cho thấy một loài, hãy đánh dấu các ảnh đó trong danh sách (Shift-nhấp để đánh dấu cả loạt). Một ô <b>Loài</b> xuất hiện bên dưới danh sách: hãy gõ tên loài vào đó, và nhấp <b>Gọi tên các sự kiện…</b>. Toàn bộ sự kiện chụp của mỗi ảnh được đánh dấu sẽ được gọi tên, nên mỗi sự kiện chỉ cần một ảnh. WildObserve™ cho biết nó sẽ làm gì: sẽ gọi tên bao nhiêu khung động vật, trong bao nhiêu ảnh và sự kiện chụp. Nó không động đến những ảnh không có khung động vật (để duyệt từng ảnh, vì con vật có thể ở đó mà bị bỏ sót) và những ảnh đã duyệt, và nó liệt kê những loài mà các gợi ý ưu tiên hơn. Hãy xác nhận, và các ảnh được lưu là đã duyệt. <b>Hoàn tác</b> đưa chúng trở lại.</p>
+
+      <!-- 7 -->
+      <h2 id="fixed-objects" class="mt-12 text-2xl font-semibold text-slate-900">7. Vật cố định</h2>
+      <p class="mt-4">Một hòn đá, một gốc cây hay một cành cây có thể trông như động vật với bộ phát hiện, hết ảnh này đến ảnh khác. WildObserve™ tìm những vị trí mà bộ phát hiện cứ tìm thấy một khung tại một camera, trong 5 sự kiện chụp trở lên vào 2 ngày trở lên, và hỏi bạn về chúng trong <b>Đợt đặt máy &gt; Vật cố định…</b>. Hãy cho biết đâu là vật cố định: khi đó các khung của chúng bị ẩn, trong những ảnh cần duyệt và những ảnh sẽ còn đến từ camera đó, để những ảnh đó có thể được đánh dấu là trống. Không có gì bị ẩn cho đến khi có người xác nhận, vì một con vật nằm nghỉ ở một chỗ có thể trông giống hệt.</p>
+      <p class="mt-4">Để tự đánh dấu một vật, hãy chọn khung của nó trong một ảnh và nhấp <b>Vật cố định</b>. Ghi chú bên dưới ảnh cho biết bao nhiêu khung tại vị trí đó bị ẩn, kèm <b>Hoàn tác</b>. Một ảnh có khung bị ẩn sẽ ghi điều đó phía trên ảnh; nhấp vào đó để xem chúng. Bạn có thể đổi ý bất cứ lúc nào trong <b>Vật cố định…</b>.</p>
+      <p class="mt-4">Ánh sáng và bóng đổ làm khung của bộ phát hiện ở một hòn đá hay gốc cây xê dịch, nên một số khung sau đó tại đó có thể lệch khỏi vật cố định và vẫn hiển thị. Trong <b>Vật cố định…</b>, <b>Ẩn các khung chồng lên một vật cố định từ … trở lên</b> đặt mức một khung phải chồng lên vật cố định để bị ẩn: thường là 80%, trong khoảng từ 50% đến 95%. Mức thấp hơn ẩn được nhiều khung hơn, nhưng cũng có thể ẩn một con vật đứng ngay chỗ vật đó.</p>
+
+      <!-- 8 -->
+      <h2 id="models" class="mt-12 text-2xl font-semibold text-slate-900">8. Các mô hình AI</h2>
+      <p class="mt-4">WildObserve™ dùng ba loại mô hình để gợi ý loài, cộng với MegaDetector để tìm động vật, người và phương tiện ngay từ đầu.</p>
+
+      <h3 id="trust" class="mt-8 text-lg font-semibold text-slate-900">Nên tin các mô hình đến đâu</h3>
+      <p class="mt-4">Các mô hình có mắc lỗi. Chúng có thể gọi sai tên loài, và MegaDetector có thể bỏ sót hẳn một con vật, một người hay một phương tiện, khiến một ảnh trông như trống trong khi không phải vậy. Điểm số của một mô hình cho biết nó chắc chắn đến đâu, không có nghĩa là nó đúng. Tự duyệt mọi ảnh là cách duy nhất để chắc chắn về dữ liệu của bạn.</p>
+      <p class="mt-4">Bất cứ điều gì lưu hoặc đếm những ảnh chưa ai xem đều đánh đổi một phần sự chắc chắn đó lấy thời gian: đánh dấu các ảnh <a href="#mark-empty" class="text-emerald-700 underline">Có thể trống</a> là trống, gọi tên cả sự kiện chụp, các lần lưu của <a href="#rules" class="text-emerald-700 underline">quy tắc vận hành</a>, và <a href="#occupancy" class="text-emerald-700 underline">tính một loài là đã ghi nhận trên những ảnh chưa duyệt</a>. Hãy dùng chúng khi đã biết điều đó, và kiểm tra một mẫu những gì chúng đã lưu. <a href="#how-the-models-did" class="text-emerald-700 underline">Kết quả của các mô hình</a> cho thấy người duyệt đã sửa các mô hình trong dự án của bạn thường xuyên đến đâu.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">SpeciesNet</h3>
+      <p class="mt-4">Một mô hình loài tổng quát của Google, giống nhau cho mọi người, ở mọi gói. Các gợi ý của nó không có thẻ.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Mô hình Dự án của bạn</h3>
+      <p class="mt-4">Mô hình riêng của mỗi dự án, được huấn luyện trên máy tính của bạn từ những khung bạn gắn nhãn trong dự án đó. Nó bắt đầu khi bạn đã gắn nhãn vài mẫu cho mỗi loài trong hai loài, và tự huấn luyện lại khi bạn duyệt, nên nó không ngừng học các loài, camera và địa điểm của bạn. Các gợi ý của nó có thẻ <b>dự án</b>. Những ảnh được đánh dấu chưa chắc, và những lần lưu của quy tắc vận hành, không được dùng để huấn luyện nó. Hãy đọc <a href="../blog_posts/202611_project_model.html" class="text-emerald-700 underline">cách Mô hình Dự án học, và nó hoạt động tốt đến đâu</a>.</p>
+      <p class="mt-4">Trong <b>Dự án &gt; Mô hình…</b>, <b>Mô hình Dự án của bạn</b> cho thấy những gì nó biết. <b>Cải thiện ngay</b> huấn luyện lại nó ngay lập tức. <b>Phiên bản…</b> liệt kê mọi phiên bản nó đã huấn luyện, kèm kết quả của từng phiên bản trên những nhãn được giữ riêng khỏi việc huấn luyện, những loài nó nhận ra, và những loài nó nhầm lẫn. <b>Dùng phiên bản này</b> quay về một phiên bản trước, và <b>Dùng bản mới nhất</b> quay lại để nó tự cập nhật. <b>Xuất Mô hình Dự án của bạn</b> lưu nó thành một gói mô hình.</p>
+      <p class="mt-4">Gói miễn phí Community có Mô hình Dự án trong 10 dự án đầu tiên huấn luyện mô hình, và các gói trả phí không giới hạn số dự án. Mọi dự án khác vẫn nhận gợi ý của SpeciesNet, nhưng không dùng hay huấn luyện mô hình riêng. Để có chỗ, hãy mở <b>Dự án</b> và nhấp <b>Bỏ khỏi danh sách</b> bên cạnh một trong 10 dự án đó. Thư mục của nó, cùng mọi thứ bên trong, vẫn được giữ nguyên. Khi một giấy phép trả phí kết thúc, các dự án ngoài 10 dự án đầu tiên vẫn giữ mô hình và phiên bản của chúng, và dùng lại chúng khi có giấy phép.</p>
+
+      <h3 id="look-alikes" class="mt-8 text-lg font-semibold text-slate-900">Số nhãn mỗi loài cần</h3>
+      <p class="mt-4">Một số loài trông giống loài khác đối với các mô hình: theo SpeciesNet, ảnh của chúng nằm lẫn giữa ảnh của các loài khác. Một loài dễ nhầm như vậy cần nhiều nhãn hơn trước khi Mô hình Dự án của bạn đạt gần mức tốt nhất, và những lỗi tự tin của các mô hình chủ yếu xảy ra giữa các loài dễ nhầm. Trong các thử nghiệm của chúng tôi trên 28 dự án bẫy ảnh, một loài dễ nhầm cần khoảng 20 sự kiện chụp được gắn nhãn, trong khi phần lớn các loài khác đạt gần mức tốt nhất chỉ với 5.</p>
+      <p class="mt-4">Trong <b>Dự án &gt; Mô hình…</b>, <b>Số nhãn mỗi loài cần</b> liệt kê các loài bạn đã gắn nhãn: số sự kiện chụp và địa điểm được gắn nhãn của mỗi loài, bao nhiêu kết quả gần nhất của nó ở địa điểm khác là loài khác (<b>Chồng lấn</b>), nó <b>Trông giống</b> loài nào, và nhãn của nó còn cần gì, chẳng hạn <b>Khoảng 12 nữa, ở các địa điểm khác</b>, hoặc <b>Đủ</b>. Một loài được đánh giá khi nó có 5 sự kiện chụp được gắn nhãn tại 3 địa điểm trở lên. Nó là loài dễ nhầm khi từ 40% trở lên trong số các kết quả gần nhất của nó là loài khác, như trong các thử nghiệm của chúng tôi; để thận trọng hơn, quản trị viên có thể hạ mức này, xuống tới 10%. Tính năng này có ở mọi gói.</p>
+      <p class="mt-4">Loài dễ nhầm còn xuất hiện ở hai nơi khác: <b>Và các loài dễ nhầm</b> của bộ lọc loài liệt kê ảnh của chúng cùng ảnh của loài được chọn, và các <a href="#rules" class="text-emerald-700 underline">quy tắc vận hành</a> để lại loài tự tin của một loài dễ nhầm cho người duyệt.</p>
+
+      <h3 id="how-the-models-did" class="mt-8 text-lg font-semibold text-slate-900">Kết quả của các mô hình</h3>
+      <p class="mt-4">Trong <b>Dự án &gt; Mô hình…</b>, <b>Kết quả của các mô hình</b> so sánh các mô hình với những gì người duyệt của bạn đã lưu. Nó chỉ tính những ảnh được một người lưu từng ảnh một: không tính những ảnh được đánh dấu Chưa chắc, cũng không tính những ảnh được lưu bởi quy tắc vận hành, việc nhập, nhãn có sẵn trong tệp, hay việc đánh dấu hoặc gọi tên hàng loạt. Vì vậy nó cho thấy người duyệt đã sửa các mô hình nhiều đến đâu, chứ không phải các mô hình chính xác đến đâu: người duyệt thấy khung của bộ phát hiện trước và chỉ thêm những con vật họ để ý. Tính năng này có ở mọi gói.</p>
+      <p class="mt-4"><b>Bộ phát hiện.</b> Chọn một điểm số, từ 20% đến 95% (bắt đầu từ ngưỡng duyệt). Với các khung của MegaDetector có điểm số từ mức đó trở lên, nó cho biết bộ phát hiện đã tìm thấy bao nhiêu (giữ nguyên như nó vẽ, hoặc đổi kích thước), bỏ sót bao nhiêu, và bao nhiêu là dương tính giả, tức những khung không ai giữ, kèm độ chính xác và độ phủ của nó. Một khung do người vẽ tay đè lên một khung của bộ phát hiện có điểm số quá thấp để hiển thị được tính là khung đó, nên một điểm số thấp hơn cho thấy một ngưỡng thấp hơn có tìm ra nó hay không. <b>Bỏ sót, theo loài</b> cho thấy bộ phát hiện bỏ sót động vật của loài nào nhiều nhất.</p>
+      <p class="mt-4"><b>Gợi ý loài.</b> Với SpeciesNet, và với Mô hình Dự án của bạn cùng một mô hình vận hành khi gợi ý của chúng đã được ghi lại, một bảng liệt kê số khung của mỗi loài và bao nhiêu khung mô hình gọi đúng, đúng nhưng kém cụ thể hơn (họ sóc cho một con sóc đỏ, không bị coi là sửa), hoặc bị sửa, điểm số của nó khi đúng và khi bị sửa, và nó <b>Bị gọi thành</b> gì trên những khung người duyệt đã sửa. Bảng thứ hai đếm tương tự theo điểm số của mô hình, để bạn thấy những gợi ý từ 90% trở lên của nó bị sửa thường xuyên đến đâu. Phần duyệt chỉ ghi lại gợi ý của Mô hình Dự án và mô hình vận hành từ khi phần này được thêm vào, nên những khung được lưu trước đó chỉ được tính cho SpeciesNet. Những tên không thể so sánh, như một tên do bạn tự đặt mà phân loại học của SpeciesNet không biết, chỉ được tính trong <b>Khung</b>.</p>
+      <p class="mt-4"><b>Kiểm định chéo Mô hình Dự án của bạn.</b> Mô hình Dự án học từ chính các lượt duyệt này, nên chấm điểm nó trên chúng sẽ đánh giá nó quá cao. Thay vào đó, phiên bản hiện tại của nó được chấm điểm trên những khung nó chưa học, từng sự kiện chụp một: tỷ lệ khung của mỗi loài nó gọi đúng, nó đúng thường xuyên đến đâu khi gọi tên loài đó, và nó nhầm lẫn những loài nào.</p>
+      <p class="mt-4"><b>Lưu dưới dạng CSV…</b> (<b>Tải xuống dạng CSV</b> trong trình duyệt) lưu mọi khung của những ảnh đó, mỗi khung một dòng: bộ phát hiện đã tìm thấy gì và điểm số của nó, những gì đã được lưu và ai đã lưu, hai bên chồng lên nhau bao nhiêu, và kết quả của từng gợi ý loài. Tệp này không phụ thuộc vào ngưỡng: hãy tự chọn ngưỡng với cột <code class="rounded bg-slate-100 px-1">detector_confidence</code>.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Mô hình vận hành <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab và Organization</span></h3>
+      <p class="mt-4">Mô hình vận hành là mô hình mà một dự án dựa vào khi không ai duyệt: các <a href="#rules" class="text-emerald-700 underline">quy tắc vận hành</a>, thông báo và cảnh báo qua email đều theo nó. Khác với Mô hình Dự án của bạn, nó chỉ thay đổi khi quản trị viên chọn mô hình khác. Các gợi ý của nó có thẻ <b>vận hành</b>.</p>
+      <p class="mt-4">Nó có thể là Mô hình Dự án của chính dự án, hoặc một mô hình được nhập dưới dạng gói mô hình. Chúng tôi có thể huấn luyện một mô hình cho bạn từ toàn bộ tập ảnh đã gắn nhãn của bạn, được kiểm tra trên những camera nó chưa từng thấy và được hiệu chỉnh để điểm số của nó phản ánh đúng ý nghĩa (xem <a href="plans.html" class="text-emerald-700 underline">Các gói</a>). Để dùng một mô hình:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Trong <b>Dự án &gt; Mô hình…</b>, mục <b>Kho mô hình</b>, nhấp <b>Nhập một gói mô hình…</b> và chọn gói (một tệp zip). WildObserve™ kiểm tra nó trước khi thêm vào. Các mô hình được nhập có sẵn cho mọi dự án trên máy tính.</li>
+        <li>Trong <b>Mô hình vận hành của dự án này</b>, chọn nó, cho biết lý do, và nhấp <b>Dùng</b>. Mỗi thay đổi được ghi lại kèm người thực hiện và lý do.</li>
+      </ol>
+      <p class="mt-4">Khi mô hình vận hành thay đổi, WildObserve™ chấm điểm các ảnh đã xử lý bằng mô hình mới, và các quy tắc xem lại những ảnh còn cần duyệt. Những ảnh mà các quy tắc đã lưu với một mô hình vận hành trước đó vẫn giữ loài của nó: <b>Gửi chúng trở lại để kiểm tra lại…</b> đưa chúng trở lại chờ duyệt, để các quy tắc xem chúng với mô hình hiện tại.</p>
+
+      <!-- 9 -->
+      <h2 id="animals" class="mt-12 text-2xl font-semibold text-slate-900">9. Cá thể, dấu được tô và nhánh gạc</h2>
+      <p class="mt-4">Ngoài loài, một con vật có thể được ghi thêm thông tin: nó là cá thể nào, các dấu như vết thương được tô trên nó, và các nhánh gạc của nó. Mỗi tính năng đều tắt cho đến khi bạn bật nó cho một loài trong <b>Danh sách loài</b>, và đều có ở mọi gói.</p>
+
+      <h3 id="individuals" class="mt-8 text-lg font-semibold text-slate-900">Cá thể, cho bắt–bắt lại</h3>
+      <p class="mt-4">Cho biết mỗi khung là cá thể động vật nào giúp một cuộc khảo sát ước tính có bao nhiêu con vật, và mật độ của chúng. Cách này dùng được cho những động vật mà người ta phân biệt được qua dấu hiệu (đốm, sọc hoặc sẹo), và cho những động vật có thẻ hoặc vòng cổ, khi một số con không được đánh dấu (đánh dấu–tái quan sát). Trong Danh sách loài, hãy chọn cách phân biệt các cá thể của một loài, trong mục <b>Cá thể</b>: <b>Theo dấu hiệu</b> hoặc <b>Theo thẻ</b>.</p>
+      <p class="mt-4">Khi duyệt, một khi con vật đã có loài đó, nó có thêm hàng <b>Cá thể</b>. Hãy chọn đó là cá thể nào trong danh sách, hoặc nhấp <b>Mới</b> cho một cá thể chưa từng thấy: nó nhận mã tiếp theo (chẳng hạn L03), mà bạn có thể thay đổi. <b>So sánh…</b> đặt con vật cạnh ảnh của từng cá thể, cùng phía trước tiên. <kbd>↑</kbd> và <kbd>↓</kbd> duyệt qua các cá thể còn <kbd>←</kbd> và <kbd>→</kbd> duyệt qua ảnh của một cá thể. <b>Cùng con vật</b> (<kbd>Enter</kbd>) chọn cá thể đang hiển thị, và <b>Một cá thể mới</b> (<kbd>N</kbd>) thêm một cá thể.</p>
+      <p class="mt-4">Hãy cho biết cả phía nào của con vật đang hiện ra (bên trái hay bên phải của chính nó, phía trước, hoặc phía sau), vì hai bên của nhiều loài động vật trông khác nhau. Đánh dấu <b>Ảnh tốt nhất</b> cho những ảnh đẹp nhất của nó, mà So sánh và danh sách Cá thể hiển thị trước. <b>Không xác định được</b> dành cho con vật không lộ ra phía giúp nhận dạng, hoặc bị mờ hay quá xa. Với một loài được phân biệt theo thẻ, <b>Không đánh dấu</b> dành cho con vật không có thẻ hay vòng cổ. Một khung có cá thể chứa một con vật, và một cá thể không thể nằm trong hai khung của cùng một ảnh.</p>
+      <p class="mt-4"><b>Cá thể</b>, trên thanh tiêu đề bên cạnh Danh sách loài, liệt kê các cá thể của mỗi loài, kèm ảnh tốt nhất, các lần bắt gặp và địa điểm, và lần đầu cũng như lần cuối mỗi cá thể được thấy. Nhấp vào một cá thể để đổi mã, giới tính hoặc ghi chú, để xóa nó nếu không khung nào cho thấy nó, hoặc để hợp nhất nó với một cá thể khác hóa ra là cùng một con vật (<b>Cùng con vật với…</b>).</p>
+      <p class="mt-4">Hai định dạng xuất dùng đến chúng: <b>Lịch sử bắt gặp</b>, cho secr của R, và <b>Cho Wildbook</b>, để đối chiếu cá thể trong Wildbook (xem <a href="#exporting" class="text-emerald-700 underline">Xuất dữ liệu</a>). Bản xuất CSV cho biết cá thể của mỗi khung, và Camtrap DP ghi <code class="rounded bg-slate-100 px-1">individualID</code> của nó.</p>
+
+      <h3 id="painted-marks" class="mt-8 text-lg font-semibold text-slate-900">Dấu được tô</h3>
+      <p class="mt-4">Dành cho các dấu bạn tìm trên động vật, như một vết bệnh hay vết thương. Trong Danh sách loài, hãy thêm từng dấu trong <b>Dấu cần tô</b>, với tên và màu, và đánh dấu <b>Tô dấu</b> bên cạnh loài. Khi duyệt, động vật của loài đó có thêm hàng <b>Dấu</b>. Chọn một con, nhấp <b>Tô</b>, chọn một dấu (phím <kbd>1</kbd> đến <kbd>9</kbd>, theo thứ tự trong danh sách), và kéo trên con vật để tô. Phần tô nằm gọn trong khung của con vật, và tô một dấu đè lên dấu khác sẽ thay thế nó. <b>Tẩy</b> (<kbd>E</kbd>) xóa phần tô, còn <kbd>,</kbd> và <kbd>.</kbd> làm cọ nhỏ hơn và lớn hơn (phóng to để tô chi tiết hơn). Bỏ dấu <b>Hiển thị phần tô</b> (<kbd>H</kbd>) để xem bên dưới. <b>Hoàn tác nét tô</b> (<kbd>Backspace</kbd>) rút lại nét tô gần nhất.</p>
+      <p class="mt-4">Việc tô cho biết con vật đã được xem xét. Với một con vật không có dấu nào, hãy nhấp <b>Không thấy dấu</b> (<kbd>N</kbd>). Với một con không thể xem xét (quay đi, bị mờ hoặc bị cắt mất), hãy nhấp <b>Không xác định được</b> (<kbd>C</kbd>): những dấu bạn thấy được vẫn được tính khi đã tô. <kbd>Tab</kbd> chuyển sang con vật tiếp theo cần tô, và <kbd>Esc</kbd> dừng tô.</p>
+      <p class="mt-4">Bản xuất CSV cho biết mỗi con vật có từng dấu hay không và dấu đó phủ bao nhiêu điểm ảnh, và các bản xuất COCO mang phần tô dưới dạng mặt nạ. Bản xuất <b>Dấu đã tô</b> chứa từng con vật đã được xem xét, cắt từ ảnh của nó ở kích thước đầy đủ, kèm mặt nạ phần tô, để huấn luyện một mô hình tìm các dấu đó.</p>
+
+      <h3 id="antler-points" class="mt-8 text-lg font-semibold text-slate-900">Nhánh gạc</h3>
+      <p class="mt-4">Đánh dấu <b>Nhánh gạc</b> bên cạnh một loài, như tuần lộc, trong Danh sách loài. Khi duyệt, động vật của loài đó có thêm hàng <b>Gạc</b>. Chọn một con, nhấp <b>Đếm nhánh</b>, và nhấp vào đầu mỗi nhánh trên ảnh, từng chiếc gạc một: <b>Trái</b> (<kbd>L</kbd>) và <b>Phải</b> (<kbd>R</kbd>) là bên trái và bên phải của chính con vật. Nhấp lại vào một nhánh để xóa nó, hoặc nhấn <kbd>Backspace</kbd> để xóa nhánh cuối. Đánh dấu một bên là <b>Bị che</b> khi không đếm đủ được (quay đi, nằm ngoài ảnh, hoặc quá mờ): các nhánh bạn nhấp ở bên đó được tính là số tối thiểu. <b>Không</b> nghĩa là bên đó không có gạc, và <b>Nhung</b> nghĩa là gạc vẫn đang mọc. Hàng này cộng tổng các nhánh. <kbd>Tab</kbd> chuyển sang con vật tiếp theo cần đếm, và <kbd>Esc</kbd> dừng đếm.</p>
+      <p class="mt-4">Bản xuất CSV cho biết số nhánh của mỗi con vật, bên trái, bên phải, và tổng cộng. Bản xuất <b>Nhánh gạc</b> chứa từng con vật được cắt từ ảnh của nó ở kích thước đầy đủ, kèm các nhánh, để huấn luyện một mô hình đếm chúng hoặc so sánh số đếm của hai người.</p>
+
+      <!-- 10 -->
+      <h2 id="dashboard" class="mt-12 text-2xl font-semibold text-slate-900">10. Tổng quan và phiên tính giờ</h2>
+      <p class="mt-4">Nhấp <b>Tổng quan</b> trên thanh tiêu đề để xem tiến độ của dự án: các ảnh chứa gì, các loài tìm thấy trên ảnh đã duyệt (kèm số ảnh, khung, sự kiện chụp, <a href="#independent-records" class="text-emerald-700 underline">ghi nhận độc lập</a> và đợt đặt máy), và tiến độ của từng đợt đặt máy. Nhấp vào một loài để liệt kê ảnh của nó. <b>Chiếm cứ</b> mở phần <a href="#occupancy" class="text-emerald-700 underline">chiếm cứ và độ phong phú</a>.</p>
+      <p class="mt-4">Để tính giờ khi duyệt, hãy nhấp <b>Bắt đầu phiên tính giờ</b>, duyệt như thường lệ, và dừng khi xong. Đồng hồ của phiên nằm trên thanh tiêu đề, cùng <b>Tạm dừng</b>, <b>Tiếp tục</b> và <b>Dừng</b>. Tổng quan liệt kê từng phiên kèm số sự kiện chụp bạn đã duyệt, và bao nhiêu mỗi giờ.</p>
+
+      <!-- 11 -->
+      <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">11. Chiếm cứ và độ phong phú</h2>
+      <p class="mt-4">Từ những ảnh đã duyệt, WildObserve™ ước tính <b>chiếm cứ</b> của mỗi loài: tỷ lệ điểm mà loài đó sử dụng, có tính đến những lúc nó có mặt nhưng không camera nào thấy (MacKenzie et al. 2002). Nó cũng ước tính <b>độ phong phú</b> bằng mô hình Royle–Nichols (Royle &amp; Nichols 2003): số con vật trung bình mỗi điểm có thể được nhìn thấy, một chỉ số tương đối dựa trên các giả định của mô hình. Các mô hình được khớp trên máy tính của bạn, theo cách gói unmarked của R khớp chúng (Fiske &amp; Chandler 2011). Nhấp <b>Tổng quan</b>, rồi <b>Chiếm cứ</b>. Tính năng này có ở mọi gói.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Cần những gì</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Thời gian chụp</b>, từ ảnh, để mỗi phát hiện rơi vào đúng tuần.</li>
+        <li><b>Nhiều địa điểm.</b> Chiếm cứ so sánh các điểm, nên lý tưởng là cần hàng chục điểm. Bảng sẽ cảnh báo khi có ít.</li>
+        <li><b>Lặp lại.</b> Các ngày của mỗi điểm được chia thành các lần khảo sát, mặc định mỗi lần một tuần. Một loài bị bỏ sót tuần này và được thấy tuần khác cho mô hình biết nó bị bỏ sót thường xuyên đến đâu.</li>
+        <li><b>Khi nào camera hoạt động.</b> Hãy nhập thời gian lắp đặt và tháo của mỗi camera trong <a href="#deployments" class="text-emerald-700 underline">Đợt đặt máy</a>, nếu bạn biết. Nếu không, ảnh đầu tiên và cuối cùng của nó sẽ được dùng thay.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Cài đặt</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Điểm</b>: địa điểm (các đợt đặt máy có chung tên địa điểm được gộp lại), hoặc từng đợt đặt máy riêng lẻ.</li>
+        <li><b>Số ngày mỗi lần khảo sát</b>, và <b>lần khảo sát bắt đầu vào</b> ngày đầu tiên của mỗi điểm hay của cuộc khảo sát.</li>
+        <li><b>Cả các ảnh chưa duyệt</b>: một loài được tính là đã ghi nhận trên một ảnh chưa ai duyệt khi nó là gợi ý đầu tiên, với điểm số ít nhất bằng con số bạn đưa ra. Gợi ý có thể sai, nên có thêm hai ước tính để so sánh: chiếm cứ từ <b>chỉ ảnh đã duyệt</b>, và chiếm cứ <b>có tính dương tính giả</b> (Miller et al. 2011), dựa theo những gì các lượt duyệt của bạn xác nhận.</li>
+        <li><b>Chỉ các loài trong Danh sách loài</b>, bật theo mặc định khi tính gợi ý. Tên của SpeciesNet gồm cả các nhóm rộng hơn (Canine family), con người (Human), và các loài từ nơi khác, và mỗi tên sẽ được tính như một loài riêng. Khi bật tùy chọn này, một gợi ý chỉ được tính nếu nó ghi một loài trong <a href="#species-list" class="text-emerald-700 underline">Danh sách loài</a> của bạn, và một cảnh báo sẽ liệt kê những tên bị bỏ ra. Để tính một tên, hãy thêm nó vào Danh sách loài, viết đúng như gợi ý viết.</li>
+        <li><b>Bao gồm ảnh được đánh dấu chưa chắc</b>.</li>
+      </ul>
+
+      <h3 id="for-occupancy" class="mt-8 text-lg font-semibold text-slate-900">Nên duyệt những ảnh nào: danh sách Cho chiếm cứ</h3>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/for_occupancy.jpg" aria-label="Video: reviewing for occupancy estimation">
+        <source src="../images/videos/for_occupancy.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+      <p class="mt-4">Bạn không cần duyệt mọi ảnh để ước tính chiếm cứ. Các mô hình dùng việc mỗi loài có được thấy tại mỗi điểm trong mỗi lần khảo sát hay không, chứ không phải bao nhiêu ảnh cho thấy nó. Với các lần khảo sát dài một tuần, đó là một <b>loài-điểm-tuần</b> (ứng dụng gọi là loài-điểm-lần khảo sát với các độ dài khác). Danh sách <b>Cho chiếm cứ</b> đưa ra các sự kiện chụp để duyệt theo thứ tự xác nhận được nhiều loài-điểm-tuần nhất với ít công duyệt nhất. Trong các thử nghiệm trên bốn cuộc khảo sát, duyệt theo danh sách này cho đến khi nó báo dừng chiếm 15–27% số ảnh, và chiếm cứ từ các ảnh đã duyệt trung bình chỉ chênh không quá 0,04 so với kết quả duyệt toàn bộ (<a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline">Tabak 2026</a>). Tính năng này có ở mọi gói.</p>
+      <p class="mt-4">Trong màn hình duyệt, mở menu <b>Hiển thị</b> và đánh dấu <b>Cho chiếm cứ</b>. Danh sách đi theo hai bước, và bảng bên dưới cho biết đang ở bước nào và còn lại gì:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Hai sự kiện chụp có động vật từ mỗi điểm</b>, lần lượt từng điểm, để Mô hình Dự án của bạn học các loài phổ biến từ mọi điểm. Các sự kiện chụp đã duyệt, từ bất kỳ danh sách nào, đều được tính.</li>
+        <li><b>Với mỗi loài-điểm-tuần mà gợi ý cho thấy nhưng chưa có lượt duyệt nào xác nhận, sự kiện chụp có gợi ý chắc chắn nhất.</b> Gợi ý được tính như trong bảng Chiếm cứ: gợi ý đầu tiên cho một con vật (của Mô hình Dự án khi nó đã được huấn luyện, của SpeciesNet trước đó), với điểm số ít nhất bằng con số đặt cho <b>Cả các ảnh chưa duyệt</b> (0,9 trừ khi bạn thay đổi), và ghi một loài trong Danh sách loài của bạn trừ khi bảng tính mọi tên. Nếu một sự kiện chụp không cho thấy loài của nó, sự kiện chắc chắn tiếp theo cho loài-điểm-tuần đó sẽ hiện ra.</li>
+      </ol>
+      <p class="mt-4">Danh sách được lập lại mỗi lần tải, và khi bạn đến cuối danh sách, nên nó theo sát các lượt duyệt mới nhất của bạn và Mô hình Dự án như lần huấn luyện lại gần nhất. <b>Lập lại</b> lập lại danh sách ngay. <b>Cài đặt…</b> mở bảng Chiếm cứ, nơi có các điểm, lần khảo sát và cài đặt gợi ý mà danh sách dùng.</p>
+      <p class="mt-4"><b>Khi nào dừng.</b> Bảng cho thấy trong số các sự kiện chụp bạn đã duyệt từ danh sách (50 sự kiện gần nhất, khi đã có chừng ấy), bao nhiêu đã xác nhận một loài-điểm-tuần mới. Khi bạn đã duyệt 50 và ít hơn 1 trên 5 trong 50 sự kiện gần nhất làm được vậy, nó báo bạn có thể dừng. Nó cũng báo <b>Xong</b> khi các lượt duyệt của bạn đã xác nhận mọi loài-điểm-tuần mà gợi ý cho thấy. Sau đó hãy ước tính chiếm cứ từ các ảnh đã duyệt, với <b>Cả các ảnh chưa duyệt</b> tắt, như trong các thử nghiệm.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Hiệp biến điểm</h3>
+      <p class="mt-4">Chiếm cứ và phát hiện có thể phụ thuộc vào những gì bạn biết về mỗi địa điểm: sinh cảnh, độ cao, hay khoảng cách tới nguồn nước, hoặc camera có hướng về một lối mòn hay không. Nhấp <b>Hiệp biến điểm…</b>, rồi <b>Lưu dưới dạng CSV…</b> để có một tệp liệt kê mọi địa điểm. Thêm một cột cho mỗi hiệp biến trong Excel hoặc Numbers, lưu dưới dạng CSV, và nhấp <b>Nhập tệp CSV…</b>. Một cột chứa số là biến số; mọi cột khác là biến phân loại. Sau đó hãy đánh dấu các hiệp biến mà chiếm cứ và phát hiện phụ thuộc vào. Mỗi loài nhận một ảnh hưởng cho từng hiệp biến, kèm khoảng tin cậy, trên thang logit: tính theo mỗi độ lệch chuẩn với biến số, và so với mức đầu tiên với biến phân loại. Khi có ít điểm, hãy dùng ít hiệp biến: dùng nhiều cùng lúc, những ảnh hưởng ngẫu nhiên có thể trông như thật.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Kết quả</h3>
+      <p class="mt-4">Trong <b>Bảng</b>, mỗi loài một hàng: các điểm nơi nó được thấy, <b>Chiếm cứ</b> của nó, xác suất thấy nó trong một lần khảo sát tại một điểm nó sử dụng (<b>Ghi nhận trong 7 ngày</b>, với các lần khảo sát dài một tuần), và <b>Số con mỗi điểm</b>. Mỗi giá trị kèm khoảng tin cậy 95% (cận dưới và cận trên). Cột <b>Ghi chú</b> cho biết khi nào cần thận trọng: một loài chỉ được thấy ở rất ít điểm, một mô hình không hội tụ, hoặc một ước tính chạm giới hạn. Các cảnh báo phía trên bảng là về toàn bộ cuộc khảo sát. Trong <b>Biểu đồ</b>, hãy chọn một trong sáu:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Chiếm cứ theo loài</b>: mỗi ước tính kèm khoảng tin cậy, bên cạnh tỷ lệ điểm nơi loài được thấy. Khoảng cách giữa hai giá trị cho thấy các phát hiện bị bỏ sót ảnh hưởng đến đâu.</li>
+        <li><b>Phản ứng với một hiệp biến</b>: chiếm cứ của một loài, hoặc khả năng phát hiện nó, thay đổi thế nào theo một hiệp biến điểm bạn chọn.</li>
+        <li><b>Ảnh hưởng của hiệp biến</b>: ảnh hưởng của mọi hiệp biến với một loài, hoặc của một hiệp biến qua các loài.</li>
+        <li><b>Nỗ lực cần thiết</b>: bao nhiêu ngày-máy cho xác suất 95% thấy một loài ít nhất một lần ở nơi nó có mặt. Hữu ích để lập kế hoạch cho mùa tiếp theo.</li>
+        <li><b>Thời gian hoạt động của camera</b>: khi nào mỗi camera hoạt động, và những ngày một loài được thấy.</li>
+        <li><b>Xác suất mỗi điểm bị chiếm cứ</b>, cho mọi loài và điểm, dựa trên những gì đã thấy ở đó.</li>
+      </ul>
+      <p class="mt-4">Di chuột lên một biểu đồ để xem các con số. <b>Lưu dưới dạng SVG…</b> và <b>Lưu dưới dạng PNG…</b> lưu biểu đồ, cho một báo cáo hay một bài báo.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Lưu kết quả</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Lưu ước tính dạng CSV…</b>: bảng loài, mỗi loài một hàng, với một cột cho mọi ước tính và khoảng tin cậy.</li>
+        <li><b>Xuất bảng ước tính (zip)…</b>: cùng bảng đó, các bảng phát hiện đằng sau nó (điểm, lần khảo sát, ngày-máy, phát hiện và số đếm), và một tập lệnh khớp cùng các mô hình đó trong R bằng gói unmarked. Nó cũng có trong <b>Xuất</b>, với tên <b>Bảng chiếm cứ (zip)</b>.</li>
+      </ul>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Tài liệu tham khảo</h3>
+      <ul class="mt-4 list-disc space-y-2 pl-6 text-sm">
+        <li>MacKenzie, D. I., Nichols, J. D., Lachman, G. B., Droege, S., Royle, J. A., &amp; Langtimm, C. A. (2002). Estimating site occupancy rates when detection probabilities are less than one. <i>Ecology</i>, 83(8), 2248–2255. <a href="https://doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/0012-9658(2002)083[2248:ESORWD]2.0.CO;2</a></li>
+        <li>Royle, J. A., &amp; Nichols, J. D. (2003). Estimating abundance from repeated presence–absence data or point counts. <i>Ecology</i>, 84(3), 777–790. <a href="https://doi.org/10.1890/0012-9658(2003)084[0777:EAFRPA]2.0.CO;2" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/0012-9658(2003)084[0777:EAFRPA]2.0.CO;2</a></li>
+        <li>Miller, D. A., Nichols, J. D., McClintock, B. T., Grant, E. H. C., Bailey, L. L., &amp; Weir, L. A. (2011). Improving occupancy estimation when two types of observational error occur: non-detection and species misidentification. <i>Ecology</i>, 92(7), 1422–1428. <a href="https://doi.org/10.1890/10-1396.1" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.1890/10-1396.1</a></li>
+        <li>Tabak, M. (2026). Which camera-trap images to review? Estimating occupancy from a small part of a survey. <i>EcoEvoRxiv</i>. <a href="https://doi.org/10.32942/X20M63" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.32942/X20M63</a></li>
+        <li>Fiske, I., &amp; Chandler, R. (2011). unmarked: An R package for fitting hierarchical models of wildlife occurrence and abundance. <i>Journal of Statistical Software</i>, 43(10). <a href="https://doi.org/10.18637/jss.v043.i10" class="text-emerald-700 underline" style="overflow-wrap:anywhere">doi.org/10.18637/jss.v043.i10</a></li>
+      </ul>
+
+      <!-- 12 -->
+      <h2 id="exporting" class="mt-12 text-2xl font-semibold text-slate-900">12. Xuất dữ liệu</h2>
+      <p class="mt-4">Nhấp <b>Xuất</b> trên thanh tiêu đề. Một bản xuất chứa mọi ảnh đã duyệt: các khung và loài của ảnh, ai đã duyệt nó, và mỗi khung đến từ bộ phát hiện hay do người vẽ. Bạn cũng có thể bao gồm các ảnh chưa duyệt, chỉ với dự đoán của mô hình, và các ảnh được đánh dấu chưa chắc. Các định dạng:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Bảng tính CSV</b>: mỗi khung một dòng, cho Excel, R hoặc Python. Các cột cuối cho biết đợt đặt máy của mỗi ảnh và thời điểm chụp, <a href="#independent-records" class="text-emerald-700 underline">ghi nhận độc lập</a> của mỗi khung (một số dùng chung cho mọi khung của một ghi nhận), và khoảng thời gian độc lập đã tạo ra chúng. Hộp thoại Xuất hiển thị khoảng thời gian đó, kèm <b>Thay đổi khoảng thời gian…</b>. Khi một tệp đã cung cấp <a href="#events-from-file" class="text-emerald-700 underline">sự kiện chụp hoặc thời gian</a> cho ảnh, có thêm hai cột cho biết tên của mỗi sự kiện từ tệp và mỗi thời gian lấy từ đâu (của chính ảnh, của video, ngày của tệp, hoặc từ tệp). Khi dự án có ghi lại, thêm các cột cho biết <a href="#animals" class="text-emerald-700 underline">cá thể, dấu được tô và nhánh gạc</a> của mỗi con vật.</li>
+        <li><b>COCO Camera Traps (JSON)</b>: định dạng mà LILA BC và các công cụ của MegaDetector dùng.</li>
+        <li><b>COCO (JSON)</b>: COCO chuẩn, để huấn luyện và đánh giá bộ phát hiện.</li>
+        <li><b>Kết quả MegaDetector (JSON)</b>: định dạng mà Timelapse và AddaxAI mở được.</li>
+        <li><b>Nhãn YOLO (zip)</b>: để huấn luyện bộ phát hiện YOLO.</li>
+        <li><b>Camtrap DP (zip)</b>: chuẩn dữ liệu bẫy ảnh mà GBIF và các nền tảng khác đọc, với các quan sát của mỗi sự kiện chụp cũng như của mỗi khung. Nó cần vị trí của mỗi camera.</li>
+        <li><b>R với gói ct (zip)</b>: gói Camtrap DP, kèm một tập lệnh R và một báo cáo R Markdown cho gói ct của R (Gandaho &amp; Palencia 2026): ghi nhận độc lập và tần suất bẫy, hoạt động và sự trùng lặp, đa dạng, và độ phong phú khi các camera đã có <a href="#deployments" class="text-emerald-700 underline">vùng quan sát</a>. RStudio dựng báo cáo thành một trang web, và có thể đổi các cài đặt của nó khi dựng. Nó cần vị trí của mỗi camera.</li>
+        <li><b>Tải lên hàng loạt cho Wildlife Insights (zip)</b>: các tệp CSV mà tính năng tải lên hàng loạt của Wildlife Insights nhận. Nó cần vị trí của mỗi camera.</li>
+        <li><b>Bảng chiếm cứ (zip)</b>: các bảng và tập lệnh cho R từ <a href="#occupancy" class="text-emerald-700 underline">Chiếm cứ và độ phong phú</a>.</li>
+        <li><b>Lịch sử bắt gặp (zip)</b>: cho bắt–bắt lại với secr của R, từ các <a href="#individuals" class="text-emerald-700 underline">cá thể</a> bạn đã đặt tên: cá thể nào được thấy ở địa điểm nào trong lần khảo sát nào, vị trí của mỗi địa điểm, và số ngày camera hoạt động ở mỗi nơi, kèm một tập lệnh R ước tính mật độ. Hãy chọn các bộ phát hiện (địa điểm hoặc đợt đặt máy), số ngày mỗi lần khảo sát, và những phía nào của con vật được tính. Với các loài được phân biệt theo thẻ, nó còn đếm những con không được đánh dấu, cho đánh dấu–tái quan sát. Nó cần vị trí của mỗi địa điểm.</li>
+        <li><b>Cho Wildbook (zip)</b>: mỗi con vật thuộc loài có các cá thể được phân biệt, cắt từ ảnh của nó, trong một bảng tính cho tính năng nhập hàng loạt của Wildbook, để đối chiếu cá thể trong Wildbook, nơi HotSpotter và các thuật toán khác của Wild Me chạy. Những con vật bạn đã đặt tên mang mã của chúng.</li>
+        <li><b>Nhánh gạc (zip)</b> và <b>Dấu đã tô (zip)</b>: mỗi con vật được cắt ở kích thước đầy đủ kèm các <a href="#antler-points" class="text-emerald-700 underline">nhánh</a> hoặc mặt nạ <a href="#painted-marks" class="text-emerald-700 underline">phần tô</a> của nó, để huấn luyện một mô hình.</li>
+        <li><b>JSON với nguồn gốc đầy đủ</b>: mỗi bản ghi đã hình thành ra sao, cho phần phương pháp, một cuộc kiểm toán, hoặc một lần phân tích lại sau này: các mô hình đã nói gì bên cạnh những gì người duyệt đã lưu, và mọi lần lưu.</li>
+      </ul>
+      <p class="mt-4">Với các khung hình lấy từ <a href="#videos" class="text-emerald-700 underline">video</a>, dữ liệu xuất ghi video của mỗi khung hình và thời điểm của nó trong video.</p>
+      <p class="mt-4">Các định dạng cần vị trí sẽ đề xuất <b>Sửa các đợt đặt máy…</b> để điền vào. Các bản xuất có tập lệnh R liệt kê những bài báo cần trích dẫn cùng nó. Dữ liệu xuất là các tệp trên máy tính của bạn; chúng đi đâu tiếp theo là do bạn quyết định.</p>
+
+      <!-- 13 -->
+      <h2 id="background" class="mt-12 text-2xl font-semibold text-slate-900">13. Thư mục được theo dõi, quy tắc và cảnh báo <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab và Organization</span></h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Thư mục được theo dõi</h3>
+      <p class="mt-4">Trong <b>Ảnh</b>, đánh dấu <b>Theo dõi ảnh mới</b> bên dưới một thư mục, chẳng hạn thư mục mà ảnh camera của bạn được đồng bộ hoặc sao chép vào. Khi đó các ảnh mới của nó được thêm và xử lý ngay khi đến, và thư mục hiển thị lần cuối WildObserve™ kiểm tra. Một dự án có thư mục được theo dõi vẫn tiếp tục theo dõi trong khi một dự án khác đang mở.</p>
+      <p class="mt-4">Trên Mac, đóng cửa sổ trong khi một thư mục đang được theo dõi, hoặc trong khi ảnh đang được thêm hay xử lý, sẽ giữ WildObserve™ làm việc trong nền, với một biểu tượng trên thanh menu. Menu của nó cho biết WildObserve đang làm gì, mở lại cửa sổ, hoặc thoát. Khi công việc xong và không có gì được theo dõi, nó tự thoát. Để tiếp tục theo dõi sau khi máy Mac khởi động lại, hãy bật <b>Mở WildObserve khi bạn đăng nhập</b> trong Giới thiệu.</p>
+      <p class="mt-4">Trên Windows và Linux, các thư mục được theo dõi trong khi WildObserve™ đang mở. Đóng cửa sổ sẽ thoát ứng dụng; khi bạn mở lại, nó thêm bất cứ thứ gì đã đến trong lúc đó.</p>
+
+      <h3 id="drives" class="mt-8 text-lg font-semibold text-slate-900">Sao chép từ ổ đĩa</h3>
+      <p class="mt-4">Hãy đặt tên một ổ đĩa, như thẻ nhớ của camera hoặc một ổ đĩa bạn lưu ảnh, và mỗi khi nó được gắn vào máy tính, WildObserve™ sẽ sao chép những ảnh trên đó mà nó chưa từng sao chép vào một trong các thư mục ảnh của dự án, nơi chúng được thêm và xử lý như mọi ảnh khác. Trong <b>Ảnh</b>, mục <b>Sao chép từ ổ đĩa</b>, quản trị viên nhấp <b>Sao chép từ ổ đĩa…</b>:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Tên ổ đĩa</b>: gõ tên, hoặc chọn từ <b>Đang được gắn</b>. Mọi ổ đĩa có tên này đều được sao chép, nên hãy đặt cho thẻ nhớ hoặc ổ đĩa một tên riêng (trên Mac, trong Finder hoặc Disk Utility; trên Windows, trong File Explorer): các thẻ do camera định dạng thường đều có tên NO NAME hoặc UNTITLED. Chữ hoa hay thường không quan trọng.</li>
+        <li><b>Sao chép ảnh vào</b>: thư mục ảnh đầu tiên của dự án, trừ khi bạn chọn thư mục khác (<b>Chọn…</b> mở ở đó). Một thư mục bên trong một thư mục ảnh được theo dõi như một phần của nó, không được thêm lần nữa. Khi chưa có thư mục ảnh nào, đó là một thư mục mới đặt theo tên ổ đĩa, trong thư mục dự án.</li>
+        <li>Đánh dấu <b>Sao chép từ ổ đĩa mỗi khi nó được gắn, bắt đầu ngay nếu nó đang gắn</b>, và nhấp <b>Lưu</b>.</li>
+      </ol>
+      <p class="mt-4">Tên của mỗi bản sao kết thúc bằng ngày nó được sao chép, chẳng hạn <code class="rounded bg-slate-100 px-1">IMG_0001_imported_20261203.JPG</code>. Ảnh được phân biệt theo thời gian và kích thước, không chỉ theo tên, nên một thẻ mà camera đã xóa và đánh số lại từ 1 sẽ được sao chép toàn bộ, và một lần sao chép bị dừng do rút ổ đĩa sẽ tiếp tục khi ổ đĩa được gắn lại. Các thư mục riêng của ổ đĩa được giữ nguyên, nhưng không giữ các thư mục DCIM mà camera tạo ra, nên ảnh của một thẻ đi thẳng vào thư mục ảnh, thành một đợt đặt máy. Không có gì trên ổ đĩa bị thay đổi hay xóa. Trên Mac, một thông báo cho biết khi nào việc sao chép xong và có thể tháo ổ đĩa ra.</p>
+      <p class="mt-4">WildObserve™ tìm ổ đĩa trong khi dự án đang mở, hoặc trên Mac, trong khi dự án được theo dõi trong nền. <b>Sao chép ngay</b> sao chép lại những gì mới trên một ổ đĩa đang gắn, chẳng hạn sau khi việc sao chép bị dừng. <b>Dừng</b> và <b>Bắt đầu</b> tắt và bật việc sao chép, <b>Thay đổi…</b> đổi ổ đĩa hoặc thư mục, và <b>Xóa</b> quên ổ đĩa đó; thư mục vẫn còn, vẫn được theo dõi, cùng các ảnh đã được sao chép vào.</p>
+
+      <h3 id="rules" class="mt-8 text-lg font-semibold text-slate-900">Quy tắc vận hành</h3>
+      <p class="mt-4">Nhấp <b>Quy tắc</b> trên thanh tiêu đề để xem những gì WildObserve™ tự quyết định khi ảnh đã được xử lý, kể cả khi ảnh đến trong các thư mục được theo dõi. Quản trị viên đặt chúng cho từng dự án.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Tự động lưu kết quả duyệt</b>, tắt trừ khi bạn bật: lưu những ảnh chắc chắn là trống thành trống (không có khung nào trên một điểm số bạn chọn, trừ khi một ảnh khác trong sự kiện chụp của nó có khung), và với một mô hình vận hành, lưu loài mà mô hình chắc chắn, trừ những loài trông giống loài khác theo nhãn của bạn (<a href="#look-alikes" class="text-emerald-700 underline">loài dễ nhầm</a>), vốn thường bị gọi sai tên dù tự tin nhất, trừ khi bạn bỏ dấu tùy chọn đó. Những lần lưu này được liệt kê trong <b>Lưu theo quy tắc</b>, ghi công cho "production-rules", và không được dùng để huấn luyện Mô hình Dự án của bạn. Hãy đưa chúng trở lại chờ duyệt ở đó, hoặc lưu một ảnh để nhận nó là của bạn.</li>
+        <li><b>Gắn cờ để người xem</b>: có người trong ảnh, một loài không có trong danh sách loài của dự án, một động vật không có loài nào nổi bật, và <b>loài cần chú ý</b>, do bạn liệt kê. Các ảnh bị gắn cờ nằm trong danh sách Đã gắn cờ, mỗi ảnh kèm lý do.</li>
+      </ul>
+      <p class="mt-4">Thay đổi các quy tắc, mô hình vận hành, hoặc ngưỡng loài dễ nhầm sẽ xem lại những ảnh còn cần duyệt, và một phiên bản mới của Mô hình Dự án làm thay đổi gợi ý của chúng cũng vậy.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Thông báo (Mac)</h3>
+      <p class="mt-4">Khi <b>Thông báo cho tôi khi có một loài xuất hiện</b> được đánh dấu trong Quy tắc, một loài cần chú ý trong một ảnh mà thư mục được theo dõi đưa vào trong ngày gần nhất sẽ tạo ra một thông báo trên Mac, một lần cho mỗi sự kiện chụp. Nhấp vào thông báo sẽ mở WildObserve tại ảnh đó, chuyển sang dự án của nó nếu đang mở dự án khác. Lần đầu tiên, macOS hỏi WildObserve có được gửi thông báo không; bạn có thể đổi điều đó sau trong System Settings &gt; Notifications. Thông báo không bao giờ rời khỏi máy tính của bạn.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Cảnh báo qua email</h3>
+      <p class="mt-4">Cảnh báo qua email báo cho những người không ở cạnh máy tính khi một loài cần chú ý xuất hiện trong một thư mục được theo dõi. Chúng được gửi qua máy chủ thư của chính bạn, không bao giờ qua máy chủ của chúng tôi. Thiết lập chúng trong <b>Quy tắc &gt; Cảnh báo qua email…</b>:</p>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li><b>Máy chủ thư</b>, đặt một lần cho mọi dự án trên máy tính. <b>Điền sẵn cho</b> đặt máy chủ, cổng và bảo mật cho Gmail, iCloud Mail, Yahoo Mail hoặc Fastmail. Nhập tên người dùng (thường là địa chỉ email) và mật khẩu của <b>tài khoản thư</b> của bạn. Hầu hết tài khoản thư cần một <b>mật khẩu ứng dụng</b> cho việc này, tạo trong phần cài đặt bảo mật của tài khoản: trong Gmail, hãy bật Xác minh 2 bước, rồi tạo một mật khẩu trong Mật khẩu ứng dụng (<a href="https://support.google.com/mail/answer/185833" class="text-emerald-700 underline">trợ giúp của Google</a>). Outlook.com không cho phép, và Microsoft 365 chỉ cho phép khi bộ phận CNTT của bạn bật đăng nhập SMTP; một dịch vụ gửi thư như Amazon SES cũng dùng được. Nhấp <b>Lưu máy chủ thư</b>. Mật khẩu được lưu trong Chuỗi khóa của máy Mac, hoặc trên Windows và Linux trong một tệp mà chỉ tài khoản người dùng của bạn đọc được.</li>
+        <li><b>Dự án này</b>: liệt kê các địa chỉ nhận cảnh báo, và bật <b>Gửi cảnh báo cho dự án này</b>. Nếu muốn, <b>Đính kèm ảnh</b>: một bản sao nhỏ hơn có khung quanh thứ được tìm thấy, và không có siêu dữ liệu nào của bản gốc. Bạn cũng có thể đặt thời gian chờ trước khi gửi cảnh báo khác về cùng loài tại cùng đợt đặt máy.</li>
+        <li><b>Gửi thư thử</b> để kiểm tra mọi thứ hoạt động.</li>
+      </ol>
+      <p class="mt-4">Cảnh báo được gửi cho những ảnh mà thư mục được theo dõi đưa vào sau khi bật cảnh báo, một lần cho mỗi sự kiện chụp. Thêm một kho lưu trữ, hoặc thay đổi quy tắc, không bao giờ gây ra cảnh báo về ảnh cũ. <b>Gần đây</b> liệt kê các cảnh báo đã gửi, bị giữ lại hoặc không gửi, kèm lý do. Nội dung của cảnh báo được nêu trong <a href="privacy.html#email-alerts" class="text-emerald-700 underline">Chính sách quyền riêng tư</a>.</p>
+
+      <!-- 14 -->
+      <h2 id="sharing" class="mt-12 text-2xl font-semibold text-slate-900">14. Dự án chia sẻ <span class="ml-2 rounded-full bg-emerald-100 px-2 py-0.5 align-middle text-xs font-semibold text-emerald-800">Lab và Organization</span></h2>
+      <p class="mt-4">Một máy tính, gọi là <b>máy chủ</b>, giữ một dự án và các ảnh của nó, và WildObserve™ trên các máy tính khác của bạn mở dự án đó qua mạng của chính bạn. Mọi người làm việc trên bản của máy chủ, nên không có gì phải hợp nhất hay sao chép ngược lại. Máy chủ cần giấy phép Lab hoặc Organization, và các máy tính nó ghép nối được tính vào số máy tính của giấy phép, kể cả máy chủ.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Tại máy chủ</h3>
+      <ol class="mt-4 list-decimal space-y-2 pl-6">
+        <li>Với tư cách quản trị viên, mở <b>Chia sẻ</b> trong menu dưới tên của bạn, và đánh dấu <b>Chia sẻ dự án từ máy tính này</b>.</li>
+        <li>Trong <b>Dự án để chia sẻ</b>, đánh dấu các dự án, và bên dưới mỗi dự án, những người được mở nó từ máy tính khác. Quản trị viên luôn được phép. Mọi người đăng nhập bằng tài khoản của họ trên máy chủ, nên trước tiên hãy thêm họ trong <a href="#people" class="text-emerald-700 underline">Người dùng</a> ở đó.</li>
+        <li>Nhấp <b>Thêm máy tính…</b>. Nó hiển thị địa chỉ của máy chủ và một mã, dùng để ghép nối một máy tính, trong vòng 20 phút.</li>
+      </ol>
+      <p class="mt-4"><b>Máy tính</b> liệt kê các máy tính đã ghép nối; <b>Xóa</b> ngắt một máy ngay lập tức. <b>Đang làm việc ở đây</b> cho biết ai đang kết nối từ máy tính nào, và vào dự án nào. Khi chia sẻ đang bật, máy chủ không chuyển sang chế độ ngủ, và trên Mac, đóng cửa sổ vẫn giữ WildObserve™ chạy từ thanh menu. Các máy tính khác kết nối tới máy chủ qua cổng 47380: chỉ đổi nó trong <b>Cổng</b> nếu một chương trình khác đang dùng.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Trên một máy tính khác</h3>
+      <p class="mt-4">Trong <b>Dự án</b>, nhấp <b>Tham gia một dự án chia sẻ…</b>, và gõ địa chỉ và mã mà máy chủ hiển thị. Sau đó đăng nhập bằng tài khoản của bạn trên máy chủ, và chọn một dự án. Một thanh ở phía trên cho biết dự án là của ai, kèm <b>Rời</b> để quay về các dự án của chính máy tính này. Lần sau khi WildObserve™ mở, nó quay lại dự án chia sẻ bạn đã mở. Các máy chủ bạn đã tham gia được liệt kê trong <b>Do máy tính khác chia sẻ</b> trong Dự án, kèm <b>Mở</b>, và <b>Quên</b> để bỏ một máy chủ.</p>
+      <p class="mt-4">Bạn có thể làm bất cứ điều gì tài khoản của bạn cho phép, như tại máy chủ: duyệt, thay đổi Danh sách loài, huấn luyện, xử lý, xuất dữ liệu, và thay đổi cài đặt dự án. Công việc nặng chạy trên máy chủ. Việc thêm ảnh và chọn thư mục ảnh cần ổ đĩa của chính máy chủ, nên được làm tại máy chủ. Dữ liệu xuất được lưu trên máy tính của chính bạn. Giấy phép và bản cập nhật thuộc về từng máy tính, nên chúng không được đề xuất trong khi bạn đang kết nối.</p>
+      <p class="mt-4">Trên một máy tính khác, hãy đăng nhập bằng mật khẩu, không phải bằng Google. Nếu tài khoản của bạn trên máy chủ được thiết lập với Google, hãy đặt mật khẩu ở đó trước: <b>Đặt mật khẩu</b>, trong menu dưới tên của bạn.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Hai người cùng lúc</h3>
+      <p class="mt-4">Các danh sách bỏ qua những sự kiện chụp mà người khác đang mở, và mở một sự kiện mà có người đang mở sẽ chuyển sang sự kiện tiếp theo, kèm một ghi chú. Nếu người khác đã lưu một ảnh sau khi bạn mở nó, lần lưu của bạn sẽ bị từ chối, kèm một ghi chú cho biết ai đã lưu và khi nào.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Khi máy chủ tắt</h3>
+      <p class="mt-4">Các máy tính khác không thể làm việc với dự án của nó, vì không có gì được sao chép sang chúng. WildObserve™ báo nó không kết nối được máy chủ và giữ những gì bạn chưa lưu trên màn hình, để lưu khi máy chủ trả lời trở lại. <b>Thử lại</b> thử lại, và <b>Dùng các dự án của chính máy tính này</b> sẽ rời đi.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Mạng và tường lửa</h3>
+      <p class="mt-4">Chia sẻ hoạt động trong mạng của chính bạn. Để chia sẻ với các máy tính ở nơi khác, hãy kết nối chúng qua một VPN cấp cho chúng địa chỉ riêng, chẳng hạn VPN của tổ chức bạn: máy chủ từ chối các kết nối đến thẳng từ internet. Dữ liệu dự án đi giữa các máy tính của bạn, được mã hóa, và không bao giờ đi qua chúng tôi.</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Mac:</b> nếu tường lửa đang bật, macOS sẽ hỏi WildObserve có được nhận kết nối đến không: hãy cho phép trên máy chủ. Khi tham gia, nó xin quyền tìm thiết bị trong mạng cục bộ của bạn: cũng hãy cho phép.</li>
+        <li><b>Windows:</b> cho phép WildObserve qua tường lửa của Windows khi được hỏi, và đặt mạng là Private, trong Settings &gt; Network &amp; internet.</li>
+        <li><b>Linux:</b> nếu ufw đang bật, hãy mở cổng trên máy chủ: <code class="rounded bg-slate-100 px-1">sudo ufw allow 47380/tcp</code>.</li>
+      </ul>
+
+      <!-- 15 -->
+      <h2 id="people" class="mt-12 text-2xl font-semibold text-slate-900">15. Người dùng, giấy phép và cài đặt</h2>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1242" controls preload="metadata" playsinline poster="../images/videos/license_key_add_people.jpg" aria-label="Video: adding a license key and people">
+        <source src="../images/videos/license_key_add_people.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video bằng tiếng Anh.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Người dùng</h3>
+      <p class="mt-4">Nhấp vào tên của bạn ở trên cùng bên phải để xem tài khoản: <b>Đổi mật khẩu</b> và <b>Đăng xuất</b>. Quản trị viên còn thấy <b>Người dùng</b> ở đó, và <a href="#sharing" class="text-emerald-700 underline">Chia sẻ</a>. <b>Người dùng</b> là mọi người dùng WildObserve™ trên máy tính này. <b>Thêm người dùng</b> với địa chỉ email, tên và mật khẩu của họ, với vai trò người duyệt hoặc quản trị viên. Người duyệt duyệt ảnh; quản trị viên còn có thể quản lý người dùng, quy tắc, cảnh báo, và các mô hình mà một dự án dùng. Một tài khoản bị tắt không thể đăng nhập, và các lượt duyệt của nó vẫn giữ tên của nó.</p>
+
+      <h3 id="licenses" class="mt-8 text-lg font-semibold text-slate-900">Giấy phép</h3>
+      <p class="mt-4">Gói miễn phí Community không cần giấy phép. Với một gói trả phí, hãy chọn <b>WildObserve &gt; Giấy phép…</b> trên thanh menu (trên Windows và Linux, <b>Giấy phép</b> trong menu dưới tên của bạn) và nhập khóa giấy phép của bạn trong <b>Kích hoạt bằng khóa giấy phép</b>. Trên một máy tính không kết nối mạng được, hãy chọn tệp giấy phép bạn đã nhận thay vào đó (<b>Chọn tệp giấy phép…</b>; tên của nó kết thúc bằng <code class="rounded bg-slate-100 px-1">.wolicense</code>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Giới thiệu</h3>
+      <p class="mt-4"><b>WildObserve &gt; Giới thiệu về WildObserve</b> (trên Windows và Linux, <b>Giới thiệu</b> ở trên cùng bên phải) có:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Cập nhật</b>: có phiên bản mới hơn hay không. Bỏ dấu <b>Kết nối trực tuyến để kiểm tra bản cập nhật và kích hoạt giấy phép</b> để giữ WildObserve™ ngoại tuyến; cảnh báo qua email cũng dừng, và không tải được mô hình của <a href="#ask" class="text-emerald-700 underline">Hỏi</a>. Mọi thứ khác đều hoạt động ngoại tuyến.</li>
+        <li><b>Làm việc trong nền</b> (Mac): <b>Mở WildObserve khi bạn đăng nhập</b>.</li>
+        <li><b>Báo cáo chẩn đoán</b>: <b>Lưu báo cáo chẩn đoán</b> lưu một tệp zip gồm nhật ký của WildObserve và mô tả về máy tính và cài đặt của bạn, không có ảnh, loài hay lượt duyệt nào. WildObserve không gửi nó đi đâu cả; hãy gửi nó qua email cho chúng tôi kèm câu hỏi của bạn.</li>
+        <li>Các mô hình AI và phần mềm mã nguồn mở được dùng để xây dựng WildObserve™, cùng giấy phép của chúng.</li>
+      </ul>
+
+      <!-- 16 -->
+      <h2 id="shortcuts" class="mt-12 text-2xl font-semibold text-slate-900">16. Phím tắt</h2>
+      <p class="mt-4">Khi duyệt, lúc bạn không gõ trong một ô:</p>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-left text-sm">
+          <thead class="border-b border-slate-300 text-slate-900">
+            <tr><th class="py-2 pr-4 font-semibold">Phím</th><th class="py-2 font-semibold">Tác dụng</th></tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 align-top">
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Enter</kbd></td><td class="py-2">Lưu &amp; tiếp</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>←</kbd> <kbd>→</kbd></td><td class="py-2">Ảnh trước và ảnh tiếp theo</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>[</kbd> <kbd>]</kbd></td><td class="py-2">Khung hình trước và tiếp theo của sự kiện chụp</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></td><td class="py-2">Động vật, người hoặc phương tiện: lớp của khung đang chọn, hoặc của khung tiếp theo bạn vẽ</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap">Phím loài</td><td class="py-2">Gọi tên khung đang chọn, hoặc mọi khung động vật, là loài đó (đặt trong Danh sách loài)</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>B</kbd> hoặc <kbd>0</kbd></td><td class="py-2">Trống: xóa mọi khung</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Delete</kbd></td><td class="py-2">Xóa khung đang chọn</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>U</kbd></td><td class="py-2">Chưa chắc, bật hoặc tắt</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>⌘Z</kbd> (Mac), <kbd>Ctrl+Z</kbd></td><td class="py-2">Hoàn tác thay đổi gần nhất, hoặc khi không còn thay đổi nào, lần lưu gần nhất</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Esc</kbd></td><td class="py-2">Bỏ chọn khung; khi không có khung nào được chọn, hoàn tác mọi thay đổi của ảnh</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>+</kbd> <kbd>-</kbd></td><td class="py-2">Phóng to và thu nhỏ (cũng có thể cuộn, hoặc chụm ngón tay)</td></tr>
+            <tr><td class="py-2 pr-4 whitespace-nowrap"><kbd>Space</kbd> + kéo</td><td class="py-2">Di chuyển trong ảnh đã phóng to (hoặc kéo trong khi nhấn con lăn chuột)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4"><b>Đếm nhánh gạc:</b> <kbd>L</kbd> và <kbd>R</kbd> chọn chiếc gạc, <kbd>Backspace</kbd> xóa nhánh cuối của nó, <kbd>Tab</kbd> chuyển sang con vật tiếp theo cần đếm, và <kbd>Esc</kbd> dừng. Trong lúc đó phím loài bị tắt.</p>
+      <p class="mt-4"><b>Tô dấu:</b> <kbd>1</kbd> đến <kbd>9</kbd> chọn dấu, <kbd>E</kbd> là tẩy, <kbd>,</kbd> và <kbd>.</kbd> chỉnh kích thước cọ, <kbd>H</kbd> hiện hoặc ẩn phần tô, <kbd>N</kbd> là Không thấy dấu và <kbd>C</kbd> là Không xác định được, <kbd>Backspace</kbd> hoàn tác nét tô gần nhất, <kbd>Tab</kbd> chuyển sang con vật tiếp theo cần tô, và <kbd>Esc</kbd> dừng. Trong lúc đó phím loài bị tắt.</p>
+      <p class="mt-4"><b>So sánh cá thể:</b> <kbd>↑</kbd> và <kbd>↓</kbd> duyệt qua các cá thể, <kbd>←</kbd> và <kbd>→</kbd> duyệt qua ảnh của một cá thể, <kbd>Enter</kbd> chọn cá thể đang hiển thị, <kbd>N</kbd> thêm một cá thể mới, và <kbd>Esc</kbd> đóng lại.</p>
+
+      <!-- 17 -->
+      <h2 id="ask" class="mt-12 text-2xl font-semibold text-slate-900">17. Hỏi</h2>
+      <p class="mt-4">Nhấp <b>Hỏi</b> trên thanh tiêu đề, và một cột mở ra bên cạnh phần duyệt, nơi bạn có thể hỏi về dự án của mình, hoặc về cách dùng WildObserve™, bằng lời của chính bạn. Hỏi có ở mọi gói. Gõ một câu hỏi và nhấn <kbd>Enter</kbd> (<kbd>Shift+Enter</kbd> để xuống dòng), hoặc nhấp vào một trong các câu hỏi mẫu.</p>
+
+      <h3 id="ask-how" class="mt-8 text-lg font-semibold text-slate-900">Cách làm một việc</h3>
+      <p class="mt-4">Các câu hỏi về cách dùng WildObserve™ được trả lời từ hướng dẫn sử dụng này, đi kèm ứng dụng, nên không cần tải gì về. Hỏi hiển thị đoạn trả lời phù hợp nhất, kèm liên kết đến các đoạn khác có thể giúp ích. Hỏi nghĩa của một từ, chẳng hạn <i>Ngày-máy là gì?</i>, và nó sẽ giải thích. Hỏi về các bài báo đằng sau WildObserve™, hoặc cách trích dẫn nó, và nó sẽ đưa ra liên kết.</p>
+
+      <h3 id="ask-data" class="mt-8 text-lg font-semibold text-slate-900">Câu hỏi về dữ liệu của bạn</h3>
+      <p class="mt-4">Để hỏi về dữ liệu dự án của bạn, hãy tải mô hình của Hỏi về một lần: trong Hỏi, nhấp <b>Tải mô hình (2,7 GB)</b>. Đây là một mô hình ngôn ngữ nhỏ chạy trên máy tính của bạn, không phải một chatbot trực tuyến. Nó đọc câu hỏi của bạn, và WildObserve™ tính ra câu trả lời từ dự án của bạn, như các bảng của chính nó vẫn làm. Không có gì từ dự án của bạn rời khỏi máy tính. Việc tải về cần internet; <b>Dừng</b> giữ lại phần đã tải, cho lần sau. Hãy đọc <a href="../blog_posts/202612_ask.html" class="text-emerald-700 underline">cách Hỏi trả lời từ dữ liệu của bạn, và vì sao mô hình của nó có thể nhỏ</a>.</p>
+      <p class="mt-4">Với mô hình này, Hỏi trả lời những câu hỏi như sau, về các loài, địa điểm và ngày tháng của dự án bạn:</p>
+      <ul class="mt-4 list-disc space-y-2 pl-6">
+        <li><b>Ở đâu và khi nào:</b> các loài được thấy tại một địa điểm; một loài được thấy ở đâu, và lần cuối được thấy khi nào; các địa điểm hai loài cùng có mặt; hai loài được thấy tại cùng một địa điểm trong thời gian gần nhau thường xuyên đến đâu; và đàn lớn nhất của một loài.</li>
+        <li><b>Thường xuyên đến đâu:</b> số <a href="#independent-records" class="text-emerald-700 underline">ghi nhận độc lập</a> của một loài, theo địa điểm, tháng, năm hoặc giờ, và trên 100 ngày-máy; tổng số ngày-máy và tại mỗi địa điểm, và khi nào mỗi camera không hoạt động; động vật theo giới tính và giai đoạn sống; và người cùng phương tiện.</li>
+        <li><b>Chiếm cứ và độ phong phú:</b> chiếm cứ của một loài, xác suất nó chiếm cứ mỗi địa điểm, độ phong phú Royle–Nichols của nó, các hiệp biến điểm ảnh hưởng đến chúng thế nào, xác suất phát hiện và lịch sử phát hiện của nó, và những loài nào có đủ ghi nhận cho các mô hình. Những câu này dùng các cài đặt đã lưu trong <a href="#occupancy" class="text-emerald-700 underline">Chiếm cứ</a>.</li>
+        <li><b>Cá thể:</b> các <a href="#individuals" class="text-emerald-700 underline">cá thể</a> đã được nhận dạng của một loài, và mỗi cá thể được thấy ở đâu. Với mật độ, nó chỉ bạn đến bản xuất cho R.</li>
+        <li><b>Việc duyệt:</b> bao nhiêu ảnh đã duyệt và còn lại cần duyệt, và mỗi người đã duyệt bao nhiêu (của mọi người với quản trị viên; của chính bạn với người duyệt); các ảnh thiếu ngày, hoặc có ngày nằm ngoài đợt đặt máy của chúng; các ảnh mà AI kém chắc chắn nhất; những loài nào cần thêm nhãn; gợi ý của AI chính xác đến đâu; và AI đã tìm thấy gì trong ảnh đang mở trong Duyệt.</li>
+      </ul>
+      <p class="mt-4">Mỗi câu trả lời kết thúc bằng một dòng màu xám cho biết WildObserve™ đã hiểu câu hỏi thế nào: loài, địa điểm và ngày tháng, và nó đã đếm gì. Nếu nó hiểu sai câu hỏi, dòng đó sẽ cho thấy; hãy hỏi lại bằng cách khác. Các câu trả lời chỉ đếm ảnh đã duyệt, và cho biết còn bao nhiêu ảnh chưa ai duyệt. Những ngày như 6/1 được đọc theo cách khu vực của máy tính bạn viết chúng.</p>
+      <p class="mt-4"><b>Hiển thị các ảnh trong Duyệt</b> bên dưới một câu trả lời mở các ảnh mà nó đã đếm. <b>Lưu dưới dạng CSV…</b> lưu bảng của một câu trả lời, kèm một tệp README bên cạnh ghi câu hỏi, câu trả lời và những gì đã được đếm. Hỏi nhớ vài câu hỏi gần nhất của bạn, nên một câu hỏi tiếp nối như <i>Còn năm 2025?</i> sẽ tiếp tục từ đó.</p>
+
+      <h3 id="ask-model" class="mt-8 text-lg font-semibold text-slate-900">Mô hình trên máy tính của bạn</h3>
+      <p class="mt-4">Câu hỏi đầu tiên của một dự án mất lâu hơn, trong khi mô hình đọc danh sách loài và địa điểm của dự án; các câu sau chỉ mất vài giây. Trên Windows và Linux, mô hình chạy trên bộ xử lý, nên trên một máy tính chậm hơn, câu hỏi đầu tiên của một dự án có thể mất vài phút. Ở đó, nó cần một bộ xử lý có AVX2, mà hầu hết bộ xử lý sản xuất từ khoảng năm 2015 đều có, dù một số bộ xử lý Celeron và Pentium giá rẻ thì không. Nếu không có, hướng dẫn sử dụng sẽ trả lời câu hỏi.</p>
+      <p class="mt-4">Mô hình chiếm 2,7 GB trên máy tính, dùng chung cho mọi người dùng WildObserve™ ở đó. Quản trị viên có thể xóa nó bằng <b>Xóa mô hình của Hỏi</b>, ở cuối Hỏi, và bất kỳ ai cũng có thể tải nó lại. Nếu WildObserve™ được giữ ngoại tuyến (trong <a href="#people" class="text-emerald-700 underline">Giới thiệu</a>), không thể tải mô hình về, và hướng dẫn sử dụng sẽ trả lời câu hỏi.</p>
+
+      <!-- 18 -->
+      <h2 id="troubleshooting" class="mt-12 text-2xl font-semibold text-slate-900">18. Khắc phục sự cố</h2>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">macOS báo WildObserve đang được dùng khi tôi cố thay thế hoặc xóa nó</h3>
+      <p class="mt-4">Nó vẫn đang chạy, có lẽ trong nền cho một thư mục được theo dõi. Nhấp vào biểu tượng WildObserve trên thanh menu và chọn <b>Thoát</b>, hoặc nhấn ⌘Q khi cửa sổ của nó ở phía trước. Rồi thay thế nó. Nếu bạn đang mở nhiều ảnh đĩa WildObserve, hãy tháo các ảnh đĩa cũ trước, để bạn kéo đúng phiên bản mới.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Một thư mục báo "Không tìm thấy"</h3>
+      <p class="mt-4">Ổ đĩa chứa nó chưa được kết nối, hoặc thư mục đã bị di chuyển hay đổi tên. Hãy kết nối ổ đĩa, hoặc trong <b>Ảnh</b>, nhấp <b>Đã di chuyển?</b> và <b>Tìm lại…</b> để chỉ cho WildObserve™ nơi thư mục hiện nằm. Các lượt duyệt của bạn được giữ nguyên. Nếu ảnh của nó bị sắp xếp lại khi di chuyển, hãy nhấp <b>Tìm chúng trong …</b> khi được đề xuất, hoặc thêm thư mục chứa chúng hiện nay bằng <b>Thêm thư mục…</b>: mỗi ảnh được tìm theo nội dung, cùng với các lượt duyệt. Khi đó thư mục cũ trống, và <b>Xóa…</b> đưa nó ra khỏi dự án.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Chuyển một dự án sang máy tính khác</h3>
+      <p class="mt-4">Hãy sao chép thư mục dự án, và các thư mục ảnh của bạn, sang máy tính kia. Ở đó, chọn <b>Dự án &gt; Dự án… &gt; Mở một thư mục dự án…</b> (trên Windows và Linux, <b>Dự án</b> ở trên cùng bên trái) và mở bản sao. Sau đó trong <b>Ảnh</b>, dùng <b>Đã di chuyển?</b> để chỉ mỗi thư mục ảnh đến vị trí mới của nó.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Nhập nhãn không tìm thấy ảnh nào của tôi</h3>
+      <p class="mt-4">Ảnh phải có trong dự án trước: hãy thêm thư mục của chúng trong <b>Ảnh</b>, rồi chọn lại tệp. WildObserve™ tìm từng ảnh có nhãn theo các thư mục mà tệp ghi và tên tệp của ảnh, hoặc khi các thư mục khác nhau, theo tên tệp cùng với thời gian chụp; phần xem trước đưa ra ví dụ về những ảnh nó không tìm thấy. Một bản tải về từ Wildlife Insights không chứa ảnh, chỉ có liên kết để xem chúng trực tuyến, nên nó chỉ khớp với những ảnh bạn có trên máy tính này.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Các sự kiện chụp quá lớn</h3>
+      <p class="mt-4">Những ảnh không có thời gian chụp trong dữ liệu EXIF sẽ dùng ngày của tệp, và việc sao chép, tải về hay đồng bộ tệp thường khiến nhiều tệp có cùng một ngày, nên chúng nối thành một sự kiện khổng lồ. WildObserve™ cảnh báo điều này khi bạn gọi tên các sự kiện chụp. Hãy kiểm tra <b>Đợt đặt máy</b>: khoảng cách sự kiện, và đồng hồ của từng camera. Nếu bạn biết sự kiện hoặc thời gian của các ảnh, chẳng hạn với khung hình lấy từ video, hãy cung cấp chúng từ một tệp (<a href="#events-from-file" class="text-emerald-700 underline">Sự kiện chụp và thời gian từ một tệp</a>).</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Thư thử không gửi được</h3>
+      <p class="mt-4">Tên người dùng và mật khẩu là của tài khoản thư của bạn, không phải của WildObserve, và hầu hết tài khoản cần một mật khẩu ứng dụng thay vì mật khẩu thường dùng (xem <a href="#background" class="text-emerald-700 underline">Cảnh báo qua email</a>). Nếu máy chủ báo không chấp nhận chúng, hãy tạo một mật khẩu ứng dụng mới và thử lại. Cũng hãy kiểm tra cổng và bảo mật: 465 với SSL/TLS, hoặc 587 với STARTTLS.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Thông báo không xuất hiện (Mac)</h3>
+      <p class="mt-4">Trong System Settings &gt; Notifications &gt; WildObserve, hãy cho phép thông báo. Thông báo chỉ đến với các loài cần chú ý trong những ảnh mà thư mục được theo dõi đưa vào trong ngày gần nhất, một lần cho mỗi sự kiện chụp.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Không quản trị viên nào đăng nhập được</h3>
+      <p class="mt-4">Trước tiên hãy thử <b>Quên mật khẩu?</b> trên màn hình đăng nhập. Nếu không được, hãy thoát WildObserve, mở Terminal, và chạy lệnh bên dưới với địa chỉ email của quản trị viên. Nó sẽ hỏi mật khẩu mới.</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>/Applications/WildObserve.app/Contents/MacOS/WildObserve --reset-password you@example.org</code></pre>
+      <p class="mt-4">Trên Linux, hãy đóng WildObserve và chạy lệnh này trong terminal:</p>
+      <pre class="mt-4 overflow-x-auto rounded-xl bg-slate-900 px-4 py-3 text-sm text-slate-100"><code>wildobserve --reset-password you@example.org</code></pre>
+      <p class="mt-4">Trên Windows, hãy đóng WildObserve và mở <b>Đặt lại mật khẩu WildObserve</b> từ menu Start. Nó sẽ hỏi địa chỉ email của tài khoản và một mật khẩu mới.</p>
+
+      <h3 class="mt-8 text-lg font-semibold text-slate-900">Nhận trợ giúp</h3>
+      <p class="mt-4">Trong <b>WildObserve &gt; Giới thiệu về WildObserve</b> (trên Windows và Linux, <b>Giới thiệu</b>), nhấp <b>Lưu báo cáo chẩn đoán</b>, và gửi nó qua email tới <a href="mailto:info@qsc.earth" class="font-semibold text-emerald-700 underline">info@qsc.earth</a> kèm mô tả vấn đề.</p>
+
+      <h2 id="privacy" class="mt-12 text-2xl font-semibold text-slate-900">Quyền riêng tư của bạn</h2>
+      <p class="mt-4">WildObserve™ chạy trên máy tính của bạn. Ảnh, siêu dữ liệu của ảnh và chú thích của bạn đều ở lại đó, và chúng tôi không bao giờ nhận được chúng. Nó chỉ kết nối mạng để kiểm tra bản cập nhật, kích hoạt giấy phép, đăng nhập cho bạn bằng Google nếu bạn chọn, gửi cảnh báo qua email nếu bạn bật, và tải mô hình của Hỏi nếu bạn yêu cầu. Dự án chia sẻ chỉ truyền dữ liệu dự án giữa các máy tính của chính bạn: trong mạng của chính bạn, hoặc qua một VPN, nếu bạn thiết lập để chia sẻ với các máy tính ở nơi khác. <a href="privacy.html" class="text-emerald-700 underline">Chính sách quyền riêng tư</a> có thông tin chi tiết.</p>
+
+      <p class="mt-10 text-sm text-slate-500">Xem thêm <a href="plans.html" class="text-emerald-700 underline">Các gói</a>, <a href="terms.html" class="text-emerald-700 underline">Điều khoản dịch vụ</a> và <a href="privacy.html" class="text-emerald-700 underline">Chính sách quyền riêng tư</a>.</p>
+    </article>
+  </main>
+
+  <footer class="bg-slate-900 px-6 py-9 text-sm text-slate-300">
+    <div class="mx-auto flex max-w-6xl flex-col justify-between gap-4 sm:flex-row sm:items-end">
+      <div>
+        <p class="font-bold text-white">Quantitative Science Consulting</p>
+        <p class="mt-1">Science-grounded AI for sustainable impact.</p>
+      </div>
+      <div class="sm:text-right">
+        <p><a href="user_guide.vi.html" class="hover:text-white hover:underline">Hướng dẫn sử dụng</a> · <a href="./#faq" class="hover:text-white hover:underline">FAQ</a> · <a href="compare.html" class="hover:text-white hover:underline">Compare</a> · <a href="privacy.html" class="hover:text-white hover:underline">Privacy</a> · <a href="terms.html" class="hover:text-white hover:underline">Terms</a> · <a href="security.html" class="hover:text-white hover:underline">Security</a></p>
+        <p class="mt-1">&copy; <script>document.write(new Date().getFullYear())</script> QSC. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    toggle.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('hidden') === false;
+      toggle.setAttribute('aria-expanded', isOpen);
+    });
+  </script>
+</body>
+</html>
