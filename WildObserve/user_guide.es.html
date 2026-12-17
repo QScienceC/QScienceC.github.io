@@ -129,6 +129,16 @@
           },
           {
             "@type": "VideoObject",
+            "name": "WildObserve: Estimating occupancy and abundance from camera-trap data",
+            "description": "Estimate each species' occupancy and abundance while accounting for imperfect detection and site covariates, without writing code. This video shows how to add site covariates, read their effects on occupancy and detection, plot the results, and export the estimates, including a script that fits the same models in R with the unmarked package.",
+            "thumbnailUrl": "https://www.qsc.earth/images/videos/occupancy_panel.jpg",
+            "contentUrl": "https://www.qsc.earth/images/videos/occupancy_panel.mp4",
+            "uploadDate": "2026-12-17T11:36:48-05:00",
+            "duration": "PT3M8S",
+            "inLanguage": "en"
+          },
+          {
+            "@type": "VideoObject",
             "name": "WildObserve: Add a license key and the people who review",
             "description": "Add a license key to WildObserve, set your password, and add the people who'll review images on this computer.",
             "thumbnailUrl": "https://www.qsc.earth/images/videos/license_key_add_people.jpg",
@@ -235,7 +245,9 @@
         <script>
           // Keep the place in the guide when switching languages: the anchors are the same.
           document.querySelectorAll('[data-guide-language]').forEach((a) =>
-            a.addEventListener('click', () => { a.href = a.href.split('#')[0] + location.hash; }));
+            a.addEventListener('click', () => {
+              a.href = a.href.split('#')[0] + location.hash;
+            }));
         </script>
         <!-- /guide languages -->
       </div>
@@ -628,6 +640,10 @@ sudo apt install cuda-cudart-13-0 libcublas-13-0 libcurand-13-0 cuda-nvrtc-13-0 
       <!-- 11 -->
       <h2 id="occupancy" class="mt-12 text-2xl font-semibold text-slate-900">11. Ocupación y abundancia</h2>
       <p class="mt-4">A partir de tus imágenes revisadas, WildObserve™ estima la <b>ocupación</b> de cada especie: la proporción de sitios que usa, teniendo en cuenta las veces que estuvo ahí pero ninguna cámara la vio (MacKenzie et al. 2002). También estima la <b>abundancia</b> con el modelo de Royle–Nichols (Royle &amp; Nichols 2003): el número medio de animales por sitio que podrían verse, un índice relativo que se basa en los supuestos del modelo. Los modelos se ajustan en tu equipo, como los ajusta el paquete unmarked de R (Fiske &amp; Chandler 2011). Haz clic en <b>Panel</b> y luego en <b>Ocupación</b>. Está en todos los planes.</p>
+      <video class="mt-4 h-auto w-full rounded-2xl border border-slate-200" width="1920" height="1080" controls preload="metadata" playsinline poster="../images/videos/occupancy_panel.jpg" aria-label="Video: estimating occupancy and abundance">
+        <source src="../images/videos/occupancy_panel.mp4" type="video/mp4" />
+      </video>
+      <p class="mt-1 text-xs text-slate-500">Video en inglés.</p>
 
       <h3 class="mt-8 text-lg font-semibold text-slate-900">Qué necesita</h3>
       <ul class="mt-4 list-disc space-y-2 pl-6">
