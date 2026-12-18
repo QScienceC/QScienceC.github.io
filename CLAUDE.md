@@ -16,11 +16,12 @@ The WildObserve pages carry structured data (JSON-LD in each page's `<head>`) th
 
 ### WildObserve prices
 
-Prices are in three places:
+Prices are in four places:
 
 1. The plan cards in `WildObserve/plans.html`.
 2. The "Compare the plans" table in `WildObserve/plans.html`.
 3. The `offers` list in the JSON-LD of `WildObserve/index.html`. Prices there are plain numbers in USD with no comma, such as `"1995"`. Paid plans also have a `priceSpecification` with `"unitText": "year"`. Add or remove an `Offer` when a plan is added or removed.
+4. The Stripe products and Payment Links behind the Buy buttons on the plan cards in `WildObserve/plans.html`. A price in Stripe can't be edited on a link: make a new price and a new Payment Link, and update the button's `href`.
 
 ### WildObserve user guide videos
 
